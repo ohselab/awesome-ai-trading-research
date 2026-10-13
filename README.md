@@ -53,7 +53,7 @@ Systems Trading & Quant R&D
 
 | Metric                   | Value                                   |
 | ------------------------ | --------------------------------------- |
-| Relevant papers screened | 10627                                   |
+| Relevant papers screened | 10641                                   |
 | S-tier (published)       | 8                                       |
 | A-tier (published)       | 1515                                    |
 | Sub-domains              | 13                                      |
@@ -76,7 +76,7 @@ The highest-scoring papers across all domains:
 
 ## Research Themes
 
-Clusters auto-detected from the paper co-occurrence graph: reinforcement learning · portfolio optimization · stochastic control; deep learning · option pricing · neural network; limit order book · liquidity provision · market impact; large language model · transformer · sentiment analysis; machine learning · credit risk · volatility forecasting; graph neural network · systemic risk · clustering; factor model · deep neural network · statistical arbitrage; distributionally robust optimization · optimal transport · wasserstein distance.
+Clusters auto-detected from the paper co-occurrence graph: reinforcement learning · portfolio optimization · stochastic control; deep learning · option pricing · neural network; limit order book · liquidity provision · market impact; large language model · transformer · sentiment analysis; machine learning · credit risk · volatility forecasting; graph neural network · systemic risk · clustering; electricity price forecasting · online learning · probabilistic forecasting; distributionally robust optimization · optimal transport · wasserstein distance.
 
 ## Contributing
 
