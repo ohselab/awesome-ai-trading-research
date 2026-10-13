@@ -1,22 +1,22 @@
 # Research Map
 
-> Current-state landscape from the live KB (10578 relevant papers). Updated 2026-10-14.
+> Current-state landscape from the live KB (10627 relevant papers). Updated 2026-10-14.
 
 ## Domain Landscape
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
 | A1 Technical Analysis | 57 | 47.3 | [Retail Trader&#39;s Ruin: An Anatomy of Popula](https://arxiv.org/abs/2607.20093) (64.7/B) |
-| A2 Algorithmic Trading | 933 | 53.8 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
+| A2 Algorithmic Trading | 935 | 53.8 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
 | A3 High-Frequency Trading (HFT) | 123 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1282 | 55.2 | [Capturing Smile Dynamics with the Quintic Vola](https://arxiv.org/abs/2503.14158) (79.3/A) |
-| B1 Factor Investing | 283 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
-| B2 Statistical Arbitrage | 109 | 57.2 | [Stealing profits: Spread-based temporal hierar](https://arxiv.org/abs/2609.23223) (76.5/A) |
-| B3 Portfolio Optimization | 2299 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 2476 | 53.3 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
-| C1 Deep Learning Price Prediction | 952 | 47.4 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
+| A4 Market Microstructure | 1288 | 55.1 | [Capturing Smile Dynamics with the Quintic Vola](https://arxiv.org/abs/2503.14158) (79.3/A) |
+| B1 Factor Investing | 287 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
+| B2 Statistical Arbitrage | 110 | 57.3 | [Stealing profits: Spread-based temporal hierar](https://arxiv.org/abs/2609.23223) (76.5/A) |
+| B3 Portfolio Optimization | 2312 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 2496 | 53.3 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
+| C1 Deep Learning Price Prediction | 954 | 47.4 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 668 | 55.1 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
-| C3 NLP / Sentiment Analysis | 708 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
+| C3 NLP / Sentiment Analysis | 709 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
 | C4 LLM-based Trading Agents | 526 | 55.1 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
 | C5 Generative Models / Synthetic Data | 162 | 54.8 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
