@@ -25,7 +25,7 @@ computed in code.
 Before any paper appears here, its S/A pre-score is **re-evaluated with a frontier model and reviewed and approved
 by a human curator** at [OHSE AI Lab](https://ohselab.com). Only the approved S- and A-tier papers are published;
 lower tiers stay internal. Entities (methods, concepts, datasets) are extracted and clustered into the research
-themes below. Currently publishing **3 S-tier** and **879 A-tier** papers.
+themes below. Currently publishing **8 S-tier** and **1507 A-tier** papers.
 
 ## Research Domains
 
@@ -53,9 +53,9 @@ Systems Trading & Quant R&D
 
 | Metric                   | Value                                   |
 | ------------------------ | --------------------------------------- |
-| Relevant papers screened | 10563                                   |
-| S-tier (published)       | 3                                       |
-| A-tier (published)       | 879                                     |
+| Relevant papers screened | 10578                                   |
+| S-tier (published)       | 8                                       |
+| A-tier (published)       | 1507                                    |
 | Sub-domains              | 13                                      |
 | Scoring                  | 5-dimension composite (domain-weighted) |
 
@@ -63,16 +63,16 @@ Systems Trading & Quant R&D
 
 The highest-scoring papers across all domains:
 
-- [Cleaning large-dimensional covariance matrices for correlated samples](https://arxiv.org/abs/2107.01352) - We elucidate the problem of estimating large-dimensional covariance matrices in the presence of correlations between samples.
-- [Qlib: An AI-oriented Quantitative Investment Platform](https://arxiv.org/abs/2009.11189) - Quantitative investment aims to maximize the return and minimize the risk in a sequential trading period over a set of financial instruments.
-- [FinRL-Meta: A Universe of Near-Real Market Environments for Data-Driven Deep Reinforcement Learning in Quantitative Finance](https://arxiv.org/abs/2112.06753) - Deep reinforcement learning (DRL) has shown huge potentials in building financial market simulators recently.
-- [FinRL-Meta: Market Environments and Benchmarks for Data-Driven Financial Reinforcement Learning](https://arxiv.org/abs/2211.03107) - Finance is a particularly difficult playground for deep reinforcement learning.
-- [Evidence of Crowding on Russell 3000 Reconstitution Events](https://arxiv.org/abs/2006.07456) - We develop a methodology which replicates in great accuracy the FTSE Russell indexes reconstitutions, including the quarterly rebalancings due to new initial public offerings (IPOs).
-- [CTBench: Cryptocurrency Time Series Generation Benchmark](https://arxiv.org/abs/2508.02758) - Synthetic time series are essential tools for data augmentation, stress testing, and algorithmic prototyping in quantitative finance.
-- [TriAgent: Divergence-Aware Multi-Agent Committees for Cost-Efficient Financial Sentiment Analysis](https://arxiv.org/abs/2607.19794) - Production LLM-based financial sentiment analysis faces a structural cost trap: most queries are trivially classifiable, yet expensive cloud reasoners process them all, and the bill scales linearly with user count.
-- [JAX-LOB: A GPU-Accelerated limit order book simulator to unlock large scale reinforcement learning for trading](https://arxiv.org/abs/2308.13289) - Financial exchanges across the world use limit order books (LOBs) to process orders and match trades.
-- [Portfolio liquidation under transient price impact -- theoretical solution and implementation with 100 NASDAQ stocks](https://arxiv.org/abs/1912.06426) - We derive an explicit solution for deterministic market impact parameters in the Graewe and Horst (2017) portfolio liquidation model.
-- [Propose, Don&#39;t Judge: An Anytime-Valid Referee for LLM Agents That Mine Investment Factors](https://arxiv.org/abs/2609.27051) - Language-model agents now run the whole of quantitative factor research: they propose investment factors, backtest them, select the survivors and retire them.
+- [Packets, Transactions and Queues: Design Principles for HFT Systems from a Measurement Study of CME Market Data](https://arxiv.org/abs/2609.32848) - HFT systems are conventionally built as a single-threaded event loop, on the rule that every thread hop adds latency.
+- [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) - Many scholars have called for raising statistical hurdles to guard against false discoveries in academic publications.
+- [Towards Generalizable Reinforcement Learning for Trade Execution](https://arxiv.org/abs/2307.11685) - Optimized trade execution is to sell (or buy) a given amount of assets in a given time with the lowest possible trading cost.
+- [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) - In a recent paper, Schmelzer and Hastie argue that Markowitz's Critical Line Algorithm and the LASSO path trace the same curve.
+- [KellyBoost: Growth-Optimal Portfolio Construction with Gradient-Boosted Trees](https://arxiv.org/abs/2608.23393) - KellyBoost is a single multi-output XGBoost model whose softmax output is the portfolio: with y the vector of per-asset holding-period returns, the training loss is - log(1 + w y), the negative log growth rate, so.
+- [Portfolio Construction as Linearly Constrained Separable Optimization](https://arxiv.org/abs/2103.05455) - Mean-variance portfolio optimization problems often involve separable nonconvex terms, including penalties on capital gains, integer share constraints, and minimum position and trade sizes.
+- [On Parametric Optimal Execution and Machine Learning Surrogates](https://arxiv.org/abs/2204.08581) - We investigate optimal order execution problems in discrete time with instantaneous price impact and stochastic resilience.
+- [Deep Empirical Risk Minimization in finance: looking into the future](https://arxiv.org/abs/2011.09349) - Many modern computational approaches to classical problems in quantitative finance are formulated as empirical loss minimization (ERM), allowing direct applications of classical results from statistical machine learning.
+- [Tax-Aware Portfolio Construction via Convex Optimization](https://arxiv.org/abs/2008.04985) - We describe an optimization-based tax-aware portfolio construction method that adds tax liability to standard Markowitz-based portfolio construction.
+- [Mean-Covariance Robust Risk Measurement](https://arxiv.org/abs/2112.09959) - We introduce a universal framework for mean-covariance robust risk measurement and portfolio optimization.
 
 ## Research Themes
 
