@@ -41,14 +41,14 @@ analysis (3049), portfolio (1338), prediction (1185), risk (902), other (376), e
 Co-occurrence graph of methods/concepts, partitioned by modularity:
 
 1. **reinforcement learning · portfolio optimization · stochastic control**
-2. **deep learning · neural network · option pricing**
+2. **deep learning · option pricing · neural network**
 3. **limit order book · liquidity provision · market impact**
 4. **large language model · transformer · sentiment analysis**
 5. **machine learning · credit risk · volatility forecasting**
 6. **graph neural network · systemic risk · clustering**
 7. **factor model · deep neural network · statistical arbitrage**
 8. **distributionally robust optimization · optimal transport · wasserstein distance**
-9. **market efficiency · trend following · vector autoregression**
+9. **market efficiency · vector autoregression · trend following**
 10. **dependence structure · correlation · universal approximation**
 11. **online learning · regret minimization · online portfolio selection**
 12. **stationarity · stochastic volterra equation · ergodicity**
