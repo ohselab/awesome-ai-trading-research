@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1514** papers (S and A tier) from the live KB. Updated 2026-10-15.
+> Human-approved curation of the top **1516** papers (S and A tier) from the live KB. Updated 2026-10-15.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -518,7 +518,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (438)
+### B3. Portfolio Optimization (439)
 
 **S-tier**
 
@@ -783,6 +783,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Sharpe Ratio Analysis in High Dimensions: Residual-Based Nodewise Regression in Factor Models](https://arxiv.org/abs/2002.01800) - We provide a new theory for nodewise regression when the residuals from a fitted factor model are used.
 - [Eliciting Risk Aversion with Inverse Reinforcement Learning via Interactive Questioning](https://arxiv.org/abs/2308.08427) - We investigate a framework for robo-advisors to estimate non-expert clients' risk aversion using adaptive binary-choice questionnaires.
 - [Deep Learning for Constrained Utility Maximisation](https://arxiv.org/abs/2008.11757) - This paper proposes two algorithms for solving stochastic control problems with deep learning, with a focus on the utility maximisation problem.
+- [From Economic Explanation to Performance Improvement in Machine-Learning Portfolios](https://arxiv.org/abs/2610.15144) - To extend conventional model-level feature importance to economically meaningful portfolio outcomes and decisions, we propose a local first-order attribution-propagation framework that maps allocation-function.
 - [Enhancing a Risk Model by Adding Transient Statistical Factors](https://arxiv.org/abs/2605.12977) - Estimating the covariance of asset returns, i.e., the risk model, is a key component of financial portfolio construction and evaluation.
 - [Bridging Stochastic Control and Deep Hedging: Structural Priors for No-Transaction Band Networks](https://arxiv.org/abs/2603.29994) - This paper studies the problem of hedging and pricing a European call option under proportional transaction costs, from two complementary perspectives.
 - [Equilibrium strategies for stochastic control problems with higher-order moments and applications to portfolio selection](https://arxiv.org/abs/2504.04113) - In this paper we derive a novel characterization result for time-consistent stochastic control problems with higher-order moments, originally formulated by Wang et al.
@@ -964,7 +965,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 
-### B4. Financial Econometrics (284)
+### B4. Financial Econometrics (285)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1086,6 +1087,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Estimating the roughness exponent of stochastic volatility from discrete observations of the integrated variance](https://arxiv.org/abs/2307.02582) - We consider the problem of estimating the roughness of the volatility process in a stochastic volatility model that arises as a nonlinear function of fractional Brownian motion with drift.
 - [An adaptive volatility method for probabilistic forecasting and its application to the M6 financial forecasting competition](https://arxiv.org/abs/2303.01855) - In this paper, we address the problem of probabilistic forecasting using an adaptive volatility method rooted in classical time-varying volatility models and leveraging online stochastic optimization algorithms.
 - [Mod-Poisson approximation schemes: Applications to credit risk](https://arxiv.org/abs/2211.04436) - We introduce a new numerical approximation method for functionals of factor credit portfolio models based on the theory of mod-$φ$ convergence and mod-$φ$ approximation schemes.
+- [GROMM: Generative Risk-neutral Option Market Models](https://arxiv.org/abs/2610.16732) - We present a statically and dynamically arbitrage-free European option market model with smooth interpolation between option prices, based on the SANOS framework, and prove that its dynamics admit a unique strong.
 - [Dynamic Skewness in Stochastic Volatility Models: A Penalized Prior Approach](https://arxiv.org/abs/2508.10778) - Financial time series often exhibit skewness and heavy tails, making it essential to use models that incorporate these characteristics to ensure greater reliability in the results.
 - [SABR-Informed Multitask Gaussian Process: A Synthetic-to-Real Framework for Implied Volatility Surface Construction](https://arxiv.org/abs/2506.22888) - This study introduces a SABR-informed multitask Gaussian process for constructing implied volatility surfaces from sparse option quotes.
 - [Here, there and everywhere: state-dependent time-inconsistent stochastic control](https://arxiv.org/abs/2603.22022) - This paper addresses the challenge of time-inconsistent stochastic control within a continuous-time framework.
