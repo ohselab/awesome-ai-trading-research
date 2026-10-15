@@ -47,8 +47,8 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 5. **graph neural network · systemic risk · clustering**
 6. **financial time series · generative adversarial network · diffusion model**
 7. **distributionally robust optimization · optimal transport · wasserstein distance**
-8. **factor model · deep neural network · statistical arbitrage**
-9. **electricity price forecasting · online learning · probabilistic forecasting**
-10. **market efficiency · vector autoregression · trend following**
-11. **dependence structure · correlation · universal approximation**
-12. **kelly criterion · leverage · position sizing**
+8. **electricity price forecasting · online learning · probabilistic forecasting**
+9. **factor model · stock returns · factor investing**
+10. **market efficiency · vector autoregression · artificial intelligence**
+11. **deep neural network · linear programming · time series prediction**
+12. **dependence structure · correlation · universal approximation**
