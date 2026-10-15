@@ -6,19 +6,19 @@
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
-| A1 Technical Analysis | 57 | 47.3 | [Retail Trader&#39;s Ruin: An Anatomy of Popula](https://arxiv.org/abs/2607.20093) (64.7/B) |
-| A2 Algorithmic Trading | 942 | 53.9 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
-| A3 High-Frequency Trading (HFT) | 124 | 57.3 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1305 | 55.1 | [Capturing Smile Dynamics with the Quintic Vola](https://arxiv.org/abs/2503.14158) (79.3/A) |
-| B1 Factor Investing | 292 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
-| B2 Statistical Arbitrage | 113 | 57.3 | [Stealing profits: Spread-based temporal hierar](https://arxiv.org/abs/2609.23223) (76.5/A) |
-| B3 Portfolio Optimization | 2333 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 2523 | 53.2 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
+| A1 Technical Analysis | 58 | 47.6 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
+| A2 Algorithmic Trading | 943 | 53.8 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
+| A3 High-Frequency Trading (HFT) | 123 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
+| A4 Market Microstructure | 1307 | 55.1 | [Capturing Smile Dynamics with the Quintic Vola](https://arxiv.org/abs/2503.14158) (79.3/A) |
+| B1 Factor Investing | 293 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
+| B2 Statistical Arbitrage | 112 | 57.3 | [Stealing profits: Spread-based temporal hierar](https://arxiv.org/abs/2609.23223) (76.5/A) |
+| B3 Portfolio Optimization | 2335 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 2522 | 53.2 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
 | C1 Deep Learning Price Prediction | 959 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
-| C2 Reinforcement Learning Portfolio Management | 678 | 55.1 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
-| C3 NLP / Sentiment Analysis | 710 | 52.5 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
-| C4 LLM-based Trading Agents | 526 | 55.1 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
-| C5 Generative Models / Synthetic Data | 166 | 54.8 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
+| C2 Reinforcement Learning Portfolio Management | 678 | 55.0 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
+| C3 NLP / Sentiment Analysis | 709 | 52.5 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
+| C4 LLM-based Trading Agents | 525 | 55.1 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
+| C5 Generative Models / Synthetic Data | 164 | 54.7 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
 ## Key Methods
 
@@ -30,11 +30,11 @@ portfolio optimization (260), option pricing (247), limit order book (154), stoc
 
 ## Asset Classes
 
-none (2818), equity (1655), multi (1292), options (736), crypto (617), commodity (234), bond (196), futures (90), fx (82), etf (29)
+none (2820), equity (1655), multi (1290), options (736), crypto (617), commodity (234), bond (196), futures (90), fx (82), etf (29)
 
 ## Task Types
 
-analysis (3089), portfolio (1354), prediction (1200), risk (913), other (389), execution (213), generation (192), market_making (164), arbitrage (133), sentiment (102)
+analysis (3088), portfolio (1356), prediction (1199), risk (913), other (389), execution (213), generation (192), market_making (164), arbitrage (133), sentiment (102)
 
 ## Research Themes (graph communities)
 
