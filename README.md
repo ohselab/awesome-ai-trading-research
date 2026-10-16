@@ -25,7 +25,7 @@ computed in code.
 Before any paper appears here, its S/A pre-score is **re-evaluated with a frontier model and reviewed and approved
 by a human curator** at [OHSE AI Lab](https://ohselab.com). Only the approved S- and A-tier papers are published;
 lower tiers stay internal. Entities (methods, concepts, datasets) are extracted and clustered into the research
-themes below. Currently publishing **8 S-tier** and **1529 A-tier** papers.
+themes below. Currently publishing **8 S-tier** and **1532 A-tier** papers.
 
 ## Research Domains
 
@@ -55,7 +55,7 @@ Systems Trading & Quant R&D
 | ------------------------ | --------------------------------------- |
 | Relevant papers screened | 10794                                   |
 | S-tier (published)       | 8                                       |
-| A-tier (published)       | 1529                                    |
+| A-tier (published)       | 1532                                    |
 | Sub-domains              | 13                                      |
 | Scoring                  | 5-dimension composite (domain-weighted) |
 
