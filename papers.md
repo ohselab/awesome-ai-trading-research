@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1540** papers (S and A tier) from the live KB. Updated 2026-10-17.
+> Human-approved curation of the top **1541** papers (S and A tier) from the live KB. Updated 2026-10-17.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -985,7 +985,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 
-### B4. Financial Econometrics (291)
+### B4. Financial Econometrics (292)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1272,6 +1272,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Sharp Large Deviations and Gibbs Conditioning for Threshold Models in Portfolio Credit Risk](https://arxiv.org/abs/2509.19151) - We obtain sharp large deviation estimates for exceedance probabilities in dependent triangular array threshold models with a diverging number of latent factors.
 - [RieszNet and ForestRiesz: Automatic Debiased Machine Learning with Neural Nets and Random Forests](https://arxiv.org/abs/2110.03031) - Many causal and policy effects of interest are defined by linear functionals of high-dimensional or non-parametric regression functions.
 - [Inference of Binary Regime Models with Jump Discontinuities](https://arxiv.org/abs/1910.10606) - Identifying the instances of jumps in a discrete-time-series sample of a jump diffusion model is a challenging task.
+- [Fundamental Theorem of Discrete Asset Pricing](https://arxiv.org/abs/2610.21442) - Motivated by discrete price quotes in continuous time, we seek a fundamental theorem based on no arbitrage rather than a condition on limiting trading opportunities.
 - [Options on Bonds: Implied Volatilities from Affine Short-Rate Dynamics](https://arxiv.org/abs/2106.04518) - We derive an explicit asymptotic approximation for the implied volatilities of Call options written on bonds assuming the short-rate is described by an affine short-rate model.
 - [Time series copula models using d-vines and v-transforms](https://arxiv.org/abs/2006.11088) - An approach to modelling volatile financial return series using stationary d-vine copula processes combined with Lebesgue-measure-preserving transformations known as v-transforms is proposed.
 - [Crossing penalised CAViaR](https://arxiv.org/abs/2501.10564) - Dynamic quantiles, or Conditional Autoregressive Value at Risk (CAViaR) models, have been extensively studied at the individual level.
