@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1553** papers (S and A tier) from the live KB. Updated 2026-10-19.
+> Human-approved curation of the top **1561** papers (S and A tier) from the live KB. Updated 2026-10-19.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -221,7 +221,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (207)
+### A4. Market Microstructure (209)
 
 
 - [Capturing Smile Dynamics with the Quintic Volatility Model: SPX, Skew-Stickiness Ratio and VIX](https://arxiv.org/abs/2503.14158) - We introduce the two-factor Quintic Ornstein-Uhlenbeck (OU) model, where volatility is modelled as a degree-five polynomial of the sum of two Ornstein-Uhlenbeck processes driven by the same Brownian motion, each.
@@ -361,6 +361,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Mathematics of Volatility Surfaces](https://arxiv.org/abs/2608.05198) - This paper develops a unified mathematical theory of implied, local, and learned volatility surfaces.
 - [Optimal Cross-Correlation Estimates from Asynchronous Tick-by-Tick Trading Data](https://arxiv.org/abs/2303.16153) - Given two time series, A and B, sampled asynchronously at different times {t_A_i} and {t_B_j}, termed "ticks", how can one best estimate the correlation coefficient ρbetween changes in A and B?
 - [Not All LPs Are Equal: The Active-Passive Gap in Automated Market Maker Liquidity Provision](https://arxiv.org/abs/2609.37963) - Liquidity provision in automated market makers is typically analyzed at the pool level, implicitly assuming LP homogeneity.
+- [Slow decay of impact in equity markets: insights from the ANcerno database](https://arxiv.org/abs/1901.05332) - We present an empirical study of price reversion after the executed metaorders.
 - [The Cost of a Free Lunch: Evidence from U.S. Derivatives Markets](https://arxiv.org/abs/2604.19604) - Put-call parity is a terminal-payoff identity; quoted residuals against traded futures are near zero.
 - [Detecting Multilevel Manipulation from Limit Order Book via Cascaded Contrastive Representation Learning](https://arxiv.org/abs/2508.17086) - Trade-based manipulation (TBM) undermines the fairness and stability of financial markets drastically.
 - [Optimal Liquidation with Signals: the General Propagator Case](https://arxiv.org/abs/2211.00447) - We consider a class of optimal liquidation problems where the agent's transactions create transient price impact driven by a Volterra-type propagator along with temporary price impact.
@@ -388,6 +389,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Risk-Based Auto-Deleveraging](https://arxiv.org/abs/2603.15963) - Auto-deleveraging (ADL) mechanisms are a critical yet understudied component of risk management on cryptocurrency futures exchanges.
 - [Linking Path-Dependent and Stochastic Volatility Models](https://arxiv.org/abs/2510.02024) - We explore a link between stochastic volatility (SV) and path-dependent volatility (PDV) models.
 - [Unwinding Toxic Flow with Partial Information](https://arxiv.org/abs/2407.04510) - We consider a central trading desk which aggregates the inflow of clients' orders with unobserved toxicity, i.e.
+- [Queue-reactive Hawkes models for the order flow](https://arxiv.org/abs/1901.08938) - In this work we introduce two variants of multivariate Hawkes models with an explicit dependency on various queue sizes aimed at modeling the stochastic time evolution of a limit order book.
 - [Market Making and Transient Impact in Spot FX](https://arxiv.org/abs/2601.13421) - Dealers in foreign exchange markets provide bid and ask prices to their clients at which they are happy to buy and sell, respectively.
 - [Kyle's Model with Stochastic Liquidity](https://arxiv.org/abs/2204.11069) - We construct an equilibrium for the continuous time Kyle's model with stochastic liquidity, a general distribution of the fundamental price, and correlated stock and volatility dynamics.
 - [Learning the Spoofability of Limit Order Books With Interpretable Probabilistic Neural Networks](https://arxiv.org/abs/2504.15908) - This paper investigates real-time detection of spoofing activity in limit order books, focusing on cryptocurrency centralized exchanges.
@@ -505,7 +507,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (24)
+### B2. Statistical Arbitrage (25)
 
 
 - [Stealing profits: Spread-based temporal hierarchy forecasting for day-ahead electricity markets](https://arxiv.org/abs/2609.23223) - Day-ahead electricity price forecasts support trading and storage decisions, but for battery arbitrage predicting intraday price spreads is more relevant than predicting individual hourly prices.
@@ -514,6 +516,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Interpretable Company Similarity with Sparse Autoencoders](https://arxiv.org/abs/2412.02605) - Determining company similarity is a vital task in finance, underpinning risk management, hedging, and portfolio diversification.
 - [Statistical Arbitrage Risk Premium by Machine Learning](https://arxiv.org/abs/2103.09987) - How to hedge factor risks without knowing the identities of the factors?
 - [Trading multiple mean reversion](https://arxiv.org/abs/2009.09816) - How should one construct a portfolio from multiple mean-reverting assets?
+- [High-dimensional statistical arbitrage with factor models and stochastic control](https://arxiv.org/abs/1901.09309) - The present paper provides a study of high-dimensional statistical arbitrage that combines factor models with the tools from stochastic control, obtaining closed-form optimal strategies which are both interpretable.
 - [Model-free Analysis of Dynamic Trading Strategies](https://arxiv.org/abs/2011.02870) - We introduce a model-free approach for analyzing the risk and return for a broad class of dynamic trading strategies, including pairs trading, mean-reversion trading and other statistical arbitrage strategies, in.
 - [Graph Learning for Foreign Exchange Rate Prediction and Statistical Arbitrage](https://arxiv.org/abs/2508.14784) - We propose a two-step graph learning approach for foreign exchange statistical arbitrages (FXSAs), addressing two key gaps in prior studies: the absence of graph-learning methods for foreign exchange rate prediction.
 - [A closed-form solution for optimal mean-reverting trading strategies](https://arxiv.org/abs/2003.10502) - When prices reflect all available information, they oscillate around an equilibrium level.
@@ -533,7 +536,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (451)
+### B3. Portfolio Optimization (454)
 
 **S-tier**
 
@@ -710,6 +713,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Leveraged positions on decentralized lending platforms](https://arxiv.org/abs/2601.14005) - We develop a mathematical framework to optimize leveraged staking ("loopy") strategies in Decentralized Finance (DeFi), in which a staked asset is supplied as collateral, the underlying is borrowed and re-staked, and.
 - [Optimal Capital Deployment Under Stochastic Deal Arrivals: A Continuous-Time ADP Approach](https://arxiv.org/abs/2508.10300) - Suppose you are a fund manager with \$100 million to deploy and two years to invest it.
 - [Battery valuation on electricity intraday markets with liquidity costs](https://arxiv.org/abs/2412.15959) - In this paper, we propose a complete modelling framework to value several batteries in the electricity intraday market at the trading session scale.
+- [Adapted Wasserstein Distances and Stability in Mathematical Finance](https://arxiv.org/abs/1901.07450) - Assume that an agent models a financial asset through a measure Q with the goal to price / hedge some derivative or optimize some expected utility.
 - [Emissions-Robust Portfolios](https://arxiv.org/abs/2601.06507) - We study portfolio choice when firm-level emissions intensities are measured with error.
 - [Optimal positioning in derivative securities in incomplete markets](https://arxiv.org/abs/2403.00139) - This paper analyzes a problem of optimal static hedging using derivatives in incomplete markets.
 - [Risk Budgeting Portfolios from Simulations](https://arxiv.org/abs/2302.01196) - Risk budgeting is a portfolio strategy where each asset contributes a prespecified amount to the aggregate risk of the portfolio.
@@ -760,6 +764,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Online Estimation and Optimization of Utility-Based Shortfall Risk](https://arxiv.org/abs/2111.08805) - Utility-Based Shortfall Risk (UBSR) is a risk metric that is increasingly popular in financial applications, owing to certain desirable properties that it enjoys.
 - [$N$-player and Mean-field Games in Itô-diffusion Markets with Competitive or Homophilous Interaction](https://arxiv.org/abs/2106.00581) - In Itô-diffusion environments, we introduce and analyze $N$-player and common-noise mean-field games in the context of optimal portfolio choice in a common market.
 - [Refined model of the covariance/correlation matrix between securities](https://arxiv.org/abs/2001.08911) - A new methodology has been introduced to clean the correlation matrix of single stocks returns based on a constrained principal component analysis using financial data.
+- [A Mean Field Game of Portfolio Trading and Its Consequences On Perceived Correlations](https://arxiv.org/abs/1902.09606) - This paper goes beyond the optimal trading Mean Field Game model introduced by Pierre Cardaliaguet and Charles-Albert Lehalle in [Cardaliaguet, P.
 - [Portfolio Optimization with Sparse Multivariate Modelling](https://arxiv.org/abs/2103.15232) - Portfolio optimization approaches inevitably rely on multivariate modeling of markets and the economy.
 - [Mean-variance portfolio selection with tracking error penalization](https://arxiv.org/abs/2009.08214) - This paper studies a variation of the continuous-time mean-variance portfolio selection where a tracking-error penalization is added to the mean-variance criterion.
 - [Adversarial Training for Deep Hedging in Nonstationary Markets](https://arxiv.org/abs/2610.07162) - Deep hedging learns trading policies from historical or simulated market trajectories, yet under nonstationarity these training paths may not represent future market conditions.
@@ -936,6 +941,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Universal Risk Budgeting](https://arxiv.org/abs/2106.10030) - I juxtapose Cover's vaunted universal portfolio selection algorithm (Cover 1991) with the modern representation (Qian 2016; Roncalli 2013) of a portfolio as a certain allocation of risk among the available assets.
 - [Portfolio Allocation under Asymmetric Dependence in Asset Returns using Local Gaussian Correlations](https://arxiv.org/abs/2106.12425) - It is well known that there are asymmetric dependence structures between financial returns.
 - [Low-rank tensor approximation for Chebyshev interpolation in parametric option pricing](https://arxiv.org/abs/1902.04367) - Treating high dimensionality is one of the main challenges in the development of computational methods for solving problems arising in finance, where tasks such as pricing, calibration, and risk assessment need to be.
+- [Concentration bounds for CVaR estimation: The cases of light-tailed and heavy-tailed distributions](https://arxiv.org/abs/1901.00997) - Conditional Value-at-Risk (CVaR) is a widely used risk metric in applications such as finance.
 - [Large-scale Time-Varying Portfolio Optimisation using Graph Attention Networks](https://arxiv.org/abs/2407.15532) - Apart from assessing individual asset performance, investors in financial markets also need to consider how a set of firms performs collectively as a portfolio.
 - [Cost-efficient Payoffs under Model Ambiguity](https://arxiv.org/abs/2207.02948) - Dybvig (1988a,b) solves in a complete market setting the problem of finding a payoff that is cheapest possible in reaching a given target distribution ("cost-efficient payoff").
 - [Multicriteria asset allocation in practice](https://arxiv.org/abs/2103.10958) - In this paper we consider the strategic asset allocation of an insurance company.
@@ -992,7 +998,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 
-### B4. Financial Econometrics (297)
+### B4. Financial Econometrics (299)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1059,6 +1065,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Non-parametric online market regime detection and regime clustering for multidimensional and path-dependent data structures](https://arxiv.org/abs/2306.15835) - In this work we present a non-parametric online market regime detection method for multidimensional data structures using a path-wise two-sample test derived from a maximum mean discrepancy-based similarity metric on.
 - [A nonparametric test for rough volatility](https://arxiv.org/abs/2407.10659) - We develop a nonparametric test for deciding whether volatility of an asset follows a standard semimartingale process, with paths of finite quadratic variation, or a rough process with paths of infinite quadratic.
 - [Realised Volatility Forecasting: Machine Learning via Financial Word Embedding](https://arxiv.org/abs/2108.00480) - We examine whether financial news can improve realised volatility forecasting using a parsimonious NLP-based framework that incorporates specialised financial word embeddings alongside general-purpose alternatives.
+- [Deep Learning Volatility](https://arxiv.org/abs/1901.09647) - We present a neural network based calibration method that performs the calibration task within a few milliseconds for the full implied volatility surface.
 - [The rough Hawkes Heston stochastic volatility model](https://arxiv.org/abs/2210.12393) - We study an extension of the Heston stochastic volatility model that incorporates rough volatility and jump clustering phenomena.
 - [Measure-valued processes for energy markets](https://arxiv.org/abs/2210.09331) - We introduce a framework that allows to employ (non-negative) measure-valued processes for energy market modeling, in particular for electricity and gas futures.
 - [Option Pricing on Automated Market Maker Tokens](https://arxiv.org/abs/2603.29763) - We derive the stochastic price process for tokens whose sole price discovery mechanism is a constant-product automated market maker (AMM).
@@ -1236,6 +1243,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asymptotic universal moment matching properties of normal distributions](https://arxiv.org/abs/2508.03790) - Moment matching is an easy-to-implement and usually effective method to reduce variance of Monte Carlo simulation estimates.
 - [Transfer Learning Across Fixed-Income Product Classes](https://arxiv.org/abs/2505.07676) - We propose a framework for transfer learning of discount curves across different fixed-income product classes.
 - [Short Selling with Margin Risk and Recall Risk](https://arxiv.org/abs/1903.11804) - Short sales are regarded as negative purchases in textbook asset pricing theory.
+- [Dynamic tail inference with log-Laplace volatility](https://arxiv.org/abs/1901.02419) - We propose a family of models that enable predictive estimation of time-varying extreme event probabilities in heavy-tailed and nonlinearly dependent time series.
 - [Differential Machine Learning for 0DTE Options with Stochastic Volatility and Jumps](https://arxiv.org/abs/2603.07600) - We present a differential machine learning method for zero-days-to-expiry (0DTE) options under a stochastic-volatility jump-diffusion model.
 - [Proof-Carrying No-Arbitrage Surfaces: Constructive PCA-Smolyak Meets Chain-Consistent Diffusion with c-EMOT Certificates](https://arxiv.org/abs/2511.09175) - We study the construction of SPX--VIX (multi\textendash product) option surfaces that are simultaneously free of static arbitrage and dynamically chain\textendash consistent across maturities.
 - [Proof-of-Stake Dynamics: The Elusive Price Anchor and Endogenous Volatility Harvesting](https://arxiv.org/abs/2607.16622) - In this paper, we develop an open-economy macroeconomic model of a Proof-of-Stake network to analyze nominal token-price dynamics and the systemic effects of speculative capital.
