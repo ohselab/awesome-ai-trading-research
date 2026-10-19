@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1585** papers (S and A tier) from the live KB. Updated 2026-10-20.
+> Human-approved curation of the top **1589** papers (S and A tier) from the live KB. Updated 2026-10-20.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -518,11 +518,12 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (24)
+### B2. Statistical Arbitrage (25)
 
 
 - [Stealing profits: Spread-based temporal hierarchy forecasting for day-ahead electricity markets](https://arxiv.org/abs/2609.23223) - Day-ahead electricity price forecasts support trading and storage decisions, but for battery arbitrage predicting intraday price spreads is more relevant than predicting individual hourly prices.
 - [The Elasticity of Quantitative Investment](https://arxiv.org/abs/2303.14533) - What is the demand elasticity of statistical arbitrageurs that invest according to the advice of modern cross-sectional asset pricing models?
+- [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) - We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts.
 - [Deep Learning Statistical Arbitrage](https://arxiv.org/abs/2106.04028) - Statistical arbitrage exploits temporal price differences between similar assets.
 - [Interpretable Company Similarity with Sparse Autoencoders](https://arxiv.org/abs/2412.02605) - Determining company similarity is a vital task in finance, underpinning risk management, hedging, and portfolio diversification.
 - [Statistical Arbitrage Risk Premium by Machine Learning](https://arxiv.org/abs/2103.09987) - How to hedge factor risks without knowing the identities of the factors?
@@ -546,7 +547,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (459)
+### B3. Portfolio Optimization (460)
 
 **S-tier**
 
@@ -629,6 +630,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Pushing the Efficiency-Regret Pareto Frontier for Online Learning of Portfolios and Quantum States](https://arxiv.org/abs/2202.02765) - We revisit the classical online portfolio selection problem.
 - [Damped Online Newton Step for Portfolio Selection](https://arxiv.org/abs/2202.07574) - We revisit the classic online portfolio selection problem, where at each round a learner selects a distribution over a set of portfolios to allocate its wealth.
 - [Building arbitrage-free implied volatility: Sinkhorn's algorithm and variants](https://arxiv.org/abs/1902.04456) - We consider the classical problem of building an arbitrage-free implied volatility surface from bid-ask quotes.
+- [Same Person, Different Advice: Auditing LLM Financial Advice with Repeated Risk-Tolerance Responses](https://arxiv.org/abs/2610.23060) - AI financial advisers set a client's stock allocation largely from one stated-risk question, yet people do not answer it the same way twice: in a national US panel, 41% of households chose a different answer two.
 - [Traveling Waves in Equity Markets with Rank-Based Entry and Exit](https://arxiv.org/abs/2608.27156) - We model equity markets using geometric Brownian particles entering and exiting at rank-dependent intensities.
 - [Robust Asset-Liability Management](https://arxiv.org/abs/2310.00553) - How should financial institutions hedge their balance sheets against interest rate risk when managing long-term assets and liabilities?
 - [Distributionally Robust Martingale Optimal Transport](https://arxiv.org/abs/2106.07191) - We study the problem of bounding path-dependent expectations (within any finite time horizon $d$) over the class of discrete-time martingales whose marginal distributions lie within a prescribed tolerance of a given.
@@ -1013,7 +1015,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 
-### B4. Financial Econometrics (298)
+### B4. Financial Econometrics (299)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1244,6 +1246,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Quantifying firm-level economic systemic risk from nation-wide supply networks](https://arxiv.org/abs/2104.07260) - Crises like COVID-19 or the Japanese earthquake in 2011 exposed the fragility of corporate supply networks.
 - [Short Rate Dynamics: A Fed Funds and SOFR perspective](https://arxiv.org/abs/2101.04308) - The Secured Overnight Funding Rate (SOFR) is becoming the main Risk-Free Rate benchmark in US dollars, thus interest rate term structure models need to be updated to reflect the key features exhibited by the dynamics.
 - [Short-term barrier option price expansion](https://arxiv.org/abs/2610.00340) - We derive a short-maturity expansion for up-and-out put barrier option prices under continuous stochastic volatility when the strike and the barrier approach the spot at the diffusive scale.
+- [Market Efficiency in a Changing Asset Population: Mobility, Entry, and Survival over Cryptocurrency's Full History](https://arxiv.org/abs/2610.23283) - Weak-form efficiency implies symmetry restrictions on the Markov chain governing movement across the cryptocurrency capitalisation distribution.
 - [A Risk-Neutral Neural Operator for Arbitrage-Free SPX-VIX Term Structures](https://arxiv.org/abs/2511.06451) - We propose ARBITER, a risk-neutral neural operator for learning joint SPX-VIX term structures under no-arbitrage constraints.
 - [Long memory score-driven models as approximations for rough Ornstein-Uhlenbeck processes](https://arxiv.org/abs/2509.09105) - This paper investigates the continuous-time limit of score-driven models with long memory.
 - [Structured factor copulas for modeling the systemic risk of European and United States banks](https://arxiv.org/abs/2401.03443) - In this paper, we employ Credit Default Swaps (CDS) to model the joint and conditional distress probabilities of banks in Europe and the U.S.
@@ -1455,7 +1458,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (82)
+### C3. NLP / Sentiment Analysis (83)
 
 
 - [TriAgent: Divergence-Aware Multi-Agent Committees for Cost-Efficient Financial Sentiment Analysis](https://arxiv.org/abs/2607.19794) - Production LLM-based financial sentiment analysis faces a structural cost trap: most queries are trivially classifiable, yet expensive cloud reasoners process them all, and the bill scales linearly with user count.
@@ -1492,6 +1495,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [VideoConviction: A Multimodal Benchmark for Human Conviction and Stock Market Recommendations](https://arxiv.org/abs/2507.08104) - Social media has amplified the reach of financial influencers known as "finfluencers," who share stock recommendations on platforms like YouTube.
 - [Buy the Rumor, Sell the News: When Is News Priced In?](https://arxiv.org/abs/2608.14014) - Two old market sayings hold that news is already priced in by the time it is published, and that the rumor is bought while the news is sold.
 - [From Transcripts to Insights: Uncovering Corporate Risks Using Generative AI](https://arxiv.org/abs/2310.17721) - We explore the value of generative AI tools, such as ChatGPT, in helping investors uncover dimensions of corporate risk.
+- [Reading the News Without Hindsight: NoLBERT Topics and the Cross-Section of Stock Returns](https://arxiv.org/abs/2610.22745) - Language models that read financial news are usually trained on text from the same years used to test them, so a backtest can reward hindsight.
 - [FinLoRA: Benchmarking LoRA Methods for Fine-Tuning LLMs on Financial Datasets](https://arxiv.org/abs/2505.19819) - Low-rank adaptation (LoRA) methods show great potential for scaling pre-trained general-purpose Large Language Models (LLMs) to hundreds or thousands of use scenarios.
 - [Temporal Leakage in Financial News NLP: A Multi-Architecture Audit with a Regime-Specific M&A Signal](https://arxiv.org/abs/2608.17223) - Financial-news direction prediction has become a popular NLP benchmark, yet reported gains depend critically on whether the train-test split is chronological or random, i.e., on temporal leakage.
 - [Predicting Corporate Risk by Jointly Modeling Company Networks and Dialogues in Earnings Conference Calls](https://arxiv.org/abs/2206.06174) - Earnings conference calls are significant information events for volatility forecasting, which is essential for financial risk management and asset pricing.
