@@ -43,12 +43,12 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 1. **reinforcement learning · portfolio optimization · stochastic control**
 2. **deep learning · option pricing · neural network**
 3. **large language model · machine learning · transformer**
-4. **limit order book · market making · market impact**
+4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · clustering**
-6. **financial time series · generative adversarial network · diffusion model**
-7. **distributionally robust optimization · optimal transport · wasserstein distance**
-8. **electricity price forecasting · online learning · probabilistic forecasting**
-9. **market efficiency · vector autoregression · multifractality**
-10. **factor model · stock returns · momentum**
-11. **stochastic optimization · linear programming · stochastic dominance**
-12. **kelly criterion · leverage · position sizing**
+6. **volatility forecasting · financial time series · garch**
+7. **electricity price forecasting · online learning · probabilistic forecasting**
+8. **distributionally robust optimization · optimal transport · wasserstein distance**
+9. **factor model · stock returns · momentum**
+10. **market efficiency · vector autoregression · multifractality**
+11. **dependence structure · correlation · universal approximation**
+12. **stochastic optimization · linear programming · stochastic dominance**
