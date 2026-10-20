@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1599** papers (S and A tier) from the live KB. Updated 2026-10-21.
+> Human-approved curation of the top **1601** papers (S and A tier) from the live KB. Updated 2026-10-21.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -552,7 +552,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (461)
+### B3. Portfolio Optimization (462)
 
 **S-tier**
 
@@ -626,6 +626,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asymptotic methods for transaction costs](https://arxiv.org/abs/2407.07100) - We propose a general approximation method for determining optimal trading strategies in markets with proportional transaction costs, with a polynomial approximation of the residual value function.
 - [Variable Clustering via Distributionally Robust Nodewise Regression](https://arxiv.org/abs/2212.07944) - We study a multi-factor block model for variable clustering and connect it to regularized subspace clustering through a distributionally robust version of nodewise regression.
 - [Risk Parity Portfolios with Skewness Risk: An Application to Factor Investing and Alternative Risk Premia](https://arxiv.org/abs/2202.10721) - This article develops a model that takes into account skewness risk in risk parity portfolios.
+- [Optimal Trading Filters and the Value of Predictive Signals](https://arxiv.org/abs/2610.24558) - The value of a forecast depends on its accuracy, but also on its actionability.
 - [Data-driven integration of norm-penalized mean-variance portfolios](https://arxiv.org/abs/2112.07016) - Mean-variance optimization (MVO) is known to be sensitive to estimation error in its inputs.
 - [Nested Clustered Optimization Is One End of a Schur Bridge, and the Interior Is Sometimes Provably Better](https://arxiv.org/abs/2609.21271) - Nested clustered optimization allocates within each cluster from the cluster's own covariance block and then across the resulting cluster portfolios.
 - [Gradient-based Stochastic Optimization of Utility-based Shortfall Risk](https://arxiv.org/abs/2506.01101) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR).
@@ -1021,7 +1022,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 
-### B4. Financial Econometrics (301)
+### B4. Financial Econometrics (302)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1180,6 +1181,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic functional time-series forecasts of foreign exchange implied volatility surfaces](https://arxiv.org/abs/2107.14026) - This paper presents static and dynamic versions of univariate, multivariate, and multilevel functional time-series methods to forecast implied volatility surfaces in foreign exchange markets.
 - [Time series models with infinite-order partial copula dependence](https://arxiv.org/abs/2107.00960) - Stationary and ergodic time series can be constructed using an s-vine decomposition based on sets of bivariate copula functions.
 - [Bayesian Inference on Volatility in the Presence of Infinite Jump Activity and Microstructure Noise](https://arxiv.org/abs/1909.04853) - Volatility estimation based on high-frequency data is key to accurately measure and control the risk of financial assets.
+- [Arbitrage-Free Implied Volatility Surface Reconstruction via Additive Martingales](https://arxiv.org/abs/2610.25671) - This work focuses on reconstructing a continuous implied volatility (IV) surface from a small number of option quotes, a fundamental task for option pricing and risk management.
 - [Transfer Learning (Il)liquidity](https://arxiv.org/abs/2512.11731) - The estimation of the Risk Neutral Density (RND) implicit in option prices is challenging, especially in illiquid markets.
 - [Selective Forgetting in Option Calibration: An Operator-Theoretic Gauss-Newton Framework](https://arxiv.org/abs/2511.14980) - Calibration of option pricing models is routinely repeated as markets evolve, yet modern systems lack an operator for removing data from a calibrated model without full retraining.
 - [Wasserstein-Barycentric Interaction Fields for Spatial Factor Models: Evidence from Language-Model Representations](https://arxiv.org/abs/2608.29669) - Spatial return models take the interaction matrix as given and leave feedback uninterpreted.
