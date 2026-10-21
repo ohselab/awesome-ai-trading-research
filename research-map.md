@@ -45,9 +45,9 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 3. **large language model · machine learning · transformer**
 4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · clustering**
-6. **volatility forecasting · financial time series · garch**
-7. **electricity price forecasting · online learning · probabilistic forecasting**
-8. **distributionally robust optimization · optimal transport · wasserstein distance**
+6. **volatility forecasting · garch · lstm**
+7. **distributionally robust optimization · optimal transport · wasserstein distance**
+8. **electricity price forecasting · online learning · probabilistic forecasting**
 9. **factor model · stock returns · momentum**
 10. **market efficiency · vector autoregression · multifractality**
 11. **dependence structure · correlation · universal approximation**
