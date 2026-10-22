@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1621** papers (S and A tier) from the live KB. Updated 2026-10-22.
+> Human-approved curation of the top **1630** papers (S and A tier) from the live KB. Updated 2026-10-22.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -230,8 +230,13 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (219)
+### A4. Market Microstructure (224)
 
+**S-tier**
+
+- [LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models](https://arxiv.org/abs/2610.27100) - Realistic market impact is essential for generative limit order book (LOB) models to serve as world models for trading agents.
+
+**A-tier**
 
 - [Capturing Smile Dynamics with the Quintic Volatility Model: SPX, Skew-Stickiness Ratio and VIX](https://arxiv.org/abs/2503.14158) - We introduce the two-factor Quintic Ornstein-Uhlenbeck (OU) model, where volatility is modelled as a degree-five polynomial of the sum of two Ornstein-Uhlenbeck processes driven by the same Brownian motion, each.
 - [Volatility Parametrizations with Random Coefficients: Analytic Flexibility for Implied Volatility Surfaces](https://arxiv.org/abs/2411.04041) - It is a market practice to express market-implied volatilities in some parametric form.
@@ -374,6 +379,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [An Empirical Study of Market Inefficiencies in Uniswap and SushiSwap](https://arxiv.org/abs/2203.07774) - Decentralized exchanges are revolutionizing finance.
 - [Cross-Impact of Order Flow Imbalance in Equity Markets](https://arxiv.org/abs/2112.13213) - We investigate the impact of order flow imbalance (OFI) on price movements in equity markets in a multi-asset setting.
 - [The Delta of a Variance Swap](https://arxiv.org/abs/2609.08959) - We define the variance swap delta as the sensitivity of the price of variance to a change in underlying price.
+- [Mid-price estimation for European corporate bonds: a particle filtering approach](https://arxiv.org/abs/1810.05884) - In most illiquid markets, there is no obvious proxy for the market price of an asset.
 - [Strict universality of the square-root law in price impact across stocks: a complete survey of the Tokyo stock exchange](https://arxiv.org/abs/2411.13965) - Universal power laws have been scrutinised in physics and beyond, and a long-standing debate exists in econophysics regarding the strict universality of the nonlinear price impact, commonly referred to as the.
 - [The Mathematics of Volatility Surfaces](https://arxiv.org/abs/2608.05198) - This paper develops a unified mathematical theory of implied, local, and learned volatility surfaces.
 - [Optimal Cross-Correlation Estimates from Asynchronous Tick-by-Tick Trading Data](https://arxiv.org/abs/2303.16153) - Given two time series, A and B, sampled asynchronously at different times {t_A_i} and {t_B_j}, termed "ticks", how can one best estimate the correlation coefficient ρbetween changes in A and B?
@@ -381,6 +387,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Cost of a Free Lunch: Evidence from U.S. Derivatives Markets](https://arxiv.org/abs/2604.19604) - Put-call parity is a terminal-payoff identity; quoted residuals against traded futures are near zero.
 - [Detecting Multilevel Manipulation from Limit Order Book via Cascaded Contrastive Representation Learning](https://arxiv.org/abs/2508.17086) - Trade-based manipulation (TBM) undermines the fairness and stability of financial markets drastically.
 - [Optimal Liquidation with Signals: the General Propagator Case](https://arxiv.org/abs/2211.00447) - We consider a class of optimal liquidation problems where the agent's transactions create transient price impact driven by a Volterra-type propagator along with temporary price impact.
+- [Closed-form approximations in multi-asset market making](https://arxiv.org/abs/1810.04383) - A large proportion of market making models derive from the seminal model of Avellaneda and Stoikov.
 - [When Quotes Crumble: Detecting Transient Mechanical Liquidity Erosion in Limit Order Books](https://arxiv.org/abs/2604.21993) - We study the detection of transient liquidity erosion ("crumbling quotes") in electronic limit order books, where observable quote deterioration may reflect either mechanical liquidity withdrawal or informational.
 - [The Negative Drift of a Limit Order Fill](https://arxiv.org/abs/2407.16527) - Market making refers to a form of trading in financial markets characterized by passive orders which add liquidity to limit order books.
 - [Fragmentation and optimal liquidity supply on decentralized exchanges](https://arxiv.org/abs/2307.13772) - We investigate how liquidity providers (LPs) choose between high- and low-fee trading venues, in the face of a fixed common gas cost.
@@ -403,6 +410,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Liquidity-free implied volatilities: an approach using conic finance](https://arxiv.org/abs/2110.11718) - We consider the problem of calculating risk-neutral implied volatilities of European options without relying on option mid prices but solely on bid and ask prices.
 - [Event History Over Scale: Compact Transformers for Low-Latency Limit Order Book Forecasting](https://arxiv.org/abs/2610.02917) - Short-horizon price-trend prediction from limit order books in equity and intraday electricity markets requires models that combine predictive quality with low single-sample latency and a small serialized model size.
 - [Risk-Based Auto-Deleveraging](https://arxiv.org/abs/2603.15963) - Auto-deleveraging (ADL) mechanisms are a critical yet understudied component of risk management on cryptocurrency futures exchanges.
+- [When and How Order-Flow Interventions Work After Dealers Adapt](https://arxiv.org/abs/2610.18158) - Learning dealer agents can settle on persistently wide quotes, raising what customers pay to trade.
 - [Linking Path-Dependent and Stochastic Volatility Models](https://arxiv.org/abs/2510.02024) - We explore a link between stochastic volatility (SV) and path-dependent volatility (PDV) models.
 - [Unwinding Toxic Flow with Partial Information](https://arxiv.org/abs/2407.04510) - We consider a central trading desk which aggregates the inflow of clients' orders with unobserved toxicity, i.e.
 - [On a Simple Relationship Between Order Imbalance, Skew and Width in Over-The-Counter Trading](https://arxiv.org/abs/2608.07690) - We consider a market maker who can only obtain and dispose of inventory by responding to a sequence of sealed-bid enquiries, and whose customers arrive with imbalanced intent: sellers more often than buyers, or the.
@@ -439,6 +447,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Double-Edged Sword of Short-Selling Bans](https://arxiv.org/abs/2609.08881) - We develop a theoretical model that endogenizes the regulator's decision to impose short-selling bans to prevent large stock price declines.
 - [A Unified Theory of Ownership Concentration, Overlap, and Dependence](https://arxiv.org/abs/2605.26740) - Ownership concentration is not a scalar.
 - [A Model of Market Making and Price Impact](https://arxiv.org/abs/2101.01388) - Traders constantly consider the price impact associated with changing their positions.
+- [Repurposing Deep Limit Order Book Forecasting for Scenario-Conditioned Market Impact Modeling](https://arxiv.org/abs/2609.16930) - Deep Limit Order Book forecasting models capture nonlinear market dynamics, but their ability to quantify the effects of counterfactual order book messages has not been systematically validated.
 - [Fill-Side Non-Retail Trading on Polymarket: An Empirical Study of Behavioral Tiers and Microstructure Signatures Under Quote-Attribution Constraints](https://arxiv.org/abs/2605.11640) - Prediction markets cannot exist without market makers, arbitrageurs, and other non-retail liquidity providers, yet the supply-side microstructure of Polymarket-class venues has not been characterized at on-chain.
 - [am-AMM: An Auction-Managed Automated Market Maker](https://arxiv.org/abs/2403.03367) - Automated market makers (AMMs) have emerged as the dominant market mechanism for trading on decentralized exchanges implemented on blockchains.
 - [Learning to simulate realistic limit order book markets from data as a World Agent](https://arxiv.org/abs/2210.09897) - Multi-agent market simulators usually require careful calibration to emulate real markets, which includes the number and the type of agents.
@@ -456,7 +465,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (64)
+### B1. Factor Investing (65)
 
 **S-tier**
 
@@ -505,6 +514,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Re-evaluating Short- and Long-Term Trend Factors in CTA Replication: A Bayesian Graphical Approach](https://arxiv.org/abs/2507.15876) - Commodity Trading Advisors (CTAs) have historically relied on trend-following rules that operate on vastly different horizons from long-term breakouts that capture major directional moves to short-term momentum.
 - [From Feedback Loops to Policy Updates: Reinforcement Fine-Tuning for LLM-Based Alpha Factor Discovery](https://arxiv.org/abs/2605.15412) - Modern quantitative trading increasingly relies on systematic models to extract predictive signals from large-scale financial data, where alpha factor discovery plays a central role in transforming market.
 - [Common Risk Factors in Decentralized AI Subnets](https://arxiv.org/abs/2603.29751) - I derive a size premium from the constant-product automated market maker used to price Bittensor subnet tokens and test the prediction using daily data on 128 subnets.
+- [Asset Price Distributions and Efficient Markets](https://arxiv.org/abs/1810.12840) - We explore a decomposition in which returns on a large class of portfolios relative to the market depend on a smooth non-negative drift and changes in the asset price distribution.
 - [Style Miner: Find Significant and Stable Explanatory Factors in Time Series with Constrained Reinforcement Learning](https://arxiv.org/abs/2303.11716) - In high-dimensional time-series analysis, it is essential to have a set of key factors (namely, the style factors) that explain the change of the observed variable.
 - [AlphaRLM: Aligning Language Models for Literature-Grounded Symbolic Factor Discovery](https://arxiv.org/abs/2610.14959) - Formulaic alpha mining seeks to discover executable expressions that capture predictive market signals in a vast, noisy search space.
 - [Betting Against (Bad) Beta](https://arxiv.org/abs/2409.00416) - Frazzini and Pedersen (2014) Betting Against Beta (BAB) factor is based on the idea that high beta assets trade at a premium and low beta assets trade at a discount due to investor funding constraints.
@@ -528,7 +538,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (27)
+### B2. Statistical Arbitrage (26)
 
 
 - [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) - We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts.
@@ -540,7 +550,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Trading multiple mean reversion](https://arxiv.org/abs/2009.09816) - How should one construct a portfolio from multiple mean-reverting assets?
 - [Model-free Analysis of Dynamic Trading Strategies](https://arxiv.org/abs/2011.02870) - We introduce a model-free approach for analyzing the risk and return for a broad class of dynamic trading strategies, including pairs trading, mean-reversion trading and other statistical arbitrage strategies, in.
 - [Graph Learning for Foreign Exchange Rate Prediction and Statistical Arbitrage](https://arxiv.org/abs/2508.14784) - We propose a two-step graph learning approach for foreign exchange statistical arbitrages (FXSAs), addressing two key gaps in prior studies: the absence of graph-learning methods for foreign exchange rate prediction.
-- [Super-Replication of the Best Pairs Trade in Hindsight](https://arxiv.org/abs/1810.02444) - This paper derives a robust on-line equity trading algorithm that achieves the greatest possible percentage of the final wealth of the best pairs rebalancing rule in hindsight.
 - [A closed-form solution for optimal mean-reverting trading strategies](https://arxiv.org/abs/2003.10502) - When prices reflect all available information, they oscillate around an equilibrium level.
 - [Certified Alpha Capacity: Statistical Arbitrage When Learning Takes Time](https://arxiv.org/abs/2610.01115) - Statistical validation takes time, and alpha can decay before the evidence justifies deployment.
 - [Stochastic factors can matter: improving robust growth under ergodicity](https://arxiv.org/abs/2512.24906) - Drifts of asset returns are notoriously difficult to model accurately and, yet, trading strategies obtained from portfolio optimization are very sensitive to them.
@@ -559,7 +568,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (467)
+### B3. Portfolio Optimization (469)
 
 **S-tier**
 
@@ -661,6 +670,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Distributionally robust portfolio maximisation and marginal utility pricing in one period financial markets](https://arxiv.org/abs/2105.00935) - We consider the optimal investment and marginal utility pricing problem of a risk averse agent and quantify their exposure to a small amount of model uncertainty.
 - [Jacobian Rank Collapse in Decision-Focused Learning](https://arxiv.org/abs/2609.39261) - Decision-focused learning (DFL) trains predictors through downstream objectives, but a different loss need not provide an independent parameter-update direction.
 - [The end-of-month option in futures contracts and the Gittins index of holding the underlying](https://arxiv.org/abs/2610.21196) - The end-of-month option allows the short in a futures contract to choose when to deliver during a window in which the delivery price is fixed.
+- [Unbiased deep solvers for linear parametric PDEs](https://arxiv.org/abs/1810.05094) - We develop several deep learning algorithms for approximating families of parametric PDE solutions.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
@@ -723,6 +733,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Mixing-Law Uncertainty in Multivariate Normal Mean-Variance Mixtures: Semi-parametric Estimation and Robust Cumulative-Prospect Decisions](https://arxiv.org/abs/2607.18813) - The distribution of a normal mean-variance mixture depends on the law of its positive mixing variable.
 - [Separated Signal Libraries: Packing, Saturation, and Joint Spectral Limits](https://arxiv.org/abs/2609.17609) - We study libraries of cross-sectional signals: at each date, a forecast vector over $d$ assets intended to predict the next period's cross-sectional return.
 - [Multi-period Mean-Expectile Portfolio Optimization under Wasserstein Ambiguity: Reformulation, Degeneracy and the Role of the Ground Metric](https://arxiv.org/abs/2610.11917) - Expectiles are the only law-invariant risk measures that are both coherent and elicitable.
+- [Leave-one-out least squares Monte Carlo algorithm for pricing Bermudan options](https://arxiv.org/abs/1810.02071) - The least squares Monte Carlo (LSM) algorithm proposed by Longstaff and Schwartz (2001) is widely used for pricing Bermudan options.
 - [Testing for the Minimum Mean-Variance Spanning Set](https://arxiv.org/abs/2501.19213) - This paper explores the estimation and inference of the minimum spanning set (MSS), the smallest subset of risky assets that spans the mean-variance efficient frontier of the full asset set.
 - [Rough kernel hedging](https://arxiv.org/abs/2501.09683) - Building on the functional-analytic framework of operator-valued kernels and un-truncated signature kernels, we propose a scalable, provably convergent signature-based algorithm for a broad class of high-dimensional.
 - [The Cost of Misspecifying Price Impact](https://arxiv.org/abs/2306.00599) - Portfolio managers' orders trade off return and trading cost predictions.
@@ -768,6 +779,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Decrease of capital guarantees in life insurance products: can reinsurance stop it?](https://arxiv.org/abs/2111.03603) - We analyze the potential of reinsurance for reversing the current trend of decreasing capital guarantees in life insurance products.
 - [Reactive Global Minimum Variance Portfolios with $k-$BAHC covariance cleaning](https://arxiv.org/abs/2005.08703) - We introduce a $k$-fold boosted version of our Boostrapped Average Hierarchical Clustering cleaning procedure for correlation and covariance matrices.
 - [Machine learning with kernels for portfolio valuation and risk management](https://arxiv.org/abs/1906.03726) - We introduce a simulation method for dynamic portfolio valuation and risk management building on machine learning with kernels.
+- [Spanning Tests for Markowitz Stochastic Dominance](https://arxiv.org/abs/1810.10800) - We derive properties of the cdf of random variables defined as saddle-type points of real valued continuous stochastic processes.
 - [Explainable Regime Aware Investing](https://arxiv.org/abs/2603.04441) - We propose an explainable regime-aware portfolio construction framework based on a strictly causal Wasserstein Hidden Markov Model.
 - [Robust quasi-convex risk measures and applications](https://arxiv.org/abs/2603.17954) - This paper develops a unified framework for the robustification of risk measures beyond the classical convex and cash-additive setting.
 - [Latent Variable Estimation in Bayesian Black-Litterman Models](https://arxiv.org/abs/2505.02185) - We revisit the Bayesian Black-Litterman (BL) portfolio model and remove its reliance on subjective investor views.
@@ -1032,9 +1044,8 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Diversified reward-risk parity in portfolio construction](https://arxiv.org/abs/2106.09055) - We introduce diversified risk parity embedded with various reward-risk measures and more generic allocation rules for portfolio construction.
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
-- [Spanning Tests for Markowitz Stochastic Dominance](https://arxiv.org/abs/1810.10800) - We derive properties of the cdf of random variables defined as saddle-type points of real valued continuous stochastic processes.
 
-### B4. Financial Econometrics (309)
+### B4. Financial Econometrics (311)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1045,6 +1056,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Volatility of Volatility and Leverage Effect from Options](https://arxiv.org/abs/2305.04137) - We propose model-free (nonparametric) estimators of the volatility of volatility and leverage effect using high-frequency observations of short-dated options.
 - [Magic strikes for variance and gamma contracts, and other attainable claims](https://arxiv.org/abs/2609.33913) - Building on the forest expansion of Alòs, Gatheral and Radoičić and on the explicit Bergomi-Guyon smile expansion derived by Bourgey and Gatheral (2026), we derive fixed-point approximations, in terms of the implied.
 - [Fast reliable pricing and calibration of the rough Heston model](https://arxiv.org/abs/2508.15080) - The paper is an extended and modified version of the preprint S.Boyarchenko and S.Levendorskiĭ ``Correct implied volatility shapes and reliable pricing in the rough Heston model".
+- [Arithmetic Models for Commodity Futures, Vanilla, and Calendar Spread Options](https://arxiv.org/abs/2610.28071) - We develop an arithmetic multi-factor stochastic volatility model for commodity futures and options.
 - [Weak error estimates for rough volatility models](https://arxiv.org/abs/2212.01591) - We consider a class of stochastic processes with rough stochastic volatility, examples of which include the rough Bergomi and rough Stein-Stein model, that have gained considerable importance in quantitative finance.
 - [An estimator for predictive regression: reliable inference for financial economics](https://arxiv.org/abs/2008.06130) - Estimating linear regression using least squares and reporting robust standard errors is very common in financial economics, and indeed, much of the social sciences and elsewhere.
 - [Implied Volatility Expansions for VIX Options in Forward Variance Models](https://arxiv.org/abs/2604.25123) - We develop closed-form expansions for the implied volatility of VIX options within the class of forward variance models.
@@ -1052,9 +1064,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Predicting Value at Risk for Cryptocurrencies With Generalized Random Forests](https://arxiv.org/abs/2203.08224) - We study the prediction of Value at Risk (VaR) for cryptocurrencies.
 - [Target alignment, dilution and forecast selection when cross-sectional forecasts share a common target](https://arxiv.org/abs/2609.26303) - Forecasters often score the same units per date against one standardized realized outcome.
 - [To be or not to be: Roughness or long memory in volatility?](https://arxiv.org/abs/2403.12653) - We develop a framework for composite likelihood estimation of parametric continuous-time stationary Gaussian processes.
-- [Lifting the Heston model](https://arxiv.org/abs/1810.04868) - How to reconcile the classical Heston model with its rough counterpart?
 - [Scale Dependencies and Self-Similar Models with Wavelet Scattering Spectra](https://arxiv.org/abs/2204.10177) - We introduce the wavelet scattering spectra which provide non-Gaussian models of time-series having stationary increments.
 - [Short dated smile under Rough Volatility: asymptotics and numerics](https://arxiv.org/abs/2009.08814) - In [Precise Asymptotics for Robust Stochastic Volatility Models; Ann.
+- [Lifting the Heston model](https://arxiv.org/abs/1810.04868) - How to reconcile the classical Heston model with its rough counterpart?
 - [Network log-ARCH models for forecasting stock market volatility](https://arxiv.org/abs/2303.11064) - This paper presents a novel dynamic network autoregressive conditional heteroscedasticity (ARCH) model based on spatiotemporal ARCH models to forecast volatility in the US stock market.
 - [Simulation of Multivariate Extremes: a Wasserstein-Aitchison GAN approach](https://arxiv.org/abs/2504.21438) - Economically responsible mitigation of multivariate extreme risks-such as extreme rainfall over large areas, large simultaneous variations in many stock prices, or widespread breakdowns in transportation.
 - [Trends and Reversion in Financial Markets on Time Scales from Minutes to Decades](https://arxiv.org/abs/2501.16772) - We empirically analyze the reversion of financial market trends with time horizons ranging from minutes to decades.
@@ -1138,7 +1150,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [TRACE: A Reproducible Benchmark for Electricity Price Forecasting with Official Operational Text](https://arxiv.org/abs/2610.02256) - Electricity price forecasting (EPF) supports scheduling, bidding, and risk management in electricity markets, yet existing benchmarks focus mainly on numerical inputs, leaving the forecasting value of forecast-time.
 - [Stealing Accuracy: Predicting Day-ahead Electricity Prices with Temporal Hierarchy Forecasting (THieF)](https://arxiv.org/abs/2508.11372) - We introduce the concept of temporal hierarchy forecasting (THieF) in predicting day-ahead electricity prices and show that reconciling forecasts for hourly products and 2- to 24-hour blocks can significantly (up to.
 - [The roughness exponent and its model-free estimation](https://arxiv.org/abs/2111.10301) - Motivated by pathwise stochastic calculus, we say that a continuous real-valued function $x$ admits the roughness exponent $R$ if the $p^{\text{th}}$ variation of $x$ converges to zero if $p>1/R$ and to infinity if.
-- [Inference for Volatility Functionals of Multivariate Itô Semimartingales Observed with Jump and Noise](https://arxiv.org/abs/1810.04725) - This paper presents the nonparametric inference for nonlinear volatility functionals of general multivariate Itô semimartingales, in high-frequency and noisy setting.
 - [Multi-Period Martingale Optimal Transport: Classical Theory, Neural Acceleration, and Financial Applications](https://arxiv.org/abs/2601.05290) - This paper develops a computational framework for Multi-Period Martingale Optimal Transport (MMOT), addressing convergence rates, algorithmic efficiency, and financial calibration.
 - [Geometric Observables for Financial Regime Detection](https://arxiv.org/abs/2605.17117) - We extract four geometric observables -- Berry Phase Rate, Spectral Entropy, Reduced State Purity, and Hamiltonian Sensitivity -- from a learned spectral embedding of equity-index returns and evaluate them as.
 - [Marginals Versus Copulas: Which Account For More Model Risk In Multivariate Risk Forecasting?](https://arxiv.org/abs/2109.10946) - Copulas.
@@ -1172,8 +1183,8 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Volterra square-root process: Stationarity and regularity of the law](https://arxiv.org/abs/2203.08677) - The Volterra square-root process on $\mathbb{R}_+^m$ is an affine Volterra process with continuous sample paths.
 - [Edgeworth expansions for volatility models](https://arxiv.org/abs/2111.00529) - Motivated from option and derivative pricing, this note develops Edgeworth expansions both in the Kolmogorov and Wasserstein metric for many different types of discrete time volatility models and their possible.
 - [StaFIR: Convex Learning of Stationarity-Aware Causal Filters](https://arxiv.org/abs/2610.07430) - Reducing nonstationarity in a persistent time series entails deciding how much of its temporal dependence to remove.
-- [Deep calibration of rough stochastic volatility models](https://arxiv.org/abs/1810.03399) - Sparked by Alòs, León, and Vives (2007); Fukasawa (2011, 2017); Gatheral, Jaisson, and Rosenbaum (2018), so-called rough stochastic volatility models such as the rough Bergomi model by Bayer, Friz, and Gatheral.
 - [Same Returns, Different Risks: How Cryptocurrency Markets Process Infrastructure vs Regulatory Shocks](https://arxiv.org/abs/2602.07046) - We investigate whether cryptocurrency markets differentiate between infrastructure failures and regulatory enforcement at the return level, complementing a companion conditional variance analysis that finds 5.7 times.
+- [Deep calibration of rough stochastic volatility models](https://arxiv.org/abs/1810.03399) - Sparked by Alòs, León, and Vives (2007); Fukasawa (2011, 2017); Gatheral, Jaisson, and Rosenbaum (2018), so-called rough stochastic volatility models such as the rough Bergomi model by Bayer, Friz, and Gatheral.
 - [Fast, Reliable, and Error-Bounded Option Pricing with Pretrained Neural Networks: A GJR--GARCH Study](https://arxiv.org/abs/2606.15502) - Many models in quantitative finance have no closed-form option prices and rely on slow, noisy Monte Carlo simulation; neural surrogates restore speed but offer no error guarantees.
 - [Proof of non-convergence of the short-maturity expansion for the SABR model](https://arxiv.org/abs/2107.12439) - We study the convergence properties of the short maturity expansion of option prices in the uncorrelated log-normal ($β=1$) SABR model.
 - [An Equilibrium Model for the Cross-Section of Liquidity Premia](https://arxiv.org/abs/2011.13625) - We study a risk-sharing economy where an arbitrary number of heterogenous agents trades an arbitrary number of risky assets subject to quadratic transaction costs.
@@ -1186,7 +1197,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Term structure modelling with overnight rates beyond stochastic continuity](https://arxiv.org/abs/2202.00929) - Overnight rates, such as the SOFR (Secured Overnight Financing Rate) in the US, are central to the current reform of interest rate benchmarks.
 - [Dyson-Schwinger Effective-Action Methods for Rough Volatility: A Correlation-Response Architecture for Calibration, Exotics and Risk](https://arxiv.org/abs/2609.37741) - We develop a non-perturbative framework for stochastic-volatility option pricing organised by the two-particle-irreducible (2PI) effective action and the Dyson-Schwinger gap equations of quantum field theory.
 - [Forecast collapse of transformer-based models under squared loss in financial time series](https://arxiv.org/abs/2604.00064) - We study trajectory forecasting under squared loss for time series with weak conditional structure, using highly expressive prediction models.
+- [Inference for Volatility Functionals of Multivariate Itô Semimartingales Observed with Jump and Noise](https://arxiv.org/abs/1810.04725) - This paper presents the nonparametric inference for nonlinear volatility functionals of general multivariate Itô semimartingales, in high-frequency and noisy setting.
 - [150 Years of Return Predictability Around the World: A Holistic View](https://arxiv.org/abs/2209.00121) - Using new annual data of 16 developed countries across bond, equity, and housing markets, I study the return predictability using the payout-price ratios, i.e., coupon price, dividend price, and rent price.
+- [Geometrically Convergent Simulation of the Extrema of Lévy Processes](https://arxiv.org/abs/1810.11039) - We develop a novel approximate simulation algorithm for the joint law of the position, the running supremum and the time of the supremum of a general Lévy process at an arbitrary finite time.
 - [First-passage horizons in horizontal visibility graphs: a rank-invariant estimator of path roughness for rough volatility models](https://arxiv.org/abs/2512.02352) - Horizontal visibility graphs (HVGs) encode the ordinal structure of time series and provide graph-local summaries of path topology.
 - [Financial Information Theory](https://arxiv.org/abs/2511.16339) - This paper introduces a comprehensive framework for Financial Information Theory by applying information-theoretic concepts such as entropy, Kullback-Leibler divergence, mutual information, normalized mutual.
 - [Behavioral Machine Learning? Regularization and Forecast Bias](https://arxiv.org/abs/2303.16158) - Standard forecast efficiency tests interpret violations as evidence of behavioral bias.
@@ -1215,7 +1228,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Marking-Aware Sequential VaR Recalibration for Standardized Option Books](https://arxiv.org/abs/2604.03499) - Daily Value-at-Risk (VaR) for option books requires more than an accurate quantile forecast.
 - [Global Persistence, Local Residual Structure: Forecasting Heterogeneous Investment Panels](https://arxiv.org/abs/2604.09821) - On a 93-actor quarterly panel mixing macro indicators, institutional data, and firm-level investment ratios, global factor augmentation degrades prediction for actor subgroups whose dynamics are misrepresented by the.
 - [Is Volatility Rough ?](https://arxiv.org/abs/1905.04852) - Rough volatility models are continuous time stochastic volatility models where the volatility process is driven by a fractional Brownian motion with the Hurst parameter smaller than half, and have attracted much.
-- [Geometrically Convergent Simulation of the Extrema of Lévy Processes](https://arxiv.org/abs/1810.11039) - We develop a novel approximate simulation algorithm for the joint law of the position, the running supremum and the time of the supremum of a general Lévy process at an arbitrary finite time.
 - [Innovative Extensions to Option Pricing: Asymmetric Brownian Motion and Random Walk Approaches](https://arxiv.org/abs/2606.22293) - Classical option pricing models, such as Bachelier and Black--Scholes--Merton, postulate symmetric Brownian diffusion, which limits their capacity to reflect empirical phenomena including return skewness, heavy.
 - [Rough SABR Forward Market Model](https://arxiv.org/abs/2509.25975) - This paper advances interest rate modeling in the post-LIBOR era by introducing rough stochastic volatility into the Forward Market Model (FMM).
 - [Additive normal tempered stable processes for equity derivatives and power law scaling](https://arxiv.org/abs/1909.07139) - We introduce a simple model for equity index derivatives.
@@ -1252,6 +1264,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asymmetric excitation of left- and right-tail extreme events probed using a Hawkes model: application to financial returns](https://arxiv.org/abs/2011.12291) - We construct a two-tailed peak-over-threshold Hawkes model that captures asymmetric self- and cross-excitation in and between left- and right-tail extreme values within a time series.
 - [Sparse Asymptotic PCA: Identifying Sparse Latent Factors Across Time Horizon in High-Dimensional Time Series](https://arxiv.org/abs/2407.09738) - This paper introduces a novel sparse latent factor modeling framework using sparse asymptotic Principal Component Analysis (APCA) to analyze the co-movements of high-dimensional panel data over time.
 - [The Quadratic Local Variance Gamma Model: an arbitrage-free interpolation of class C3 for option prices](https://arxiv.org/abs/2305.13791) - This paper generalizes the local variance gamma model of Carr and Nadtochiy, to a piecewise quadratic local variance function.
+- [Robust Volatility Index Calculation with OTM Option-implied Probability](https://arxiv.org/abs/2605.17446) - In financial markets, accurately measuring the risk of future fluctuations in asset prices is of paramount importance.
 - [Clustered Network Connectedness: A New Measurement Framework with Application to Global Equity Markets](https://arxiv.org/abs/2502.15458) - Network connections, both across and within markets, are central in countless economic contexts.
 - [Estimating Dynamic Conditional Spread Densities to Optimise Daily Storage Trading of Electricity](https://arxiv.org/abs/1903.06668) - This paper formulates dynamic density functions, based upon skewed-t and similar representations, to model and forecast electricity price spreads between different hours of the day.
 - [Probabilistic Multivariate Time Series Forecasting with Diffusion Copulas](https://arxiv.org/abs/2605.19685) - Accurately assessing financial risk requires capturing both individual asset volatility and the complex, asymmetric dependence structures that emerge during extreme market events.
@@ -1264,7 +1277,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Measure-valued affine and polynomial diffusions](https://arxiv.org/abs/2112.15129) - We introduce a class of measure-valued processes, which -- in analogy to their finite dimensional counterparts -- will be called measure-valued polynomial diffusions.
 - [Short-maturity skew stickiness ratio under local volatility](https://arxiv.org/abs/2609.11586) - We prove that the skew stickiness ratio converges to two at short maturity under local volatility models.
 - [Tail Instability and Scale Control in Conditional Normalizing Flows for Treasury Yield-Curve Scenarios](https://arxiv.org/abs/2610.14584) - A conditional normalizing flow can produce extreme scenarios even when its point forecasts appear reasonable.
-- [Leave-one-out least squares Monte Carlo algorithm for pricing Bermudan options](https://arxiv.org/abs/1810.02071) - The least squares Monte Carlo (LSM) algorithm proposed by Longstaff and Schwartz (2001) is widely used for pricing Bermudan options.
 - [Markov-Modulated Affine Processes](https://arxiv.org/abs/2106.16240) - We study Markov-modulated affine processes (abbreviated MMAPs), a class of Markov processes that are created from affine processes by allowing some of their coefficients to be a function of an exogenous Markov process.
 - [FSL-BDP: Federated Survival Learning with Bayesian Differential Privacy for Credit Risk Modeling](https://arxiv.org/abs/2601.11134) - Credit risk models are a critical decision-support tool for financial institutions, yet tightening data-protection rules (e.g., GDPR, CCPA) increasingly prohibit cross-border sharing of borrower data, even as these.
 - [The Three-Dimensional Decomposition of Volatility Memory](https://arxiv.org/abs/2512.02166) - This paper develops a three-dimensional decomposition of volatility memory into orthogonal components of level, shape, and tempo.
@@ -1346,6 +1358,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Improving Swaption Calibration in Factor HJM Stochastic Volatility Models: A First-Order Correction to Frozen Swap-Rate Loadings](https://arxiv.org/abs/2608.29423) - The factor HJM stochastic volatility model introduced by Sepp and Rakhmonov (2025) obtains tractable swaption pricing by freezing the nonlinear swap-rate loading along a deterministic expected-state path.
 - [Resolving asset pricing puzzles using price-impact](https://arxiv.org/abs/1910.02466) - We solve in closed-form an equilibrium model in which a finite number of exponential investors continuously consume and trade with price-impact.
 - [Adapted Wasserstein Distances and Stability in Mathematical Finance](https://arxiv.org/abs/1901.07450) - Assume that an agent models a financial asset through a measure Q with the goal to price / hedge some derivative or optimize some expected utility.
+- [Term structure modeling for multiple curves with stochastic discontinuities](https://arxiv.org/abs/1810.09882) - We develop a general term structure framework taking stochastic discontinuities explicitly into account.
 
 
 ## C. AI/ML Trading
