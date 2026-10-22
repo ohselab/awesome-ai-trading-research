@@ -1,40 +1,40 @@
 # Research Map
 
-> Current-state landscape from the live KB (11179 relevant papers). Updated 2026-10-23.
+> Current-state landscape from the live KB (11263 relevant papers). Updated 2026-10-23.
 
 ## Domain Landscape
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
-| A1 Technical Analysis | 62 | 47.6 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
-| A2 Algorithmic Trading | 979 | 53.9 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
-| A3 High-Frequency Trading (HFT) | 125 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1379 | 55.1 | [LOB-Impact Benchmark: Emergent Market Impact i](https://arxiv.org/abs/2610.27100) (80.9/S) |
-| B1 Factor Investing | 308 | 56.1 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
-| B2 Statistical Arbitrage | 121 | 57.4 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
-| B3 Portfolio Optimization | 2459 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 2638 | 53.2 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
-| C1 Deep Learning Price Prediction | 988 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
+| A1 Technical Analysis | 63 | 47.7 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
+| A2 Algorithmic Trading | 980 | 53.9 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
+| A3 High-Frequency Trading (HFT) | 126 | 57.1 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
+| A4 Market Microstructure | 1391 | 55.1 | [LOB-Impact Benchmark: Emergent Market Impact i](https://arxiv.org/abs/2610.27100) (80.9/S) |
+| B1 Factor Investing | 310 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
+| B2 Statistical Arbitrage | 123 | 57.4 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
+| B3 Portfolio Optimization | 2482 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 2673 | 53.2 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
+| C1 Deep Learning Price Prediction | 992 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 695 | 54.9 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
-| C3 NLP / Sentiment Analysis | 730 | 52.5 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
+| C3 NLP / Sentiment Analysis | 733 | 52.5 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
 | C4 LLM-based Trading Agents | 527 | 55.2 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
 | C5 Generative Models / Synthetic Data | 168 | 54.9 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
 ## Key Methods
 
-large language model (546), reinforcement learning (480), deep learning (299), machine learning (264), neural network (239), stochastic control (208), deep reinforcement learning (140), portfolio optimization (127), transformer (123), mean-variance optimization (118), stochastic volatility model (89), graph neural network (86), heston model (81), dynamic programming (79), hawkes process (79)
+large language model (546), reinforcement learning (480), deep learning (300), machine learning (265), neural network (241), stochastic control (210), deep reinforcement learning (140), portfolio optimization (128), transformer (123), mean-variance optimization (119), stochastic volatility model (93), graph neural network (86), heston model (83), hawkes process (80), dynamic programming (79)
 
 ## Key Concepts
 
-portfolio optimization (268), option pricing (266), limit order book (168), stochastic volatility (145), transaction costs (131), risk management (121), hedging (107), market impact (100), market making (99), liquidity provision (98), rough volatility (93), risk aversion (90), systemic risk (87), portfolio management (87), price impact (86)
+option pricing (271), portfolio optimization (270), limit order book (169), stochastic volatility (147), transaction costs (132), risk management (122), hedging (107), market impact (100), market making (99), liquidity provision (98), rough volatility (95), risk aversion (91), systemic risk (89), portfolio management (87), price impact (86)
 
 ## Asset Classes
 
-none (3001), equity (1715), multi (1309), options (773), crypto (633), commodity (245), bond (206), futures (92), fx (85), etf (31)
+none (3025), equity (1723), multi (1312), options (782), crypto (636), commodity (245), bond (212), futures (93), fx (86), etf (31)
 
 ## Task Types
 
-analysis (3225), portfolio (1416), prediction (1254), risk (946), other (403), execution (227), generation (198), market_making (172), arbitrage (144), sentiment (105)
+analysis (3251), portfolio (1424), prediction (1262), risk (954), other (406), execution (227), generation (198), market_making (172), arbitrage (146), sentiment (105)
 
 ## Research Themes (graph communities)
 
