@@ -22,19 +22,19 @@
 
 ## Key Methods
 
-large language model (548), reinforcement learning (481), deep learning (300), machine learning (265), neural network (241), stochastic control (210), deep reinforcement learning (140), portfolio optimization (128), transformer (123), mean-variance optimization (119), stochastic volatility model (93), graph neural network (86), heston model (83), hawkes process (80), dynamic programming (79)
+large language model (548), reinforcement learning (481), deep learning (302), machine learning (265), neural network (241), stochastic control (211), deep reinforcement learning (140), portfolio optimization (129), transformer (123), mean-variance optimization (119), stochastic volatility model (94), graph neural network (86), heston model (83), dynamic programming (80), hawkes process (80)
 
 ## Key Concepts
 
-option pricing (271), portfolio optimization (270), limit order book (169), stochastic volatility (147), transaction costs (132), risk management (122), hedging (107), market impact (100), liquidity provision (99), market making (99), rough volatility (95), risk aversion (91), systemic risk (89), portfolio management (87), price impact (86)
+option pricing (273), portfolio optimization (271), limit order book (172), stochastic volatility (148), transaction costs (132), risk management (122), hedging (107), market impact (100), liquidity provision (99), market making (99), rough volatility (95), risk aversion (91), systemic risk (89), portfolio management (87), price impact (87)
 
 ## Asset Classes
 
-none (3028), equity (1725), multi (1312), options (782), crypto (637), commodity (245), bond (212), futures (93), fx (86), etf (31)
+none (3049), equity (1728), multi (1314), options (788), crypto (637), commodity (248), bond (214), futures (93), fx (86), etf (31)
 
 ## Task Types
 
-analysis (3252), portfolio (1427), prediction (1263), risk (954), other (406), execution (227), generation (198), market_making (173), arbitrage (146), sentiment (105)
+analysis (3271), portfolio (1433), prediction (1265), risk (959), other (409), execution (228), generation (198), market_making (173), arbitrage (146), sentiment (106)
 
 ## Research Themes (graph communities)
 
@@ -45,10 +45,10 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 3. **large language model · machine learning · transformer**
 4. **limit order book · market impact · liquidity provision**
 5. **systemic risk · graph neural network · network analysis**
-6. **volatility forecasting · garch · lstm**
-7. **factor model · nonstationarity · random matrix theory**
+6. **financial time series · generative adversarial network · diffusion model**
+7. **mean reversion · factor model · ornstein uhlenbeck process**
 8. **distributionally robust optimization · wasserstein distance · optimal transport**
-9. **electricity price forecasting · online learning · probabilistic forecasting**
-10. **market efficiency · vector autoregression · multifractality**
-11. **dependence structure · correlation · universal approximation**
-12. **stochastic optimization · linear programming · stochastic dominance**
+9. **market efficiency · nonstationarity · random matrix theory**
+10. **electricity price forecasting · online learning · probabilistic forecasting**
+11. **kelly criterion · leverage · position sizing**
+12. **linear programming · stochastic dominance · stochastic dominance**
