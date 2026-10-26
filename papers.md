@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1687** papers (S and A tier) from the live KB. Updated 2026-10-27.
+> Human-approved curation of the top **1693** papers (S and A tier) from the live KB. Updated 2026-10-27.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -239,7 +239,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (229)
+### A4. Market Microstructure (230)
 
 **S-tier**
 
@@ -347,6 +347,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Convergence of Heavy-Tailed Hawkes Processes and the Microstructure of Rough Volatility](https://arxiv.org/abs/2312.08784) - We establish the weak convergence of the intensity of a nearly-unstable Hawkes process with heavy-tailed kernel.
 - [Axioms for Automated Market Makers: A Mathematical Framework in FinTech and Decentralized Finance](https://arxiv.org/abs/2210.01227) - Within this work we consider an axiomatic framework for Automated Market Makers (AMMs).
 - [The Role of Binance in Bitcoin Volatility Transmission](https://arxiv.org/abs/2107.00298) - We analyse high-frequency realised volatility dynamics and spillovers in the bitcoin market, focusing on two pairs: bitcoin against the US dollar (the main fiat-crypto pair) and trading bitcoin against tether (the.
+- [No-arbitrage implies power-law market impact and rough volatility](https://arxiv.org/abs/1805.07134) - Market impact is the link between the volume of a (large) order and the price move during and after the execution of this order.
 - [Extended State-dependent Hawkes Process for Limit Order Books: Mathematical Foundation and the Reproduction of Volatility Signature Plots](https://arxiv.org/abs/2604.23961) - This paper proposes an Extended State-Dependent Hawkes Process (ExsdHawkes) to model the intricate dynamics of Limit Order Books (LOBs).
 - [Co-trading networks for modeling dynamic interdependency structures and estimating high-dimensional covariances in US equity markets](https://arxiv.org/abs/2302.09382) - The time proximity of trades across stocks reveals interesting topological structures of the equity market in the United States.
 - [Trade Co-occurrence, Trade Flow Decomposition, and Conditional Order Imbalance in Equity Markets](https://arxiv.org/abs/2209.10334) - The time proximity of high-frequency trades can contain a salient signal.
@@ -583,7 +584,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (485)
+### B3. Portfolio Optimization (487)
 
 **S-tier**
 
@@ -730,6 +731,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Multilevel Stochastic Approximation Algorithm for Value-at-Risk and Expected Shortfall Estimation](https://arxiv.org/abs/2304.01207) - We propose a multilevel stochastic approximation (MLSA) scheme for the computation of the value-at-risk (VaR) and expected shortfall (ES) of a financial loss, which can only be computed via simulations conditionally.
 - [A Unified Framework for Fast Large-Scale Portfolio Optimization](https://arxiv.org/abs/2303.12751) - We introduce a unified framework for rapid, large-scale portfolio optimization that incorporates both shrinkage and regularization techniques.
 - [Sampling Distributions of Optimal Portfolio Weights and Characteristics in Low and Large Dimensions](https://arxiv.org/abs/1908.04243) - Optimal portfolio selection problems are determined by the (unknown) parameters of the data generating process.
+- [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
 - [Covariance matrix filtering and portfolio optimisation: the Average Oracle vs Non-Linear Shrinkage and all the variants of DCC-NLS](https://arxiv.org/abs/2309.17219) - The Average Oracle, a simple and very fast covariance filtering method, is shown to yield superior Sharpe ratios than the current state-of-the-art (and complex) methods, Dynamic Conditional Covariance coupled to.
 - [Gamma Hedging and Rough Paths](https://arxiv.org/abs/2309.05054) - We apply rough-path theory to study the discrete-time gamma-hedging strategy.
 - [Decision-Induced Ranking Explains Prediction Inflation and Excessive Turnover in SPO-Based Portfolio Optimization](https://arxiv.org/abs/2605.01176) - Decision-focused learning (DFL) is attractive for portfolio optimization because it trains predictors according to downstream decision quality rather than prediction accuracy alone.
@@ -757,6 +759,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Cost of Misspecifying Price Impact](https://arxiv.org/abs/2306.00599) - Portfolio managers' orders trade off return and trading cost predictions.
 - [Model-free Portfolio Theory: A Rough Path Approach](https://arxiv.org/abs/2109.01843) - Based on a rough path foundation, we develop a model-free approach to stochastic portfolio theory (SPT).
 - [Infinite horizon utility maximisation from inter-temporal wealth](https://arxiv.org/abs/2009.00972) - We develop a duality theory for the problem of maximising expected lifetime utility from inter-temporal wealth over an infinite horizon, under the minimal no-arbitrage assumption of No Unbounded Profit with Bounded.
+- [Efficient Online Portfolio with Logarithmic Regret](https://arxiv.org/abs/1805.07430) - We study the decades-old problem of online portfolio management and propose the first algorithm with logarithmic regret that is not based on Cover's Universal Portfolio algorithm and admits much faster implementation.
 - [Bayesian Parametric Portfolio Policies](https://arxiv.org/abs/2602.21173) - Parametric Portfolio Policies (PPP) estimate optimal portfolio weights directly as functions of observable signals by maximizing expected utility, bypassing the need to model asset returns and covariances.
 - [Equilibrium Investment with Random Risk Aversion: (Non-)uniqueness, Optimality, and Comparative Statics](https://arxiv.org/abs/2512.00830) - This paper studies a continuous-time portfolio selection problem under a general distribution of random risk aversion (RRA).
 - [Data-driven Multiperiod Robust Mean-Variance Optimization](https://arxiv.org/abs/2306.16681) - We study robust mean-variance optimization in multiperiod portfolio selection by allowing the true probability measure to be inside a Wasserstein ball centered at the empirical probability measure.
@@ -1076,7 +1079,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 
-### B4. Financial Econometrics (327)
+### B4. Financial Econometrics (330)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1241,6 +1244,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Low-rank and graphon limits for dynamic threshold distress contagion in heterogeneous financial networks](https://arxiv.org/abs/2608.04529) - We study a deterministic contagion model for a large population of financial institutions connected by a weighted directed exposure matrix.
 - [150 Years of Return Predictability Around the World: A Holistic View](https://arxiv.org/abs/2209.00121) - Using new annual data of 16 developed countries across bond, equity, and housing markets, I study the return predictability using the payout-price ratios, i.e., coupon price, dividend price, and rent price.
 - [Geometrically Convergent Simulation of the Extrema of Lévy Processes](https://arxiv.org/abs/1810.11039) - We develop a novel approximate simulation algorithm for the joint law of the position, the running supremum and the time of the supremum of a general Lévy process at an arbitrary finite time.
+- [A New Model for Pricing Collateralized Financial Derivatives](https://arxiv.org/abs/1805.11981) - This paper presents a new model for pricing financial derivatives subject to collateralization.
 - [First-passage horizons in horizontal visibility graphs: a rank-invariant estimator of path roughness for rough volatility models](https://arxiv.org/abs/2512.02352) - Horizontal visibility graphs (HVGs) encode the ordinal structure of time series and provide graph-local summaries of path topology.
 - [Financial Information Theory](https://arxiv.org/abs/2511.16339) - This paper introduces a comprehensive framework for Financial Information Theory by applying information-theoretic concepts such as entropy, Kullback-Leibler divergence, mutual information, normalized mutual.
 - [Behavioral Machine Learning? Regularization and Forecast Bias](https://arxiv.org/abs/2303.16158) - Standard forecast efficiency tests interpret violations as evidence of behavioral bias.
@@ -1282,6 +1286,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Approximation of Stochastic Volterra Equations with kernels of completely monotone type](https://arxiv.org/abs/2102.13505) - In this work, we develop a multifactor approximation for $d$-dimensional Stochastic Volterra Equations (SVE) with Lipschitz coefficients and kernels of completely monotone type that may be singular.
 - [The Right Wing of the SABR Smile with an Absorbing Boundary: Resolution of Conjectures of Henry-Labordère](https://arxiv.org/abs/2610.04209) - We determine the leading logarithmic asymptotics of the fixed-maturity right tail of the SABR model with $β\in(0,1)$ and absorption at zero, for every correlation $ρ\in(-1,1)$.
 - [NFT Bubbles](https://arxiv.org/abs/2303.06051) - By investigating nonfungible tokens (NFTs), we provide the first systematic study of retail investor behavior through asset bubbles.
+- [Total, asymmetric and frequency connectedness between oil and forex markets](https://arxiv.org/abs/1805.03980) - We analyze total, asymmetric and frequency connectedness between oil and forex markets using high-frequency, intra-day data over the period 2007 -- 2017.
 - [Forecasting the U.S. Treasury Yield Curve: A Distributionally Robust Machine Learning Approach for Interest Rate Risk Management](https://arxiv.org/abs/2601.04608) - U.S.
 - [Ergodicity and Law-of-large numbers for the Volterra Cox-Ingersoll-Ross process](https://arxiv.org/abs/2409.04496) - We study the Volterra Volterra Cox-Ingersoll-Ross process on $\mathbb{R}_+$ and its stationary version.
 - [Optimal nonparametric estimation of the expected shortfall risk](https://arxiv.org/abs/2405.00357) - We address the problem of estimating the expected shortfall risk of a financial loss using a finite number of i.i.d.
@@ -1293,6 +1298,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Second-Order Esscher Pricing for Lévy Models with Applications: Risk Management and Fear Quantification](https://arxiv.org/abs/2410.21649) - This paper proposes the second-order Esscher transform as a tractable extension of the classical Esscher framework for option pricing and risk management in Lévy-driven markets.
 - [No-Arbitrage Deep Calibration for Volatility Smile and Skewness](https://arxiv.org/abs/2310.16703) - Volatility smile and skewness are two key properties of option prices that are represented by the implied volatility (IV) surface.
 - [Option Pricing Under a Discrete-Time Markov Switching Stochastic Volatility with Co-Jump Model](https://arxiv.org/abs/2006.15054) - We consider option pricing using a discrete-time Markov switching stochastic volatility with co-jump model, which can model volatility clustering and varying mean-reversion speeds of volatility.
+- [Day-ahead electricity price forecasting with high-dimensional structures: Univariate vs. multivariate modeling frameworks](https://arxiv.org/abs/1805.06649) - We conduct an extensive empirical study on short-term electricity price forecasting (EPF) to address the long-standing question if the optimal model structure for EPF is univariate or multivariate.
 - [Faster Monotone Implied Volatility Solver](https://arxiv.org/abs/2605.22427) - We present ThiopheneIV, a Black-Scholes implied-volatility solver with a monotone core and explicit production guards.
 - [Rough volatility dynamics in commodity markets](https://arxiv.org/abs/2603.26514) - In this paper, we develop a general rough volatility model for commodities that provides an automatic calibration of the initial term structure of the futures prices and an appropriate treatment of the Samuelson effect.
 - [Iterative detection of global factors near the BBP phase transition](https://arxiv.org/abs/2607.06908) - Detecting the number of global factors in high-dimensional correlation matrices is a central problem in multivariate statistics and random matrix theory, with important implications for asset pricing and econophysics.
