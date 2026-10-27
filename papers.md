@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1699** papers (S and A tier) from the live KB. Updated 2026-10-28.
+> Human-approved curation of the top **1700** papers (S and A tier) from the live KB. Updated 2026-10-28.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -1461,7 +1461,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
 
-### C2. Reinforcement Learning Portfolio Management (101)
+### C2. Reinforcement Learning Portfolio Management (102)
 
 
 - [Distributional Model Equivalence for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2307.01708) - We consider the problem of learning models for risk-sensitive reinforcement learning.
@@ -1557,6 +1557,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Mean-Variance Efficient Reinforcement Learning with Applications to Dynamic Financial Investment](https://arxiv.org/abs/2010.01404) - This study investigates the mean-variance (MV) trade-off in reinforcement learning (RL), an instance of the sequential decision-making under uncertainty.
 - [Dirichlet policies for reinforced factor portfolios](https://arxiv.org/abs/2011.05381) - This article aims to combine factor investing and reinforcement learning (RL).
 - [RUDDER: Return Decomposition for Delayed Rewards](https://arxiv.org/abs/1806.07857) - We propose RUDDER, a novel reinforcement learning approach for delayed rewards in finite Markov decision processes (MDPs).
+- [Certifying Reward Alignment in Portfolio Reinforcement Learning](https://arxiv.org/abs/2610.34153) - Financial reinforcement learning often translates an investment objective into an additive risk-adjusted reward.
 - [A Finite-Sample Analysis of an Actor-Critic Algorithm for Mean-Variance Optimization in a Discounted MDP](https://arxiv.org/abs/2406.07892) - Motivated by applications in risk-sensitive reinforcement learning, we study mean-variance optimization in a discounted reward Markov Decision Process (MDP).
 - [Towards Optimal Off-Policy Evaluation for Reinforcement Learning with Marginalized Importance Sampling](https://arxiv.org/abs/1906.03393) - Motivated by the many real-world applications of reinforcement learning (RL) that require safe-policy iterations, we consider the problem of off-policy evaluation (OPE) -- the problem of evaluating a new policy using.
 - [Continuous-Time Reinforcement Learning for Asset-Liability Management](https://arxiv.org/abs/2509.23280) - This paper proposes a novel approach for Asset-Liability Management (ALM) by employing continuous-time Reinforcement Learning (RL) with a linear-quadratic (LQ) formulation that incorporates both interim and terminal.
