@@ -46,8 +46,8 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 4. **large language model · transformer · sentiment analysis**
 5. **machine learning · financial time series · credit risk**
 6. **systemic risk · graph neural network · network analysis**
-7. **market efficiency · nonstationarity · random matrix theory**
-8. **distributionally robust optimization · wasserstein distance · optimal transport**
+7. **distributionally robust optimization · wasserstein distance · optimal transport**
+8. **market efficiency · nonstationarity · random matrix theory**
 9. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
 10. **dependence structure · correlation · universal approximation**
 11. **online learning · regret minimization · online portfolio selection**
