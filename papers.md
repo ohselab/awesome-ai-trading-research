@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1700** papers (S and A tier) from the live KB. Updated 2026-10-28.
+> Human-approved curation of the top **1705** papers (S and A tier) from the live KB. Updated 2026-10-28.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -12,7 +12,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (176)
+### A2. Algorithmic Trading (177)
 
 **S-tier**
 
@@ -50,6 +50,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Arbitrage-free neural-SDE market models](https://arxiv.org/abs/2105.11053) - Modelling joint dynamics of liquid vanilla options is crucial for arbitrage-free pricing of illiquid derivatives and managing risks of option trade books.
 - [Robust pricing and hedging via neural SDEs](https://arxiv.org/abs/2007.04154) - Mathematical modelling is ubiquitous in the financial industry and drives key decision processes.
 - [Optimal Trading with Signals and Stochastic Price Impact](https://arxiv.org/abs/2101.10053) - Trading frictions are stochastic.
+- [Robust calibration and arbitrage-free interpolation of SSVI slices](https://arxiv.org/abs/1804.04924) - We describe a robust calibration algorithm of a set of SSVI slices (i.e.
 - [Solving path dependent PDEs with LSTM networks and path signatures](https://arxiv.org/abs/2011.10630) - Using a combination of recurrent neural networks and signature methods from the rough paths theory we design efficient algorithms for solving parametric families of path dependent partial differential equations.
 - [Multivariate Scenario Generation of Day-Ahead Electricity Prices using Normalizing Flows](https://arxiv.org/abs/2311.14033) - Trading on the day-ahead electricity markets requires accurate information about the realization of electricity prices and the uncertainty attached to the predictions.
 - [Portfolio liquidation under transient price impact -- theoretical solution and implementation with 100 NASDAQ stocks](https://arxiv.org/abs/1912.06426) - We derive an explicit solution for deterministic market impact parameters in the Graewe and Horst (2017) portfolio liquidation model.
@@ -240,7 +241,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (233)
+### A4. Market Microstructure (234)
 
 **S-tier**
 
@@ -389,6 +390,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Push-response anomalies in high-frequency S&P 500 price series](https://arxiv.org/abs/2511.06177) - We test the hypothesis that consecutive intraday price changes in the most liquid U.S.
 - [The "double" square-root law: Evidence for the mechanical origin of market impact using Tokyo Stock Exchange data](https://arxiv.org/abs/2502.16246) - Understanding the impact of trades on prices is a crucial question for both academic research and industry practice.
 - [Optimal Execution among $N$ Traders with Transient Price Impact](https://arxiv.org/abs/2501.09638) - We study $N$-player optimal execution games in an Obizhaeva--Wang model of transient price impact.
+- [Co-impact: Crowding effects in institutional trading activity](https://arxiv.org/abs/1804.09565) - This paper is devoted to the important yet unexplored subject of crowding effects on market impact, that we call "co-impact".
 - [KANFormer for Predicting Fill Probabilities via Survival Analysis in Limit Order Books](https://arxiv.org/abs/2512.05734) - This paper introduces KANFormer, a novel deep-learning-based model for predicting the time-to-fill of limit orders by leveraging both market- and agent-level information.
 - [An Offline Learning Approach to Propagator Models](https://arxiv.org/abs/2309.02994) - We consider an offline learning problem for an agent who first estimates an unknown price impact kernel from a static dataset, and then designs strategies to liquidate a risky asset while creating transient price impact.
 - [Multivariate Quadratic Hawkes Processes -- Part I: Theoretical Analysis](https://arxiv.org/abs/2206.10419) - Quadratic Hawkes (QHawkes) processes have proved effective at reproducing the statistics of price changes, capturing many of the stylised facts of financial markets.
@@ -484,7 +486,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (65)
+### B1. Factor Investing (66)
 
 **S-tier**
 
@@ -494,6 +496,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 - [Deep Learning in Asset Pricing](https://arxiv.org/abs/1904.00745) - We use deep neural networks to estimate an asset pricing model for individual stock returns that takes advantage of the vast amount of conditioning information, while keeping a fully flexible form and accounting for.
 - [Deep Partial Least Squares for Empirical Asset Pricing](https://arxiv.org/abs/2206.10014) - We use deep partial least squares (DPLS) to estimate an asset pricing model for individual stock returns that exploits conditioning information in a flexible and dynamic way while attributing excess returns to a.
+- [Deep Learning for Predicting Asset Returns](https://arxiv.org/abs/1804.09314) - Deep learning searches for nonlinear factors for predicting asset returns.
 - [AlphaEval: A Comprehensive and Efficient Evaluation Framework for Formula Alpha Mining](https://arxiv.org/abs/2508.13174) - Formula alpha mining, which generates predictive signals from financial data, is critical for quantitative investment.
 - [Agentic Empirical Asset Pricing: Methodological Foundations](https://arxiv.org/abs/2609.00731) - Recent advances in LLM agents enable a new paradigm for asset pricing, which we call Agentic Empirical Asset Pricing (AEAP): systems that autonomously conduct the scientific discovery process itself.
 - [Conditional inference on the asset with maximum Sharpe ratio](https://arxiv.org/abs/1906.00573) - We apply the procedure of Lee et al.
@@ -588,7 +591,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (490)
+### B3. Portfolio Optimization (492)
 
 **S-tier**
 
@@ -676,6 +679,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Damped Online Newton Step for Portfolio Selection](https://arxiv.org/abs/2202.07574) - We revisit the classic online portfolio selection problem, where at each round a learner selects a distribution over a set of portfolios to allocate its wealth.
 - [Building arbitrage-free implied volatility: Sinkhorn's algorithm and variants](https://arxiv.org/abs/1902.04456) - We consider the classical problem of building an arbitrage-free implied volatility surface from bid-ask quotes.
 - [Traveling Waves in Equity Markets with Rank-Based Entry and Exit](https://arxiv.org/abs/2608.27156) - We model equity markets using geometric Brownian particles entering and exiting at rank-dependent intensities.
+- [Constant Proportion Debt Obligations, Zeno's Paradox, and the Spectacular Financial Crisis of 2008](https://arxiv.org/abs/1804.00764) - We study a coin-tossing model used by a ratings agency to justify the sale of constant proportion debt obligations (CPDOs), and prove that it was impossible for CPDOs to achieve in a finite lifetime the Cash-In event.
 - [Robust Asset-Liability Management](https://arxiv.org/abs/2310.00553) - How should financial institutions hedge their balance sheets against interest rate risk when managing long-term assets and liabilities?
 - [Distributionally Robust Martingale Optimal Transport](https://arxiv.org/abs/2106.07191) - We study the problem of bounding path-dependent expectations (within any finite time horizon $d$) over the class of discrete-time martingales whose marginal distributions lie within a prescribed tolerance of a given.
 - [A Universal End-to-End Approach to Portfolio Optimization via Deep Learning](https://arxiv.org/abs/2111.09170) - We propose a universal end-to-end framework for portfolio optimization where asset distributions are directly obtained.
@@ -888,6 +892,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Eliciting Risk Aversion with Inverse Reinforcement Learning via Interactive Questioning](https://arxiv.org/abs/2308.08427) - We investigate a framework for robo-advisors to estimate non-expert clients' risk aversion using adaptive binary-choice questionnaires.
 - [Deep Learning for Constrained Utility Maximisation](https://arxiv.org/abs/2008.11757) - This paper proposes two algorithms for solving stochastic control problems with deep learning, with a focus on the utility maximisation problem.
 - [Mimicking Volatilities under Marginal Constraints via $q_x$-Bass Martingales: A Parallel Computing Approach](https://arxiv.org/abs/2610.31825) - We study the calibration of continuous-time martingale models to observed derivative prices via a dynamic martingale optimal transport problem that penalizes deviations from the volatility of a prescribed reference.
+- [Optimal investment with transient price impact](https://arxiv.org/abs/1804.07392) - We introduce a price impact model which accounts for finite market depth, tightness and resilience.
 - [Enhancing a Risk Model by Adding Transient Statistical Factors](https://arxiv.org/abs/2605.12977) - Estimating the covariance of asset returns, i.e., the risk model, is a key component of financial portfolio construction and evaluation.
 - [Bridging Stochastic Control and Deep Hedging: Structural Priors for No-Transaction Band Networks](https://arxiv.org/abs/2603.29994) - This paper studies the problem of hedging and pricing a European call option under proportional transaction costs, from two complementary perspectives.
 - [Equilibrium strategies for stochastic control problems with higher-order moments and applications to portfolio selection](https://arxiv.org/abs/2504.04113) - In this paper we derive a novel characterization result for time-consistent stochastic control problems with higher-order moments, originally formulated by Wang et al.
