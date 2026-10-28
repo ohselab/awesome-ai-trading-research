@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1712** papers (S and A tier) from the live KB. Updated 2026-10-29.
+> Human-approved curation of the top **1716** papers (S and A tier) from the live KB. Updated 2026-10-29.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -241,7 +241,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (235)
+### A4. Market Microstructure (238)
 
 **S-tier**
 
@@ -397,6 +397,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Cross-Impact of Order Flow Imbalance in Equity Markets](https://arxiv.org/abs/2112.13213) - We investigate the impact of order flow imbalance (OFI) on price movements in equity markets in a multi-asset setting.
 - [The Delta of a Variance Swap](https://arxiv.org/abs/2609.08959) - We define the variance swap delta as the sensitivity of the price of variance to a change in underlying price.
 - [Mid-price estimation for European corporate bonds: a particle filtering approach](https://arxiv.org/abs/1810.05884) - In most illiquid markets, there is no obvious proxy for the market price of an asset.
+- [Universal features of price formation in financial markets: perspectives from Deep Learning](https://arxiv.org/abs/1803.06917) - Using a large-scale Deep Learning approach applied to a high-frequency database containing billions of electronic market quotes and transactions for US equities, we uncover nonparametric evidence for the existence of.
 - [Strict universality of the square-root law in price impact across stocks: a complete survey of the Tokyo stock exchange](https://arxiv.org/abs/2411.13965) - Universal power laws have been scrutinised in physics and beyond, and a long-standing debate exists in econophysics regarding the strict universality of the nonlinear price impact, commonly referred to as the.
 - [The Mathematics of Volatility Surfaces](https://arxiv.org/abs/2608.05198) - This paper develops a unified mathematical theory of implied, local, and learned volatility surfaces.
 - [Optimal Cross-Correlation Estimates from Asynchronous Tick-by-Tick Trading Data](https://arxiv.org/abs/2303.16153) - Given two time series, A and B, sampled asynchronously at different times {t_A_i} and {t_B_j}, termed "ticks", how can one best estimate the correlation coefficient ρbetween changes in A and B?
@@ -461,7 +462,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Priority Gas Auction Cadence and Searcher Competition: Evidence from Flashblocks on Base](https://arxiv.org/abs/2610.03922) - Flashblocks divide a block's priority gas auction into shorter sequential auctions that commit transaction order before the block is complete.
 - [Libra: Fair Order-Matching for Electronic Financial Exchanges](https://arxiv.org/abs/1910.00321) - While historically, economists have been primarily occupied with analyzing the behaviour of the markets, electronic trading gave rise to a new class of unprecedented problems associated with market fairness.
 - [Building Trust Takes Time: Limits to Arbitrage for Blockchain-Based Assets](https://arxiv.org/abs/1812.00595) - A blockchain replaces central counterparties with time-consuming consensus protocols to record the transfer of ownership.
+- [A Score-Driven Conditional Correlation Model for Noisy and Asynchronous Data: an Application to High-Frequency Covariance Dynamics](https://arxiv.org/abs/1803.04894) - The analysis of the intraday dynamics of correlations among high-frequency returns is challenging due to the presence of asynchronous trading and market microstructure noise.
 - [Slow decay of impact in equity markets: insights from the ANcerno database](https://arxiv.org/abs/1901.05332) - We present an empirical study of price reversion after the executed metaorders.
+- [Large large-trader activity weakens the long memory of limit order markets](https://arxiv.org/abs/1803.08390) - Using more than 6.7 billions of trades, we explore how the tick-by-tick dynamics of limit order books depends on the aggregate actions of large investment funds on a much larger (quarterly) timescale.
 - [The Extremity Premium: Sentiment Regimes and Adverse Selection in Cryptocurrency Markets](https://arxiv.org/abs/2602.07018) - Using the Crypto Fear & Greed Index and Bitcoin daily data, we document that sentiment extremity predicts excess uncertainty beyond realized volatility.
 - [The Innovation Tax: Generative AI Adoption, Productivity Paradox, and Systemic Risk in the U.S. Banking Sector](https://arxiv.org/abs/2602.02607) - This paper evaluates the causal impact of Generative Artificial Intelligence (GenAI) adoption on productivity and systemic risk in the U.S.
 - [Statistical inference of lead-lag at various timescales between asynchronous time series from p-values of transfer entropy](https://arxiv.org/abs/2206.10173) - Symbolic transfer entropy is a powerful non-parametric tool to detect lead-lag between time series.
@@ -1094,7 +1097,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 
-### B4. Financial Econometrics (331)
+### B4. Financial Econometrics (332)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1428,6 +1431,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Resolving asset pricing puzzles using price-impact](https://arxiv.org/abs/1910.02466) - We solve in closed-form an equilibrium model in which a finite number of exponential investors continuously consume and trade with price-impact.
 - [Adapted Wasserstein Distances and Stability in Mathematical Finance](https://arxiv.org/abs/1901.07450) - Assume that an agent models a financial asset through a measure Q with the goal to price / hedge some derivative or optimize some expected utility.
 - [Term structure modeling for multiple curves with stochastic discontinuities](https://arxiv.org/abs/1810.09882) - We develop a general term structure framework taking stochastic discontinuities explicitly into account.
+- [Pricing Credit Default Swap Subject to Counterparty Risk and Collateralization](https://arxiv.org/abs/1803.07843) - This article presents a new model for valuing a credit default swap (CDS) contract that is affected by multiple credit risks of the buyer, seller and reference entity.
 
 
 ## C. AI/ML Trading
