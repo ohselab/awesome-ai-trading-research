@@ -42,13 +42,13 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 
 1. **reinforcement learning · portfolio optimization · stochastic control**
 2. **deep learning · option pricing · neural network**
-3. **limit order book · market making · market impact**
-4. **large language model · transformer · sentiment analysis**
-5. **machine learning · financial time series · credit risk**
-6. **systemic risk · graph neural network · network analysis**
-7. **market efficiency · nonstationarity · random matrix theory**
-8. **distributionally robust optimization · wasserstein distance · optimal transport**
-9. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
-10. **dependence structure · correlation · universal approximation**
-11. **online learning · regret minimization · online portfolio selection**
+3. **large language model · machine learning · transformer**
+4. **limit order book · market making · market impact**
+5. **systemic risk · graph neural network · network analysis**
+6. **financial time series · generative adversarial network · diffusion model**
+7. **mean reversion · factor model · ornstein uhlenbeck process**
+8. **electricity price forecasting · online learning · probabilistic forecasting**
+9. **distributionally robust optimization · wasserstein distance · optimal transport**
+10. **market efficiency · incomplete markets · risk neutral measure**
+11. **nonstationarity · random matrix theory · distribution shift**
 12. **kelly criterion · leverage · position sizing**
