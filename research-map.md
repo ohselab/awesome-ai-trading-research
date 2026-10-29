@@ -6,18 +6,18 @@
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
-| A1 Technical Analysis | 67 | 47.8 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
+| A1 Technical Analysis | 67 | 47.5 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
 | A2 Algorithmic Trading | 1009 | 54.0 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
-| A3 High-Frequency Trading (HFT) | 129 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1428 | 55.3 | [LOB-Impact Benchmark: Emergent Market Impact i](https://arxiv.org/abs/2610.27100) (80.9/S) |
-| B1 Factor Investing | 319 | 55.9 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
-| B2 Statistical Arbitrage | 126 | 57.5 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
+| A3 High-Frequency Trading (HFT) | 128 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
+| A4 Market Microstructure | 1429 | 55.3 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
+| B1 Factor Investing | 320 | 55.9 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
+| B2 Statistical Arbitrage | 126 | 57.4 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
 | B3 Portfolio Optimization | 2603 | 56.5 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
 | B4 Financial Econometrics | 2802 | 53.3 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
 | C1 Deep Learning Price Prediction | 1004 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 708 | 55.0 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
-| C3 NLP / Sentiment Analysis | 741 | 52.5 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
-| C4 LLM-based Trading Agents | 532 | 55.1 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
+| C3 NLP / Sentiment Analysis | 741 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
+| C4 LLM-based Trading Agents | 531 | 55.2 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
 | C5 Generative Models / Synthetic Data | 168 | 54.9 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
 ## Key Methods
