@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1720** papers (S and A tier) from the live KB. Updated 2026-10-30.
+> Human-approved curation of the top **1725** papers (S and A tier) from the live KB. Updated 2026-10-30.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -599,7 +599,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (494)
+### B3. Portfolio Optimization (497)
 
 **S-tier**
 
@@ -705,6 +705,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Unbiased deep solvers for linear parametric PDEs](https://arxiv.org/abs/1810.05094) - We develop several deep learning algorithms for approximating families of parametric PDE solutions.
 - [A factor-model approach for correlation scenarios and correlation stress-testing](https://arxiv.org/abs/1807.11381) - In 2012, JPMorgan accumulated a USD~6.2 billion loss on a credit derivatives portfolio, the so-called `London Whale', partly as a consequence of de-correlations of non-perfectly correlated positions that were.
 - [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
+- [Multilevel nested simulation for efficient risk estimation](https://arxiv.org/abs/1802.05016) - We investigate the problem of computing a nested expectation of the form $\mathbb{P}[\mathbb{E}[X|Y] \!\geq\!0]\!=\!\mathbb{E}[\textrm{H}(\mathbb{E}[X|Y])]$ where $\textrm{H}$ is the Heaviside function.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
@@ -1043,6 +1044,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Well Posedness of Utility Maximization Problems Under Partial Information in a Market with Gaussian Drift](https://arxiv.org/abs/2205.08614) - This paper investigates well posedness of utility maximization problems for financial markets where stock returns depend on a hidden Gaussian mean-reverting drift process.
 - [Universal Risk Budgeting](https://arxiv.org/abs/2106.10030) - I juxtapose Cover's vaunted universal portfolio selection algorithm (Cover 1991) with the modern representation (Qian 2016; Roncalli 2013) of a portfolio as a certain allocation of risk among the available assets.
 - [Portfolio Allocation under Asymmetric Dependence in Asset Returns using Local Gaussian Correlations](https://arxiv.org/abs/2106.12425) - It is well known that there are asymmetric dependence structures between financial returns.
+- [What is the Sharpe Ratio, and how can everyone get it wrong?](https://arxiv.org/abs/1802.04413) - The Sharpe ratio is the most widely used risk metric in the quantitative finance community - amazingly, essentially everyone gets it wrong.
 - [Large-scale Time-Varying Portfolio Optimisation using Graph Attention Networks](https://arxiv.org/abs/2407.15532) - Apart from assessing individual asset performance, investors in financial markets also need to consider how a set of firms performs collectively as a portfolio.
 - [Cost-efficient Payoffs under Model Ambiguity](https://arxiv.org/abs/2207.02948) - Dybvig (1988a,b) solves in a complete market setting the problem of finding a payoff that is cheapest possible in reaching a given target distribution ("cost-efficient payoff").
 - [Multicriteria asset allocation in practice](https://arxiv.org/abs/2103.10958) - In this paper we consider the strategic asset allocation of an insurance company.
@@ -1055,6 +1057,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning Risk Preferences from Investment Portfolios Using Inverse Optimization](https://arxiv.org/abs/2010.01687) - The fundamental principle in Modern Portfolio Theory (MPT) is based on the quantification of the portfolio's risk related to performance.
 - [Relative utility bounds for empirically optimal portfolios](https://arxiv.org/abs/2006.05204) - We consider a single-period portfolio selection problem for an investor, maximizing the expected ratio of the portfolio utility and the utility of a best asset taken in hindsight.
 - [Wealth Effect on Portfolio Allocation in Incomplete Markets](https://arxiv.org/abs/2004.10096) - We develop a novel five-component decomposition of optimal dynamic portfolio choice, which reveals the simultaneous impacts from market incompleteness and wealth-dependent utilities.
+- [How local in time is the no-arbitrage property under capital gains taxes ?](https://arxiv.org/abs/1802.06386) - In frictionless financial markets, no-arbitrage is a local property in time.
 - [Topological Risk Parity](https://arxiv.org/abs/2604.16773) - We develop \emph{Topological Risk Parity} (TRP), a tree-based portfolio construction approach intended for long/short, market neutral, factor-aware portfolios.
 - [Beyond Picking Winners: Correlation-Driven Tail Risk in Venture Capital Portfolio Construction](https://arxiv.org/abs/2604.23087) - We propose a Gaussian-copula-based framework that learns deal-level dependence directly from observed joint success frequencies across founder, geography, and market attributes.
 - [Dynamic Tracking Error and the Total Portfolio Approach](https://arxiv.org/abs/2603.03213) - The Total Portfolio Approach and Strategic Asset Allocation are widely viewed as competing frameworks for institutional portfolio management.
@@ -1478,8 +1481,13 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
 
-### C2. Reinforcement Learning Portfolio Management (102)
+### C2. Reinforcement Learning Portfolio Management (103)
 
+**S-tier**
+
+- [Deep Hedging](https://arxiv.org/abs/1802.03042) - We present a framework for hedging a portfolio of derivatives in the presence of market frictions such as transaction costs, market impact, liquidity constraints or risk limits using modern deep reinforcement machine.
+
+**A-tier**
 
 - [Distributional Model Equivalence for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2307.01708) - We consider the problem of learning models for risk-sensitive reinforcement learning.
 - [Conditionally Elicitable Dynamic Risk Measures for Deep Reinforcement Learning](https://arxiv.org/abs/2206.14666) - We propose a novel framework to solve risk-sensitive reinforcement learning (RL) problems where the agent optimises time-consistent dynamic spectral risk measures.
@@ -1771,7 +1779,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [RICE-Alpha: Reliability-Informed Correction with Event Graphs for LLM-Agent Stock Forecasting](https://arxiv.org/abs/2609.34004) - Equity-relevant news evolves through temporally dependent corporate events, making historical information useful only when event continuity, information availability, and transition reliability are modeled.
 - [V-FiLLM: Verified Financial LLM Reasoning Benchmark](https://arxiv.org/abs/2608.11047) - While existing benchmarks have made substantial progress in evaluating LLMs across STEM domains, financial reasoning over structured data remains comparatively less explored.
 
-### C5. Generative Models / Synthetic Data (30)
+### C5. Generative Models / Synthetic Data (31)
 
 
 - [Time-Causal VAE: Robust Financial Time Series Generator](https://arxiv.org/abs/2411.02947) - We build a time-causal variational autoencoder (TC-VAE) for robust generation of financial time series data.
@@ -1803,4 +1811,5 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Generative modelling of financial time series with structured noise and MMD-based signature learning](https://arxiv.org/abs/2407.19848) - Generating synthetic financial time series data that accurately reflects real-world market dynamics holds tremendous potential for various applications, including portfolio optimization, risk management, and large.
 - [CorrGAN: Sampling Realistic Financial Correlation Matrices Using Generative Adversarial Networks](https://arxiv.org/abs/1910.09504) - We propose a novel approach for sampling realistic financial correlation matrices.
 - [Synthetic American Option Pricing via Jump-HMM-Driven Heston Implied Volatility](https://arxiv.org/abs/2605.13998) - Generating realistic synthetic option prices requires implied volatility as an input, yet implied volatility is itself derived from observed option prices, creating a circular dependency that limits synthetic data.
+- [Generating virtual scenarios of multivariate financial data for quantitative trading applications](https://arxiv.org/abs/1802.01861) - In this paper, we present a novel approach to the generation of virtual scenarios of multivariate financial data of arbitrary length and composition of assets.
 - [cCorrGAN: Conditional Correlation GAN for Learning Empirical Conditional Distributions in the Elliptope](https://arxiv.org/abs/2107.10606) - We propose a methodology to approximate conditional distributions in the elliptope of correlation matrices based on conditional generative adversarial networks.

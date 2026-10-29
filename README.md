@@ -25,7 +25,7 @@ computed in code.
 Before any paper appears here, its S/A pre-score is **re-evaluated with a frontier model and reviewed and approved
 by a human curator** at [OHSE AI Lab](https://ohselab.com). Only the approved S- and A-tier papers are published;
 lower tiers stay internal. Entities (methods, concepts, datasets) are extracted and clustered into the research
-themes below. Currently publishing **10 S-tier** and **1710 A-tier** papers.
+themes below. Currently publishing **11 S-tier** and **1714 A-tier** papers.
 
 ## Research Domains
 
@@ -53,9 +53,9 @@ Systems Trading & Quant R&D
 
 | Metric                   | Value                                   |
 | ------------------------ | --------------------------------------- |
-| Relevant papers screened | 11636                                   |
-| S-tier (published)       | 10                                      |
-| A-tier (published)       | 1710                                    |
+| Relevant papers screened | 11682                                   |
+| S-tier (published)       | 11                                      |
+| A-tier (published)       | 1714                                    |
 | Sub-domains              | 13                                      |
 | Scoring                  | 5-dimension composite (domain-weighted) |
 
@@ -67,12 +67,12 @@ The highest-scoring papers across all domains:
 - [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) - Many scholars have called for raising statistical hurdles to guard against false discoveries in academic publications.
 - [Towards Generalizable Reinforcement Learning for Trade Execution](https://arxiv.org/abs/2307.11685) - Optimized trade execution is to sell (or buy) a given amount of assets in a given time with the lowest possible trading cost.
 - [Depositing More Should Not Earn Less: Supplier Income Monotonicity and Rate Curve Design in Pooled Lending Markets](https://arxiv.org/abs/2610.36899) - In utilization dependent interest rate models, adding liquidity can reduce a supplier's total interest income even as the supplier's balance increases.
+- [Deep Hedging](https://arxiv.org/abs/1802.03042) - We present a framework for hedging a portfolio of derivatives in the presence of market frictions such as transaction costs, market impact, liquidity constraints or risk limits using modern deep reinforcement machine.
 - [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) - In a recent paper, Schmelzer and Hastie argue that Markowitz's Critical Line Algorithm and the LASSO path trace the same curve.
 - [LOB-Impact Benchmark: Emergent Market Impact in Generative Limit Order Book Models](https://arxiv.org/abs/2610.27100) - Realistic market impact is essential for generative limit order book (LOB) models to serve as world models for trading agents.
 - [KellyBoost: Growth-Optimal Portfolio Construction with Gradient-Boosted Trees](https://arxiv.org/abs/2608.23393) - KellyBoost is a single multi-output XGBoost model whose softmax output is the portfolio: with y the vector of per-asset holding-period returns, the training loss is - log(1 + w y), the negative log growth rate, so.
 - [Portfolio Construction as Linearly Constrained Separable Optimization](https://arxiv.org/abs/2103.05455) - Mean-variance portfolio optimization problems often involve separable nonconvex terms, including penalties on capital gains, integer share constraints, and minimum position and trade sizes.
 - [On Parametric Optimal Execution and Machine Learning Surrogates](https://arxiv.org/abs/2204.08581) - We investigate optimal order execution problems in discrete time with instantaneous price impact and stochastic resilience.
-- [Deep Empirical Risk Minimization in finance: looking into the future](https://arxiv.org/abs/2011.09349) - Many modern computational approaches to classical problems in quantitative finance are formulated as empirical loss minimization (ERM), allowing direct applications of classical results from statistical machine learning.
 
 ## Research Themes
 
