@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1725** papers (S and A tier) from the live KB. Updated 2026-10-30.
+> Human-approved curation of the top **1729** papers (S and A tier) from the live KB. Updated 2026-10-30.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -599,7 +599,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (497)
+### B3. Portfolio Optimization (499)
 
 **S-tier**
 
@@ -647,10 +647,12 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Canonical Portfolios: Optimal Asset and Signal Combination](https://arxiv.org/abs/2202.10817) - This paper presents a novel framework for analyzing the optimal asset and signal combination problem.
 - [Asset and Factor Risk Budgeting: A Balanced Approach](https://arxiv.org/abs/2312.11132) - Portfolio optimization methods have evolved significantly since Markowitz introduced the mean-variance framework in 1952.
 - [The Decision Geometry of Covariance Estimation for the Global Minimum-Variance Portfolio under Heavy Tails](https://arxiv.org/abs/2606.27462) - The global minimum-variance portfolio (GMVP) is the canonical decision built from an estimated covariance matrix, yet covariance estimators are universally evaluated by matrix-norm loss, which is not the object the.
+- [Computation of optimal transport and related hedging problems via penalization and neural networks](https://arxiv.org/abs/1802.08539) - This paper presents a widely applicable approach to solving (multi-marginal, martingale) optimal transport and related problems via neural networks.
 - [Asymmetry PRISM: A CPU/GPU Portfolio Optimization Engine for Deadline-Bounded Institutional Rebalancing](https://arxiv.org/abs/2606.23367) - Institutional rebalancing is a batched optimization workload with a hard operating deadline: hundreds of accounts need new weights under budget, turnover, exposure, exclusion, and tax-aware controls before trading.
 - [Markov Decision Processes under Model Uncertainty](https://arxiv.org/abs/2206.06109) - We introduce a general framework for Markov decision problems under model uncertainty in a discrete-time infinite horizon setting.
 - [Portfolio Construction with Gaussian Mixture Returns and Exponential Utility via Convex Optimization](https://arxiv.org/abs/2205.04563) - We consider the problem of choosing an optimal portfolio, assuming the asset returns have a Gaussian mixture (GM) distribution, with the objective of maximizing expected exponential utility.
 - [GROMM: Generative Risk-neutral Option Market Models](https://arxiv.org/abs/2610.16732) - We present a statically and dynamically arbitrage-free European option market model with smooth interpolation between option prices, based on the SANOS framework, and prove that its dynamics admit a unique strong.
+- [Deep Hedging](https://arxiv.org/abs/1802.03042) - We present a framework for hedging a portfolio of derivatives in the presence of market frictions such as transaction costs, market impact, liquidity constraints or risk limits using modern deep reinforcement machine.
 - [Asymptotic Error Analysis of Multilevel Stochastic Approximations for the Value-at-Risk and Expected Shortfall](https://arxiv.org/abs/2311.15333) - Crépey, Frikha, and Louzi (2025) introduced a nested stochastic approximation algorithm and its multilevel acceleration to compute the value-at-risk and expected shortfall of a random financial loss.
 - [Two is better than one: Regularized shrinkage of large minimum variance portfolio](https://arxiv.org/abs/2202.06666) - In this paper we construct a shrinkage estimator of the global minimum variance (GMV) portfolio by a combination of two techniques: Tikhonov regularization and direct shrinkage of portfolio weights.
 - [Projection of Functionals and Fast Pricing of Exotic Options](https://arxiv.org/abs/2111.03713) - We investigate the approximation of path functionals.
@@ -705,7 +707,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Unbiased deep solvers for linear parametric PDEs](https://arxiv.org/abs/1810.05094) - We develop several deep learning algorithms for approximating families of parametric PDE solutions.
 - [A factor-model approach for correlation scenarios and correlation stress-testing](https://arxiv.org/abs/1807.11381) - In 2012, JPMorgan accumulated a USD~6.2 billion loss on a credit derivatives portfolio, the so-called `London Whale', partly as a consequence of de-correlations of non-perfectly correlated positions that were.
 - [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
-- [Multilevel nested simulation for efficient risk estimation](https://arxiv.org/abs/1802.05016) - We investigate the problem of computing a nested expectation of the form $\mathbb{P}[\mathbb{E}[X|Y] \!\geq\!0]\!=\!\mathbb{E}[\textrm{H}(\mathbb{E}[X|Y])]$ where $\textrm{H}$ is the Heaviside function.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
@@ -718,6 +719,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Post-Screening Portfolio Selection](https://arxiv.org/abs/2604.17593) - We propose post-screening portfolio selection (PS$^2$), a two-step framework for high-dimensional mean--variance investing.
 - [From Value Bounds to Policy-Distance and Active-Face Certificates: Same-Grid Duality for Constrained Dynamic Portfolios](https://arxiv.org/abs/2608.05901) - Neural and numerical policy solvers can produce feasible controls even when the optimal rule and its binding constraints are unavailable.
 - [Hedging option books using neural-SDE market models](https://arxiv.org/abs/2205.15991) - We study the capability of arbitrage-free neural-SDE market models to yield effective strategies for hedging options.
+- [Multilevel nested simulation for efficient risk estimation](https://arxiv.org/abs/1802.05016) - We investigate the problem of computing a nested expectation of the form $\mathbb{P}[\mathbb{E}[X|Y] \!\geq\!0]\!=\!\mathbb{E}[\textrm{H}(\mathbb{E}[X|Y])]$ where $\textrm{H}$ is the Heaviside function.
 - [From Binary Screens to Continuous Compliance: A Shariah Screening Measure for Portfolio Design](https://arxiv.org/abs/2512.22858) - Islamic equity screening relies on multiple binary rulebooks that often classify the same firm differently.
 - [Optimal Control of Reserve Asset Portfolios for Stablecoins](https://arxiv.org/abs/2508.09429) - Stablecoins promise par convertibility, yet issuers must balance immediate liquidity against yield on reserves to keep the peg credible.
 - [Breaking the Dimensional Barrier for Constrained Dynamic Portfolio Choice](https://arxiv.org/abs/2501.12600) - We propose a scalable, policy-centric framework for continuous-time multi-asset portfolio-consumption optimization under inequality constraints.
@@ -952,6 +954,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal control of the decumulation of a retirement portfolio with variable spending and dynamic asset allocation](https://arxiv.org/abs/2101.02760) - We extend the Annually Recalculated Virtual Annuity (ARVA) spending rule for retirement savings decumulation to include a cap and a floor on withdrawals.
 - [Optimal portfolio choice with path dependent labor income: the infinite horizon case](https://arxiv.org/abs/2002.00201) - We consider an infinite horizon portfolio problem with borrowing constraints, in which an agent receives labor income which adjusts to financial market shocks in a path dependent way.
 - [Cross-validated covariance estimators for high-dimensional minimum-variance portfolios](https://arxiv.org/abs/1910.13960) - The global minimum-variance portfolio is a typical choice for investors because of its simplicity and broad applicability.
+- [Dynamics of observables in rank-based models and performance of functionally generated portfolios](https://arxiv.org/abs/1802.03593) - In the seminal work [9], several macroscopic market observables have been introduced, in an attempt to find characteristics capturing the diversity of a financial market.
 - [Optimal Consumption-Investment with Epstein-Zin Utility under Leverage Constraint](https://arxiv.org/abs/2509.21929) - We study optimal portfolio choice under Epstein-Zin recursive utility in the presence of general leverage constraints.
 - [Diversification quotient based on expectiles](https://arxiv.org/abs/2411.14646) - A diversification quotient (DQ) quantifies diversification in stochastic portfolio models based on a family of risk measures.
 - [Discrete approximation of risk-based prices under volatility uncertainty](https://arxiv.org/abs/2411.00713) - We discuss the asymptotic behaviour of risk-based indifference prices of European contingent claims in discrete-time financial markets under volatility uncertainty as the number of intermediate trading periods tends.
@@ -1022,6 +1025,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimizing Expected Shortfall under an $\ell_1$ constraint -- an analytic approach](https://arxiv.org/abs/2103.04375) - Expected Shortfall (ES), the average loss above a high quantile, is the current financial regulatory market risk measure.
 - [Robust Utility Maximizing Strategies under Model Uncertainty and their Convergence](https://arxiv.org/abs/1909.01830) - In this paper we investigate a utility maximization problem with drift uncertainty in a multivariate continuous-time Black-Scholes type financial market which may be incomplete.
 - [Trading Strategies Generated Pathwise by Functions of Market Weights](https://arxiv.org/abs/1809.10123) - Almost twenty years ago, E.R.
+- [Asian Option Pricing with Orthogonal Polynomials](https://arxiv.org/abs/1802.01307) - In this paper we derive a series expansion for the price of a continuously sampled arithmetic Asian option in the Black-Scholes setting.
 - [Temperature Anomalies and Climate Physical Risk in Portfolio Construction](https://arxiv.org/abs/2604.11143) - Driven by the increasing frequency and intensity of natural disasters and chronic climate threats, we investigate the impact of physical climate risk on global equity portfolios.
 - [STN-GPR: A Singularity Tensor Network Framework for Efficient Option Pricing](https://arxiv.org/abs/2603.26318) - We develop a tensor-network surrogate for option pricing, targeting large-scale portfolio revaluation problems arising in market risk management (e.g., VaR and Expected Shortfall computations).
 - [Robust and Sparse Portfolio Selection: Quantitative Insights and Efficient Algorithms](https://arxiv.org/abs/2412.19462) - We extend the classical mean-variance (MV) framework and propose a robust and sparse portfolio selection model incorporating an ellipsoidal uncertainty set to reduce the impact of estimation errors and fixed.
@@ -1044,7 +1048,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Well Posedness of Utility Maximization Problems Under Partial Information in a Market with Gaussian Drift](https://arxiv.org/abs/2205.08614) - This paper investigates well posedness of utility maximization problems for financial markets where stock returns depend on a hidden Gaussian mean-reverting drift process.
 - [Universal Risk Budgeting](https://arxiv.org/abs/2106.10030) - I juxtapose Cover's vaunted universal portfolio selection algorithm (Cover 1991) with the modern representation (Qian 2016; Roncalli 2013) of a portfolio as a certain allocation of risk among the available assets.
 - [Portfolio Allocation under Asymmetric Dependence in Asset Returns using Local Gaussian Correlations](https://arxiv.org/abs/2106.12425) - It is well known that there are asymmetric dependence structures between financial returns.
-- [What is the Sharpe Ratio, and how can everyone get it wrong?](https://arxiv.org/abs/1802.04413) - The Sharpe ratio is the most widely used risk metric in the quantitative finance community - amazingly, essentially everyone gets it wrong.
 - [Large-scale Time-Varying Portfolio Optimisation using Graph Attention Networks](https://arxiv.org/abs/2407.15532) - Apart from assessing individual asset performance, investors in financial markets also need to consider how a set of firms performs collectively as a portfolio.
 - [Cost-efficient Payoffs under Model Ambiguity](https://arxiv.org/abs/2207.02948) - Dybvig (1988a,b) solves in a complete market setting the problem of finding a payoff that is cheapest possible in reaching a given target distribution ("cost-efficient payoff").
 - [Multicriteria asset allocation in practice](https://arxiv.org/abs/2103.10958) - In this paper we consider the strategic asset allocation of an insurance company.
@@ -1057,7 +1060,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning Risk Preferences from Investment Portfolios Using Inverse Optimization](https://arxiv.org/abs/2010.01687) - The fundamental principle in Modern Portfolio Theory (MPT) is based on the quantification of the portfolio's risk related to performance.
 - [Relative utility bounds for empirically optimal portfolios](https://arxiv.org/abs/2006.05204) - We consider a single-period portfolio selection problem for an investor, maximizing the expected ratio of the portfolio utility and the utility of a best asset taken in hindsight.
 - [Wealth Effect on Portfolio Allocation in Incomplete Markets](https://arxiv.org/abs/2004.10096) - We develop a novel five-component decomposition of optimal dynamic portfolio choice, which reveals the simultaneous impacts from market incompleteness and wealth-dependent utilities.
-- [How local in time is the no-arbitrage property under capital gains taxes ?](https://arxiv.org/abs/1802.06386) - In frictionless financial markets, no-arbitrage is a local property in time.
 - [Topological Risk Parity](https://arxiv.org/abs/2604.16773) - We develop \emph{Topological Risk Parity} (TRP), a tree-based portfolio construction approach intended for long/short, market neutral, factor-aware portfolios.
 - [Beyond Picking Winners: Correlation-Driven Tail Risk in Venture Capital Portfolio Construction](https://arxiv.org/abs/2604.23087) - We propose a Gaussian-copula-based framework that learns deal-level dependence directly from observed joint success frequencies across founder, geography, and market attributes.
 - [Dynamic Tracking Error and the Total Portfolio Approach](https://arxiv.org/abs/2603.03213) - The Total Portfolio Approach and Strategic Asset Allocation are widely viewed as competing frameworks for institutional portfolio management.
@@ -1104,7 +1106,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 
-### B4. Financial Econometrics (331)
+### B4. Financial Econometrics (332)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1413,6 +1415,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Temporal Conformal Prediction (TCP): A Distribution-Free Statistical and Machine Learning Framework for Adaptive Risk Forecasting](https://arxiv.org/abs/2507.05470) - We propose \textbf{Temporal Conformal Prediction (TCP)}, a distribution-free framework for constructing well-calibrated prediction intervals in nonstationary time series.
 - [Statistical inference for rough volatility: Minimax Theory](https://arxiv.org/abs/2210.01214) - Rough volatility models have gained considerable interest in the quantitative finance community in recent years.
 - [Explicit approximations of option prices via Malliavin calculus in a general stochastic volatility framework](https://arxiv.org/abs/2006.01542) - We establish an explicit approximation formula for European put option prices within a general stochastic volatility model with time-dependent parameters.
+- [Structural Estimation of Behavioral Heterogeneity](https://arxiv.org/abs/1802.03735) - We develop a behavioral asset pricing model in which agents trade in a market with information friction.
 - [Forecasting security's volatility using low-frequency historical data, high-frequency historical data and option-implied volatility](https://arxiv.org/abs/1907.02666) - Low-frequency historical data, high-frequency historical data and option data are three major sources, which can be used to forecast the underlying security's volatility.
 - [SPX-VIX Risk Computations Via Perturbed Optimal Transport](https://arxiv.org/abs/2603.10857) - We propose a model independent framework for generating SPX and VIX risk scenarios based on a joint optimal transport calibration of their market smiles.
 - [Heterogeneous rarity patterns drive price dynamics in NFT collections](https://arxiv.org/abs/2204.10243) - We quantify Non Fungible Token (NFT) rarity and investigate how it impacts market behaviour by analysing a dataset of 3.7M transactions collected between January 2018 and June 2022, involving 1.4M NFTs distributed.
@@ -1481,13 +1484,8 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
 
-### C2. Reinforcement Learning Portfolio Management (103)
+### C2. Reinforcement Learning Portfolio Management (102)
 
-**S-tier**
-
-- [Deep Hedging](https://arxiv.org/abs/1802.03042) - We present a framework for hedging a portfolio of derivatives in the presence of market frictions such as transaction costs, market impact, liquidity constraints or risk limits using modern deep reinforcement machine.
-
-**A-tier**
 
 - [Distributional Model Equivalence for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2307.01708) - We consider the problem of learning models for risk-sensitive reinforcement learning.
 - [Conditionally Elicitable Dynamic Risk Measures for Deep Reinforcement Learning](https://arxiv.org/abs/2206.14666) - We propose a novel framework to solve risk-sensitive reinforcement learning (RL) problems where the agent optimises time-consistent dynamic spectral risk measures.
@@ -1592,7 +1590,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (84)
+### C3. NLP / Sentiment Analysis (85)
 
 
 - [TriAgent: Divergence-Aware Multi-Agent Committees for Cost-Efficient Financial Sentiment Analysis](https://arxiv.org/abs/2607.19794) - Production LLM-based financial sentiment analysis faces a structural cost trap: most queries are trivially classifiable, yet expensive cloud reasoners process them all, and the bill scales linearly with user count.
@@ -1657,6 +1655,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [On the impact of publicly available news and information transfer to financial markets](https://arxiv.org/abs/2010.12002) - We quantify the propagation and absorption of large-scale publicly available news articles from the World Wide Web to financial markets.
 - [All That Glisters Is Not Gold: A Benchmark for Reference-Free Counterfactual Financial Misinformation Detection](https://arxiv.org/abs/2601.04160) - We introduce RFC Bench, a benchmark for evaluating large language models on financial misinformation under realistic news.
 - [FNSPID: A Comprehensive Financial News Dataset in Time Series](https://arxiv.org/abs/2402.06698) - Financial market predictions utilize historical data to anticipate future stock prices and market trends.
+- [AnalysisBank: An Expert Analysis Pattern Library for Financial Report Generation](https://arxiv.org/abs/2609.00818) - We argue that financial report generation should operate at the analytical rather than structural level, composing content from data-derived insights rather than high-level topics or sections.
 - [FinRank: An Evidence-Grounded Benchmark for Financial Question Answering and Retrieval over SEC Filings](https://arxiv.org/abs/2608.07400) - Financial question answering is typically evaluated by answer correctness, yet in SEC filings a plausible and even numerically correct answer can be grounded in the wrong evidence.
 - [Sentiment Analysis in Finance: From Transformers Back to eXplainable Lexicons (XLex)](https://arxiv.org/abs/2306.03997) - Lexicon-based sentiment analysis (SA) in finance leverages specialized, manually annotated lexicons created by human experts to extract sentiment from financial texts.
 - [Differentiating Approach and Avoidance from Traditional Notions of Sentiment in Economic Contexts](https://arxiv.org/abs/2112.02607) - There is growing interest in the role of sentiment in economic decision-making.
@@ -1779,13 +1778,14 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [RICE-Alpha: Reliability-Informed Correction with Event Graphs for LLM-Agent Stock Forecasting](https://arxiv.org/abs/2609.34004) - Equity-relevant news evolves through temporally dependent corporate events, making historical information useful only when event continuity, information availability, and transition reliability are modeled.
 - [V-FiLLM: Verified Financial LLM Reasoning Benchmark](https://arxiv.org/abs/2608.11047) - While existing benchmarks have made substantial progress in evaluating LLMs across STEM domains, financial reasoning over structured data remains comparatively less explored.
 
-### C5. Generative Models / Synthetic Data (31)
+### C5. Generative Models / Synthetic Data (32)
 
 
 - [Time-Causal VAE: Robust Financial Time Series Generator](https://arxiv.org/abs/2411.02947) - We build a time-causal variational autoencoder (TC-VAE) for robust generation of financial time series data.
 - [CTBench: Cryptocurrency Time Series Generation Benchmark](https://arxiv.org/abs/2508.02758) - Synthetic time series are essential tools for data augmentation, stress testing, and algorithmic prototyping in quantitative finance.
 - [Universal randomised signatures for generative time series modelling](https://arxiv.org/abs/2406.10214) - Randomised signature has been proposed as a flexible and easily implementable alternative to the well-established path signature.
 - [Arbitrage-Free Implied Volatility Surface Generation with Variational Autoencoders](https://arxiv.org/abs/2108.04941) - We propose a hybrid method for generating arbitrage-free implied volatility (IV) surfaces consistent with historical data by combining model-free Variational Autoencoders (VAEs) with continuous time stochastic.
+- [Diffusion models for dynamic volatility surface generation and data-driven hedging](https://arxiv.org/abs/2609.13402) - We develop a diffusion-model framework for dynamic implied-volatility surface generation and evaluate its economic usefulness through data-driven hedging.
 - [A Data-driven Market Simulator for Small Data Environments](https://arxiv.org/abs/2006.14498) - Neural network based data-driven market simulation unveils a new and flexible way of modelling financial time series without imposing assumptions on the underlying stochastic dynamics.
 - [Controllable Financial Market Generation with Diffusion Guided Meta Agent](https://arxiv.org/abs/2408.12991) - Generative modeling has transformed many fields, such as language and visual modeling, while its application in financial markets remains under-explored.
 - [Decision-Aware Conditional GANs for Time Series Data](https://arxiv.org/abs/2009.12682) - We introduce the decision-aware time-series conditional generative adversarial network (DAT-CGAN) as a method for time-series generation.
@@ -1811,5 +1811,5 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Generative modelling of financial time series with structured noise and MMD-based signature learning](https://arxiv.org/abs/2407.19848) - Generating synthetic financial time series data that accurately reflects real-world market dynamics holds tremendous potential for various applications, including portfolio optimization, risk management, and large.
 - [CorrGAN: Sampling Realistic Financial Correlation Matrices Using Generative Adversarial Networks](https://arxiv.org/abs/1910.09504) - We propose a novel approach for sampling realistic financial correlation matrices.
 - [Synthetic American Option Pricing via Jump-HMM-Driven Heston Implied Volatility](https://arxiv.org/abs/2605.13998) - Generating realistic synthetic option prices requires implied volatility as an input, yet implied volatility is itself derived from observed option prices, creating a circular dependency that limits synthetic data.
-- [Generating virtual scenarios of multivariate financial data for quantitative trading applications](https://arxiv.org/abs/1802.01861) - In this paper, we present a novel approach to the generation of virtual scenarios of multivariate financial data of arbitrary length and composition of assets.
 - [cCorrGAN: Conditional Correlation GAN for Learning Empirical Conditional Distributions in the Elliptope](https://arxiv.org/abs/2107.10606) - We propose a methodology to approximate conditional distributions in the elliptope of correlation matrices based on conditional generative adversarial networks.
+- [Generating virtual scenarios of multivariate financial data for quantitative trading applications](https://arxiv.org/abs/1802.01861) - In this paper, we present a novel approach to the generation of virtual scenarios of multivariate financial data of arbitrary length and composition of assets.
