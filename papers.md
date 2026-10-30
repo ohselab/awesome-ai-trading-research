@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1729** papers (S and A tier) from the live KB. Updated 2026-10-31.
+> Human-approved curation of the top **1732** papers (S and A tier) from the live KB. Updated 2026-10-31.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -241,7 +241,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (239)
+### A4. Market Microstructure (240)
 
 **S-tier**
 
@@ -464,6 +464,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Priority Gas Auction Cadence and Searcher Competition: Evidence from Flashblocks on Base](https://arxiv.org/abs/2610.03922) - Flashblocks divide a block's priority gas auction into shorter sequential auctions that commit transaction order before the block is complete.
 - [Libra: Fair Order-Matching for Electronic Financial Exchanges](https://arxiv.org/abs/1910.00321) - While historically, economists have been primarily occupied with analyzing the behaviour of the markets, electronic trading gave rise to a new class of unprecedented problems associated with market fairness.
 - [Building Trust Takes Time: Limits to Arbitrage for Blockchain-Based Assets](https://arxiv.org/abs/1812.00595) - A blockchain replaces central counterparties with time-consuming consensus protocols to record the transfer of ownership.
+- [Calibration of Passive Market Impact with a Queue-Sensitive Propagator Model](https://arxiv.org/abs/2610.38442) - We develop a framework for calibrating passive market impact, defined as the price response to liquidity-providing limit orders, in contrast to the impact of liquidity-consuming market orders.
 - [Slow decay of impact in equity markets: insights from the ANcerno database](https://arxiv.org/abs/1901.05332) - We present an empirical study of price reversion after the executed metaorders.
 - [The Extremity Premium: Sentiment Regimes and Adverse Selection in Cryptocurrency Markets](https://arxiv.org/abs/2602.07018) - Using the Crypto Fear & Greed Index and Bitcoin daily data, we document that sentiment extremity predicts excess uncertainty beyond realized volatility.
 - [The Innovation Tax: Generative AI Adoption, Productivity Paradox, and Systemic Risk in the U.S. Banking Sector](https://arxiv.org/abs/2602.02607) - This paper evaluates the causal impact of Generative Artificial Intelligence (GenAI) adoption on productivity and systemic risk in the U.S.
@@ -1106,7 +1107,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 
-### B4. Financial Econometrics (332)
+### B4. Financial Econometrics (333)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1254,6 +1255,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Exact Solutions for a GBM-type Stochastic Volatility Model having a Stationary Distribution](https://arxiv.org/abs/1809.08635) - We find various exact solutions for a new stochastic volatility (SV) model: the transition probability density, European-style option values, and (when it exists) the martingale defect.
 - [Same Returns, Different Risks: How Cryptocurrency Markets Process Infrastructure vs Regulatory Shocks](https://arxiv.org/abs/2602.07046) - We investigate whether cryptocurrency markets differentiate between infrastructure failures and regulatory enforcement at the return level, complementing a companion conditional variance analysis that finds 5.7 times.
 - [Deep calibration of rough stochastic volatility models](https://arxiv.org/abs/1810.03399) - Sparked by Alòs, León, and Vives (2007); Fukasawa (2011, 2017); Gatheral, Jaisson, and Rosenbaum (2018), so-called rough stochastic volatility models such as the rough Bergomi model by Bayer, Friz, and Gatheral.
+- [Comparing tail forecasts: the number of exceedances is the sample size](https://arxiv.org/abs/2610.40366) - When two forecasts of a tail, such as prediction intervals at high coverage, extreme quantiles or expected shortfall (ES), are compared by a consistent score, the score difference is known in advance except on the.
 - [Fast, Reliable, and Error-Bounded Option Pricing with Pretrained Neural Networks: A GJR--GARCH Study](https://arxiv.org/abs/2606.15502) - Many models in quantitative finance have no closed-form option prices and rely on slow, noisy Monte Carlo simulation; neural surrogates restore speed but offer no error guarantees.
 - [Proof of non-convergence of the short-maturity expansion for the SABR model](https://arxiv.org/abs/2107.12439) - We study the convergence properties of the short maturity expansion of option prices in the uncorrelated log-normal ($β=1$) SABR model.
 - [An Equilibrium Model for the Cross-Section of Liquidity Premia](https://arxiv.org/abs/2011.13625) - We study a risk-sharing economy where an arbitrary number of heterogenous agents trades an arbitrary number of risky assets subject to quadratic transaction costs.
@@ -1679,7 +1681,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) - General-purpose sentence embedding models often struggle to capture specialized financial semantics, especially in low-resource languages like Korean, due to domain-specific jargon, temporal meaning shifts, and.
 - [Earnings-21: A Practical Benchmark for ASR in the Wild](https://arxiv.org/abs/2104.11348) - Commonly used speech corpora inadequately challenge academic and commercial ASR systems.
 
-### C4. LLM-based Trading Agents (95)
+### C4. LLM-based Trading Agents (96)
 
 
 - [Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems](https://arxiv.org/abs/2608.24069) - LLM-based multi-agent trading systems, in which specialized agents collaborate through structured communication to produce trading decisions, are moving rapidly from research prototypes to live deployments that.
@@ -1728,6 +1730,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Thin Evidence, Thick Priors: How Language Models Substitute Identity for Missing Financial Facts](https://arxiv.org/abs/2610.07798) - People increasingly ask large language models what to do with their money, yet seldom describe their finances in full.
 - [WebCryptoAgent: Agentic Crypto Trading with Web Informatics](https://arxiv.org/abs/2601.04687) - Cryptocurrency trading increasingly depends on timely integration of heterogeneous web information and market microstructure signals to support short-horizon decision making under extreme volatility.
 - [StockSim: A Dual-Mode Order-Level Simulator for Evaluating Multi-Agent LLMs in Financial Markets](https://arxiv.org/abs/2507.09255) - We present StockSim, an open-source simulation platform for systematic evaluation of large language models (LLMs) in realistic financial decision-making scenarios.
+- [Decorrelating the Advice Layer: A Calibrated Fragility Metric and Tested Mitigations for Synchronized Liquidation in Agentic Wealth Management](https://arxiv.org/abs/2610.37705) - Conversational AI agents are turning wealth management into a continuous loop of market analysis, allocation, risk checks and execution, run for millions of clients on a handful of foundation models.
 - [Auditing Asset-Specific Preferences in Financial Large Language Models: Evidence from Bitcoin Representations and Portfolio Allocation](https://arxiv.org/abs/2606.02528) - Large language models now power robo-advisors and trading agents, yet whether they carry built-in biases toward specific assets is largely untested.
 - [FinRAGBench-V: A Benchmark for Multimodal RAG with Visual Citation in the Financial Domain](https://arxiv.org/abs/2505.17471) - Retrieval-Augmented Generation (RAG) plays a vital role in the financial domain, powering applications such as real-time market analysis, trend forecasting, and interest rate computation.
 - [Governance at the Boundary: How Agent Decomposition Degrades Policy Compliance](https://arxiv.org/abs/2608.16055) - Existing agent benchmarks ask whether the agent finished the task.
