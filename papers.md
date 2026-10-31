@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1741** papers (S and A tier) from the live KB. Updated 2026-11-01.
+> Human-approved curation of the top **1746** papers (S and A tier) from the live KB. Updated 2026-11-01.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -241,7 +241,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (240)
+### A4. Market Microstructure (241)
 
 **S-tier**
 
@@ -432,6 +432,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Event History Over Scale: Compact Transformers for Low-Latency Limit Order Book Forecasting](https://arxiv.org/abs/2610.02917) - Short-horizon price-trend prediction from limit order books in equity and intraday electricity markets requires models that combine predictive quality with low single-sample latency and a small serialized model size.
 - [Risk-Based Auto-Deleveraging](https://arxiv.org/abs/2603.15963) - Auto-deleveraging (ADL) mechanisms are a critical yet understudied component of risk management on cryptocurrency futures exchanges.
 - [When and How Order-Flow Interventions Work After Dealers Adapt](https://arxiv.org/abs/2610.18158) - Learning dealer agents can settle on persistently wide quotes, raising what customers pay to trade.
+- [Estimation for high-frequency data under parametric market microstructure noise](https://arxiv.org/abs/1712.01479) - We develop a general class of noise-robust estimators based on the existing estimators in the non-noisy high-frequency data literature.
 - [Linking Path-Dependent and Stochastic Volatility Models](https://arxiv.org/abs/2510.02024) - We explore a link between stochastic volatility (SV) and path-dependent volatility (PDV) models.
 - [Unwinding Toxic Flow with Partial Information](https://arxiv.org/abs/2407.04510) - We consider a central trading desk which aggregates the inflow of clients' orders with unobserved toxicity, i.e.
 - [On a Simple Relationship Between Order Imbalance, Skew and Width in Over-The-Counter Trading](https://arxiv.org/abs/2608.07690) - We consider a market maker who can only obtain and dispose of inventory by responding to a sequence of sealed-bid enquiries, and whose customers arrive with imbalanced intent: sellers more often than buyers, or the.
@@ -600,7 +601,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (502)
+### B3. Portfolio Optimization (504)
 
 **S-tier**
 
@@ -984,6 +985,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Formation of Optimal Interbank Networks under Liquidity Shocks](https://arxiv.org/abs/2211.12404) - We study the formation of an optimal interbank network in a model where banks control both their supply of liquidity, through cash reserves, and their exposures to other banks' risky projects.
 - [A generalized precision matrix for t-Student distributions in portfolio optimization](https://arxiv.org/abs/2203.13740) - The Markowitz model is still the cornerstone of modern portfolio theory.
 - [A new spin on optimal portfolios and ecological equilibria](https://arxiv.org/abs/2104.00668) - We consider the classical problem of optimal portfolio construction with the constraint that no short position is allowed, or equivalently the valid equilibria of multispecies Lotka-Volterra equations with.
+- [Robust expected utility maximization with medial limits](https://arxiv.org/abs/1712.07699) - In this paper we study a robust expected utility maximization problem with random endowment in discrete time.
 - [Goal-based portfolio selection with fixed transaction costs](https://arxiv.org/abs/2510.21650) - We study a goal-based portfolio selection problem in which an investor aims to meet multiple financial goals, each with a specific deadline and target amount.
 - [Predictable Relative Forward Performance Processes: Multi-Agent and Mean Field Games for Portfolio Management](https://arxiv.org/abs/2311.04841) - We introduce predictable relative forward performance processes (PRFPP) as a new framework for studying portfolio management within a competitive and incomplete market environment.
 - [Efficient and Near-Optimal Online Portfolio Selection](https://arxiv.org/abs/2209.13932) - In the problem of online portfolio selection as formulated by Cover (1991), the trader repeatedly distributes her capital over $ d $ assets in each of $ T > 1 $ rounds, with the goal of maximizing the total return.
@@ -1051,6 +1053,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Well Posedness of Utility Maximization Problems Under Partial Information in a Market with Gaussian Drift](https://arxiv.org/abs/2205.08614) - This paper investigates well posedness of utility maximization problems for financial markets where stock returns depend on a hidden Gaussian mean-reverting drift process.
 - [Universal Risk Budgeting](https://arxiv.org/abs/2106.10030) - I juxtapose Cover's vaunted universal portfolio selection algorithm (Cover 1991) with the modern representation (Qian 2016; Roncalli 2013) of a portfolio as a certain allocation of risk among the available assets.
 - [Portfolio Allocation under Asymmetric Dependence in Asset Returns using Local Gaussian Correlations](https://arxiv.org/abs/2106.12425) - It is well known that there are asymmetric dependence structures between financial returns.
+- [Risk Sensitive Portfolio Optimization with Default Contagion and Regime-Switching](https://arxiv.org/abs/1712.05676) - We study an open problem of risk-sensitive portfolio allocation in a regime-switching credit market with default contagion.
 - [Large-scale Time-Varying Portfolio Optimisation using Graph Attention Networks](https://arxiv.org/abs/2407.15532) - Apart from assessing individual asset performance, investors in financial markets also need to consider how a set of firms performs collectively as a portfolio.
 - [Cost-efficient Payoffs under Model Ambiguity](https://arxiv.org/abs/2207.02948) - Dybvig (1988a,b) solves in a complete market setting the problem of finding a payoff that is cheapest possible in reaching a given target distribution ("cost-efficient payoff").
 - [Multicriteria asset allocation in practice](https://arxiv.org/abs/2103.10958) - In this paper we consider the strategic asset allocation of an insurance company.
@@ -1110,7 +1113,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 
-### B4. Financial Econometrics (339)
+### B4. Financial Econometrics (341)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1308,6 +1311,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Full error analysis of the random deep splitting method for nonlinear parabolic PDEs and PIDEs](https://arxiv.org/abs/2405.05192) - In this paper, we present a randomized extension of the deep splitting algorithm introduced in [Beck, Becker, Cheridito, Jentzen, and Neufeld (2021)] using random neural networks suitable to approximately solve both.
 - [Cubature Method for Stochastic Volterra Integral Equations](https://arxiv.org/abs/2110.12853) - In this paper, we introduce the cubature formula for Stochastic Volterra Integral Equations.
 - [Model Risk in Credit Risk](https://arxiv.org/abs/1906.06164) - The issue of model risk in default modeling has been known since inception of the Academic literature in the field.
+- [Transition probability of Brownian motion in the octant and its application to default modeling](https://arxiv.org/abs/1801.00362) - We derive a semi-analytic formula for the transition probability of three-dimensional Brownian motion in the positive octant with absorption at the boundaries.
 - [Marking-Aware Sequential VaR Recalibration for Standardized Option Books](https://arxiv.org/abs/2604.03499) - Daily Value-at-Risk (VaR) for option books requires more than an accurate quantile forecast.
 - [Global Persistence, Local Residual Structure: Forecasting Heterogeneous Investment Panels](https://arxiv.org/abs/2604.09821) - On a 93-actor quarterly panel mixing macro indicators, institutional data, and firm-level investment ratios, global factor augmentation degrades prediction for actor subgroups whose dynamics are misrepresented by the.
 - [Is Volatility Rough ?](https://arxiv.org/abs/1905.04852) - Rough volatility models are continuous time stochastic volatility models where the volatility process is driven by a fractional Brownian motion with the Hurst parameter smaller than half, and have attracted much.
@@ -1351,6 +1355,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Volatility Index Calculation with OTM Option-implied Probability](https://arxiv.org/abs/2605.17446) - In financial markets, accurately measuring the risk of future fluctuations in asset prices is of paramount importance.
 - [Clustered Network Connectedness: A New Measurement Framework with Application to Global Equity Markets](https://arxiv.org/abs/2502.15458) - Network connections, both across and within markets, are central in countless economic contexts.
 - [Estimating Dynamic Conditional Spread Densities to Optimise Daily Storage Trading of Electricity](https://arxiv.org/abs/1903.06668) - This paper formulates dynamic density functions, based upon skewed-t and similar representations, to model and forecast electricity price spreads between different hours of the day.
+- [Double continuation regions for American and Swing options with negative discount rate in Lévy models](https://arxiv.org/abs/1801.00266) - In this paper we study perpetual American call and put options in an exponential Lévy model.
 - [Probabilistic Multivariate Time Series Forecasting with Diffusion Copulas](https://arxiv.org/abs/2605.19685) - Accurately assessing financial risk requires capturing both individual asset volatility and the complex, asymmetric dependence structures that emerge during extreme market events.
 - [Extreme Value Analysis for Finite, Multivariate and Correlated Systems with Finance as an Example](https://arxiv.org/abs/2603.05260) - Extreme values and the tail behavior of probability distributions are essential for quantifying and mitigating risk in complex systems of all kinds.
 - [Learning to Optimally Stop Diffusion Processes, with Financial Applications](https://arxiv.org/abs/2408.09242) - We study optimal stopping for diffusion processes with unknown model primitives within the continuous-time reinforcement learning (RL) framework developed by Wang et al.
