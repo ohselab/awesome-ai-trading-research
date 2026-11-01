@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1746** papers (S and A tier) from the live KB. Updated 2026-11-02.
+> Human-approved curation of the top **1754** papers (S and A tier) from the live KB. Updated 2026-11-02.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -601,7 +601,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (504)
+### B3. Portfolio Optimization (507)
 
 **S-tier**
 
@@ -951,6 +951,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Online Universal Dirichlet Factor Portfolios](https://arxiv.org/abs/2308.07763) - We revisit the online portfolio allocation problem and propose universal portfolios that use factor weighing to produce portfolios that out-perform uniform dirichlet allocation schemes.
 - [On Frequency-Based Optimal Portfolio with Transaction Costs](https://arxiv.org/abs/2301.02754) - The aim of this paper is to investigate the impact of rebalancing frequency and transaction costs on the log-optimal portfolio, which is a portfolio that maximizes the expected logarithmic growth rate of an.
 - [Dynamic Portfolio Optimization under CVaR Constraints](https://arxiv.org/abs/2608.20179) - We study continuous-time dynamic portfolio optimization under a Conditional Value-at-Risk (CVaR) constraint on the investor's terminal loss.
+- [Efficient Exponential Tilting for Portfolio Credit Risk](https://arxiv.org/abs/1711.03744) - This paper considers the problem of measuring the credit risk in portfolios of loans, bonds, and other instruments subject to possible default under multi-factor models.
 - [The Long-Only Minimum Variance Portfolio in a One-Factor Market: Theory and Asymptotics](https://arxiv.org/abs/2604.09986) - We study the long-only minimum variance (LOMV) portfolio under a one-factor covariance model with asset betas of arbitrary sign.
 - [DeePM: Regime-Robust Deep Learning for Systematic Macro Portfolio Management](https://arxiv.org/abs/2601.05975) - We propose DeePM (Deep Portfolio Manager), a structured deep-learning macro portfolio manager trained end-to-end to maximize a robust, risk-adjusted utility.
 - [Deep Learning Based Residuals in Non-linear Factor Models: Precision Matrix Estimation of Returns with Low Signal-to-Noise Ratio](https://arxiv.org/abs/2209.04512) - This paper introduces a consistent estimator and rate of convergence for the precision matrix of asset returns in large portfolios using a non-linear factor model within the deep learning framework.
@@ -975,6 +976,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal bailout strategies resulting from the drift controlled supercooled Stefan problem](https://arxiv.org/abs/2111.01783) - We consider the problem faced by a central bank which bails out distressed financial institutions that pose systemic risk to the banking sector.
 - [Robust Utility Maximization in a Multivariate Financial Market with Stochastic Drift](https://arxiv.org/abs/2009.14559) - We study a utility maximization problem in a financial market with a stochastic drift process, combining a worst-case approach with filtering techniques.
 - [Ex Ante and Scenario-Conditional Value of Information in Dynamic Portfolio Choice](https://arxiv.org/abs/2610.14821) - Portfolio decisions are often made under uncertainty about expected returns, and investors revise their beliefs as new information arrives.
+- [Calibration of Distributionally Robust Empirical Optimization Models](https://arxiv.org/abs/1711.06565) - We study the out-of-sample properties of robust empirical optimization problems with smooth $φ$-divergence penalties and smooth concave objective functions, and develop a theory for data-driven calibration of the.
 - [The Gibbs Posterior and Parametric Portfolio Choice](https://arxiv.org/abs/2603.02455) - Parametric portfolio policies may experience estimation risk.
 - [Optimization of utility-based shortfall risk: A non-asymptotic viewpoint](https://arxiv.org/abs/2310.18743) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR), which is a popular risk measure in finance.
 - [Convergence of Neural Network Policies for Risk--Reward Optimization](https://arxiv.org/abs/2603.06563) - We develop a neural-network framework for multi-period risk--reward stochastic control problems with constrained two-step feedback policies that may be discontinuous in the state.
@@ -1112,8 +1114,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Solving High-Order Portfolios via Successive Convex Approximation Algorithms](https://arxiv.org/abs/2008.00863) - The first moment and second central moments of the portfolio return, a.k.a.
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
+- [Pathwise superhedging on prediction sets](https://arxiv.org/abs/1711.02764) - In this paper we provide a pricing-hedging duality for the model-independent superhedging price with respect to a prediction set $Ξ\subseteq C[0,T]$, where the superhedging property needs to hold pathwise, but only.
 
-### B4. Financial Econometrics (341)
+### B4. Financial Econometrics (346)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1227,6 +1230,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The roughness exponent and its model-free estimation](https://arxiv.org/abs/2111.10301) - Motivated by pathwise stochastic calculus, we say that a continuous real-valued function $x$ admits the roughness exponent $R$ if the $p^{\text{th}}$ variation of $x$ converges to zero if $p>1/R$ and to infinity if.
 - [Multi-Period Martingale Optimal Transport: Classical Theory, Neural Acceleration, and Financial Applications](https://arxiv.org/abs/2601.05290) - This paper develops a computational framework for Multi-Period Martingale Optimal Transport (MMOT), addressing convergence rates, algorithmic efficiency, and financial calibration.
 - [Testing the Number of Regimes in Markov Regime Switching Models](https://arxiv.org/abs/1801.06862) - Markov regime switching models have been used in numerous empirical studies in economics and finance.
+- [Polynomial Jump-Diffusion Models](https://arxiv.org/abs/1711.08043) - We develop a comprehensive mathematical framework for polynomial jump-diffusions in a semimartingale context, which nest affine jump-diffusions and have broad applications in finance.
 - [Geometric Observables for Financial Regime Detection](https://arxiv.org/abs/2605.17117) - We extract four geometric observables -- Berry Phase Rate, Spectral Entropy, Reduced State Purity, and Hamiltonian Sensitivity -- from a learned spectral embedding of equity-index returns and evaluate them as.
 - [Marginals Versus Copulas: Which Account For More Model Risk In Multivariate Risk Forecasting?](https://arxiv.org/abs/2109.10946) - Copulas.
 - [Analysis of bank leverage via dynamical systems and deep neural networks](https://arxiv.org/abs/2104.04960) - We consider a model of a simple financial system consisting of a leveraged investor that invests in a risky asset and manages risk by using Value-at-Risk (VaR).
@@ -1295,6 +1299,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time series models with infinite-order partial copula dependence](https://arxiv.org/abs/2107.00960) - Stationary and ergodic time series can be constructed using an s-vine decomposition based on sets of bivariate copula functions.
 - [Bayesian Inference on Volatility in the Presence of Infinite Jump Activity and Microstructure Noise](https://arxiv.org/abs/1909.04853) - Volatility estimation based on high-frequency data is key to accurately measure and control the risk of financial assets.
 - [Capturing Model Risk and Rating Momentum in the Estimation of Probabilities of Default and Credit Rating Migrations](https://arxiv.org/abs/1809.09889) - We present two methodologies on the estimation of rating transition probabilities within Markov and non-Markov frameworks.
+- [Fractional Brownian motion with zero Hurst parameter: a rough volatility viewpoint](https://arxiv.org/abs/1711.00427) - Rough volatility models are becoming increasingly popular in quantitative finance.
 - [Transfer Learning (Il)liquidity](https://arxiv.org/abs/2512.11731) - The estimation of the Risk Neutral Density (RND) implicit in option prices is challenging, especially in illiquid markets.
 - [Selective Forgetting in Option Calibration: An Operator-Theoretic Gauss-Newton Framework](https://arxiv.org/abs/2511.14980) - Calibration of option pricing models is routinely repeated as markets evolve, yet modern systems lack an operator for removing data from a calibrated model without full retraining.
 - [Wasserstein-Barycentric Interaction Fields for Spatial Factor Models: Evidence from Language-Model Representations](https://arxiv.org/abs/2608.29669) - Spatial return models take the interaction matrix as given and leave feedback uninterpreted.
@@ -1366,6 +1371,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Measure-valued affine and polynomial diffusions](https://arxiv.org/abs/2112.15129) - We introduce a class of measure-valued processes, which -- in analogy to their finite dimensional counterparts -- will be called measure-valued polynomial diffusions.
 - [Short-maturity skew stickiness ratio under local volatility](https://arxiv.org/abs/2609.11586) - We prove that the skew stickiness ratio converges to two at short maturity under local volatility models.
 - [Tail Instability and Scale Control in Conditional Normalizing Flows for Treasury Yield-Curve Scenarios](https://arxiv.org/abs/2610.14584) - A conditional normalizing flow can produce extreme scenarios even when its point forecasts appear reasonable.
+- [Option Pricing with Orthogonal Polynomial Expansions](https://arxiv.org/abs/1711.09193) - We derive analytic series representations for European option prices in polynomial stochastic volatility models.
 - [Markov-Modulated Affine Processes](https://arxiv.org/abs/2106.16240) - We study Markov-modulated affine processes (abbreviated MMAPs), a class of Markov processes that are created from affine processes by allowing some of their coefficients to be a function of an exogenous Markov process.
 - [Long-time large deviations for the multi-asset Wishart stochastic volatility model and option pricing](https://arxiv.org/abs/1806.06883) - We prove a large deviations principle for the class of multidimensional affine stochastic volatility models considered in (Gourieroux, C.
 - [FSL-BDP: Federated Survival Learning with Bayesian Differential Privacy for Credit Risk Modeling](https://arxiv.org/abs/2601.11134) - Credit risk models are a critical decision-support tool for financial institutions, yet tightening data-protection rules (e.g., GDPR, CCPA) increasingly prohibit cross-border sharing of borrower data, even as these.
@@ -1431,12 +1437,14 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Statistical inference for rough volatility: Minimax Theory](https://arxiv.org/abs/2210.01214) - Rough volatility models have gained considerable interest in the quantitative finance community in recent years.
 - [Explicit approximations of option prices via Malliavin calculus in a general stochastic volatility framework](https://arxiv.org/abs/2006.01542) - We establish an explicit approximation formula for European put option prices within a general stochastic volatility model with time-dependent parameters.
 - [Structural Estimation of Behavioral Heterogeneity](https://arxiv.org/abs/1802.03735) - We develop a behavioral asset pricing model in which agents trade in a market with information friction.
+- [A Neural Stochastic Volatility Model](https://arxiv.org/abs/1712.00504) - In this paper, we show that the recent integration of statistical models with deep recurrent neural networks provides a new way of formulating volatility (the degree of variation of time series) models that have been.
 - [Forecasting security's volatility using low-frequency historical data, high-frequency historical data and option-implied volatility](https://arxiv.org/abs/1907.02666) - Low-frequency historical data, high-frequency historical data and option data are three major sources, which can be used to forecast the underlying security's volatility.
 - [SPX-VIX Risk Computations Via Perturbed Optimal Transport](https://arxiv.org/abs/2603.10857) - We propose a model independent framework for generating SPX and VIX risk scenarios based on a joint optimal transport calibration of their market smiles.
 - [Heterogeneous rarity patterns drive price dynamics in NFT collections](https://arxiv.org/abs/2204.10243) - We quantify Non Fungible Token (NFT) rarity and investigate how it impacts market behaviour by analysing a dataset of 3.7M transactions collected between January 2018 and June 2022, involving 1.4M NFTs distributed.
 - [Faking Brownian motion with continuous Markov martingales](https://arxiv.org/abs/2109.12927) - Hamza-Klebaner posed the problem of constructing martingales with Brownian marginals that differ from Brownian motion, so called fake Brownian motions.
 - [A Superprocess-based Approach to Rough CIR Processes and Feller Random Measures](https://arxiv.org/abs/2610.05675) - Feller random measures generalize the Feller diffusion (the CIR process) by giving it memory.
 - [The Financing of Debt Relief: Intermediary Liquidity and the Value of Borrower Information](https://arxiv.org/abs/2610.12875) - I study how intermediary liquidity affects mortgage resolution using 1.9 million Ginnie Mae buyout options from 2019 to 2022.
+- [A Direct Solution Method for Pricing Options in Regime-switching Models](https://arxiv.org/abs/1711.08883) - Pricing financial or real options with arbitrary payoffs in regime-switching models is an important problem in finance.
 - [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274) - We propose Mixed-Panels-Transformer Encoder (MPTE), a novel framework for estimating factor models in panel datasets with mixed frequencies and nonlinear signals.
 - [Multivariate Stochastic Volatility Models and Large Deviation Principles](https://arxiv.org/abs/2203.09015) - We establish a comprehensive sample path large deviation principle (LDP) for log-processes associated with multivariate time-inhomogeneous stochastic volatility models.
 - [Physics and Derivatives: Effective-Potential Path-Integral Approximations of Arrow-Debreu Densities](https://arxiv.org/abs/1902.03610) - We show how effective-potential path-integrals methods, stemming on a simple and nice idea originally due to Feynman and successfully employed in Physics for a variety of quantum thermodynamics applications, can be.
