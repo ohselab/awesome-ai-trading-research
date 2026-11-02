@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1757** papers (S and A tier) from the live KB. Updated 2026-11-03.
+> Human-approved curation of the top **1761** papers (S and A tier) from the live KB. Updated 2026-11-03.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -606,7 +606,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (504)
+### B3. Portfolio Optimization (508)
 
 **S-tier**
 
@@ -696,6 +696,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Damped Online Newton Step for Portfolio Selection](https://arxiv.org/abs/2202.07574) - We revisit the classic online portfolio selection problem, where at each round a learner selects a distribution over a set of portfolios to allocate its wealth.
 - [Building arbitrage-free implied volatility: Sinkhorn's algorithm and variants](https://arxiv.org/abs/1902.04456) - We consider the classical problem of building an arbitrage-free implied volatility surface from bid-ask quotes.
 - [Traveling Waves in Equity Markets with Rank-Based Entry and Exit](https://arxiv.org/abs/2608.27156) - We model equity markets using geometric Brownian particles entering and exiting at rank-dependent intensities.
+- [Smart "Predict, then Optimize"](https://arxiv.org/abs/1710.08005) - Many real-world analytics problems involve two significant challenges: prediction and optimization.
 - [Robust Asset-Liability Management](https://arxiv.org/abs/2310.00553) - How should financial institutions hedge their balance sheets against interest rate risk when managing long-term assets and liabilities?
 - [Distributionally Robust Martingale Optimal Transport](https://arxiv.org/abs/2106.07191) - We study the problem of bounding path-dependent expectations (within any finite time horizon $d$) over the class of discrete-time martingales whose marginal distributions lie within a prescribed tolerance of a given.
 - [A Universal End-to-End Approach to Portfolio Optimization via Deep Learning](https://arxiv.org/abs/2111.09170) - We propose a universal end-to-end framework for portfolio optimization where asset distributions are directly obtained.
@@ -1011,6 +1012,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Pricing high-dimensional Bermudan options with hierarchical tensor formats](https://arxiv.org/abs/2103.01934) - An efficient compression technique based on hierarchical tensors for popular option pricing methods is presented.
 - [On the parabolic equation for portfolio problems](https://arxiv.org/abs/2003.13317) - We consider a semilinear equation linked to the finite horizon consumption - investment problem under the stochastic factor framework and we prove it admits a classical solution and provide all obligatory estimates.
 - [Dynamic programming for optimal stopping via pseudo-regression](https://arxiv.org/abs/1808.04725) - We introduce new variants of classical regression-based algorithms for optimal stopping problems based on computation of regression coefficients by Monte Carlo approximation of the corresponding $L^2$ inner products.
+- [On Kelly Betting: Some Limitations](https://arxiv.org/abs/1710.01787) - The focal point of this paper is the so-called Kelly Criterion, a prescription for optimal resource allocation among a set of gambles which are repeated over time.
 - [Modelling Cascading Physical Climate Risk in Supply Chains with Adaptive Firms: A Spatial Agent-Based Framework](https://arxiv.org/abs/2509.18633) - We present an open-source Python framework for modelling cascading physical climate risk in a spatial supply-chain economy.
 - [Multi-Industry Simplex 2.0 : Temporally-Evolving Probabilistic Industry Classification](https://arxiv.org/abs/2407.16437) - Accurate industry classification is critical for many areas of portfolio management, yet the traditional single-industry framework of the Global Industry Classification Standard (GICS) struggles to comprehensively.
 - [Robust Utility Optimization via a GAN Approach](https://arxiv.org/abs/2403.15243) - Robust utility optimization enables an investor to deal with market uncertainty in a structured way, with the goal of maximizing the worst-case outcome.
@@ -1037,6 +1039,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Utility Maximizing Strategies under Model Uncertainty and their Convergence](https://arxiv.org/abs/1909.01830) - In this paper we investigate a utility maximization problem with drift uncertainty in a multivariate continuous-time Black-Scholes type financial market which may be incomplete.
 - [Trading Strategies Generated Pathwise by Functions of Market Weights](https://arxiv.org/abs/1809.10123) - Almost twenty years ago, E.R.
 - [Asian Option Pricing with Orthogonal Polynomials](https://arxiv.org/abs/1802.01307) - In this paper we derive a series expansion for the price of a continuously sampled arithmetic Asian option in the Black-Scholes setting.
+- [On Inefficiency of Markowitz-Style Investment Strategies When Drawdown is Important](https://arxiv.org/abs/1710.01501) - The focal point of this paper is the issue of "drawdown" which arises in recursive betting scenarios and related applications in the stock market.
 - [Temperature Anomalies and Climate Physical Risk in Portfolio Construction](https://arxiv.org/abs/2604.11143) - Driven by the increasing frequency and intensity of natural disasters and chronic climate threats, we investigate the impact of physical climate risk on global equity portfolios.
 - [STN-GPR: A Singularity Tensor Network Framework for Efficient Option Pricing](https://arxiv.org/abs/2603.26318) - We develop a tensor-network surrogate for option pricing, targeting large-scale portfolio revaluation problems arising in market risk management (e.g., VaR and Expected Shortfall computations).
 - [Robust and Sparse Portfolio Selection: Quantitative Insights and Efficient Algorithms](https://arxiv.org/abs/2412.19462) - We extend the classical mean-variance (MV) framework and propose a robust and sparse portfolio selection model incorporating an ellipsoidal uncertainty set to reduce the impact of estimation errors and fixed.
@@ -1072,6 +1075,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning Risk Preferences from Investment Portfolios Using Inverse Optimization](https://arxiv.org/abs/2010.01687) - The fundamental principle in Modern Portfolio Theory (MPT) is based on the quantification of the portfolio's risk related to performance.
 - [Relative utility bounds for empirically optimal portfolios](https://arxiv.org/abs/2006.05204) - We consider a single-period portfolio selection problem for an investor, maximizing the expected ratio of the portfolio utility and the utility of a best asset taken in hindsight.
 - [Wealth Effect on Portfolio Allocation in Incomplete Markets](https://arxiv.org/abs/2004.10096) - We develop a novel five-component decomposition of optimal dynamic portfolio choice, which reveals the simultaneous impacts from market incompleteness and wealth-dependent utilities.
+- [Kelly Betting Can Be Too Conservative](https://arxiv.org/abs/1710.01786) - Kelly betting is a prescription for optimal resource allocation among a set of gambles which are typically repeated in an independent and identically distributed manner.
 - [Topological Risk Parity](https://arxiv.org/abs/2604.16773) - We develop \emph{Topological Risk Parity} (TRP), a tree-based portfolio construction approach intended for long/short, market neutral, factor-aware portfolios.
 - [Beyond Picking Winners: Correlation-Driven Tail Risk in Venture Capital Portfolio Construction](https://arxiv.org/abs/2604.23087) - We propose a Gaussian-copula-based framework that learns deal-level dependence directly from observed joint success frequencies across founder, geography, and market attributes.
 - [Dynamic Tracking Error and the Total Portfolio Approach](https://arxiv.org/abs/2603.03213) - The Total Portfolio Approach and Strategic Asset Allocation are widely viewed as competing frameworks for institutional portfolio management.
