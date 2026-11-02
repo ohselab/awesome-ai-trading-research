@@ -1,19 +1,19 @@
 # Research Map
 
-> Current-state landscape from the live KB (11846 relevant papers). Updated 2026-11-03.
+> Current-state landscape from the live KB (11851 relevant papers). Updated 2026-11-03.
 
 ## Domain Landscape
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
 | A1 Technical Analysis | 69 | 47.3 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
-| A2 Algorithmic Trading | 1015 | 54.0 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
+| A2 Algorithmic Trading | 1017 | 54.0 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
 | A3 High-Frequency Trading (HFT) | 128 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
 | A4 Market Microstructure | 1457 | 55.3 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
 | B1 Factor Investing | 325 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
 | B2 Statistical Arbitrage | 129 | 57.4 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
-| B3 Portfolio Optimization | 2658 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 2896 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
+| B3 Portfolio Optimization | 2660 | 56.6 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 2897 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
 | C1 Deep Learning Price Prediction | 1013 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 712 | 55.0 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
 | C3 NLP / Sentiment Analysis | 747 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
@@ -26,15 +26,15 @@ large language model (548), reinforcement learning (489), deep learning (310), m
 
 ## Key Concepts
 
-option pricing (299), portfolio optimization (284), limit order book (181), stochastic volatility (159), transaction costs (139), risk management (124), hedging (112), market impact (108), market making (108), liquidity provision (101), rough volatility (100), systemic risk (96), price impact (93), risk aversion (92), mean reversion (89)
+option pricing (299), portfolio optimization (284), limit order book (181), stochastic volatility (159), transaction costs (140), risk management (124), hedging (112), market impact (108), market making (108), liquidity provision (101), rough volatility (100), systemic risk (96), price impact (93), risk aversion (92), mean reversion (89)
 
 ## Asset Classes
 
-none (3233), equity (1798), multi (1345), options (839), crypto (652), commodity (259), bond (235), futures (95), fx (93), etf (31)
+none (3234), equity (1798), multi (1346), options (840), crypto (652), commodity (259), bond (235), futures (95), fx (93), etf (31)
 
 ## Task Types
 
-analysis (3462), portfolio (1498), prediction (1309), risk (1002), other (428), execution (238), generation (201), market_making (181), arbitrage (152), sentiment (109)
+analysis (3462), portfolio (1498), prediction (1310), risk (1003), other (428), execution (238), generation (202), market_making (181), arbitrage (152), sentiment (109)
 
 ## Research Themes (graph communities)
 

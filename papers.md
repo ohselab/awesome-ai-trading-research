@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1756** papers (S and A tier) from the live KB. Updated 2026-11-03.
+> Human-approved curation of the top **1757** papers (S and A tier) from the live KB. Updated 2026-11-03.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -12,7 +12,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (178)
+### A2. Algorithmic Trading (179)
 
 **S-tier**
 
@@ -181,6 +181,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Correct implied volatility shapes and reliable pricing in the rough Heston model](https://arxiv.org/abs/2412.16067) - We use modifications of the Adams method and very fast and accurate sinh-acceleration method of the Fourier inversion (iFT) (S.Boyarchenko and Levendorskiĭ, IJTAF 2019, v.22) to evaluate prices of vanilla options.
 - [Optimal Execution with Passive Market Impact](https://arxiv.org/abs/2607.28323) - We derive a mesoscopic model for optimal execution with limit orders that incorporates microstructural features of passive price impact.
 - [Rough multifactor volatility for SPX and VIX options](https://arxiv.org/abs/2112.14310) - We provide explicit small-time formulae for the at-the-money implied volatility, skew and curvature in a large class of models, including rough volatility models and their multi-factor versions.
+- [QBX: A Compiler for Well-Formed, Auditable Alpha Programs](https://arxiv.org/abs/2610.41689) - Formulaic alpha miners increasingly differ in how they generate candidates, yet each system typically couples its own representation, evaluator, and selector into a bespoke pipeline whose results are difficult to.
 - [Resolution-Aware Perpetual Futures on Binary Prediction Markets: An Empirical Risk-Design Framework Using Polymarket Data](https://arxiv.org/abs/2605.10400) - We develop and counterfactually evaluate a resolution-aware risk-design framework (PIRAP) for perpetual futures whose underlying tracks a single binary prediction-market probability through resolution.
 - [The Information Dynamics of Insider Intent: How Reporting Inversions (Form 144) Mask Informational Rents in Insider Sales (Form 4)](https://arxiv.org/abs/2602.17890) - This study identifies and quantifies a significant informational friction embedded in the SEC Form 144 disclosure regime, characterized as predictive decoupling.
 - [A Midsummer Meme's Dream: Investigating Market Manipulations in the Meme Coin Ecosystem](https://arxiv.org/abs/2507.01963) - From viral jokes to a billion-dollar phenomenon, meme coins have become one of the most popular segments in cryptocurrency markets.
