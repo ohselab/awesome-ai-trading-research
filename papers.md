@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1764** papers (S and A tier) from the live KB. Updated 2026-11-04.
+> Human-approved curation of the top **1767** papers (S and A tier) from the live KB. Updated 2026-11-04.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -496,7 +496,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (69)
+### B1. Factor Investing (70)
 
 **S-tier**
 
@@ -565,6 +565,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning to Learn Financial Networks for Optimising Momentum Strategies](https://arxiv.org/abs/2308.12212) - Network momentum provides a novel type of risk premium, which exploits the interconnections among assets in a financial network to predict future returns.
 - [Market-to-book Ratio in Stochastic Portfolio Theory](https://arxiv.org/abs/2206.03742) - We study market-to-book ratios of stocks in the context of Stochastic Portfolio Theory.
 - [Large-Scale Dynamic Predictive Regressions](https://arxiv.org/abs/1803.06738) - We develop a novel "decouple-recouple" dynamic predictive strategy and contribute to the literature on forecasting and economic decision making in a data-rich environment.
+- [Specification LASSO and a Flexible Characteristics-Based Asset Pricing Model](https://arxiv.org/abs/2611.03391) - This paper studies a partially linear semiparametric additive model that allows for interactions among variables in high-dimensional settings.
 - [Deep Learning for Predicting Asset Returns](https://arxiv.org/abs/1804.09314) - Deep learning searches for nonlinear factors for predicting asset returns.
 - [What Language Models Add to Healthcare-Equity Rankings, and What They Could Have Known](https://arxiv.org/abs/2610.38056) - In healthcare equities, much of what moves a single name arrives as text: filings, trial and regulatory records, news and analyst commentary.
 - [Beyond Prompting: An Autonomous Framework for Systematic Factor Investing via Agentic AI](https://arxiv.org/abs/2603.14288) - This paper develops an autonomous framework for systematic factor investing via agentic AI.
@@ -606,7 +607,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (509)
+### B3. Portfolio Optimization (510)
 
 **S-tier**
 
@@ -1092,6 +1093,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [skfolio: Portfolio Optimization in Python](https://arxiv.org/abs/2507.04176) - Portfolio optimization is a fundamental challenge in quantitative finance, requiring robust computational tools that integrate statistical rigor with practical implementation.
 - [Stochastic portfolio theory with price impact](https://arxiv.org/abs/2506.07993) - We develop a framework for stochastic portfolio theory (SPT), which incorporates modern nonlinear price impact and impact decay models.
 - [Optimal Investment and Consumption Strategies with General Cost Structure under CRRA Utility](https://arxiv.org/abs/2304.07672) - Transaction costs play a critical role in portfolio allocation and consumption decisions.
+- [Non-asymptotic analysis of SGLD with discontinuous stochastic gradients: a new route to portfolio CVaR minimization](https://arxiv.org/abs/2611.00578) - Conditional-Value-at-Risk (CVaR) optimization is a fundamental tool in portfolio selection, yet its nonsmooth loss structure poses a challenge for the existing theory of stochastic gradient methods including.
 - [Learning Predictive Ambiguity Sets for Decision-Focused Distributionally Robust Optimization](https://arxiv.org/abs/2607.09820) - Predict-then-optimize systems usually compress uncertainty into a point forecast and then solve a downstream optimization problem as if the forecast were reliable.
 - [A note on robust convex risk measures](https://arxiv.org/abs/2406.12999) - In this paper, we refine and generalize closed forms for worst-case law invariant convex risk measures with uncertainty sets based on: i) closed balls under $p$-norms and Wasserstein distance; and ii) moment.
 - [Optimal Fees for Geometric Mean Market Makers](https://arxiv.org/abs/2104.00446) - Constant Function Market Makers (CFMMs) are a family of automated market makers that enable censorship-resistant decentralized exchange on public blockchains.
@@ -1123,7 +1125,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time-inconsistency with rough volatility](https://arxiv.org/abs/1907.11378) - In this paper, we consider equilibrium strategies under Volterra processes and time-inconsistent preferences embracing mean-variance portfolio selection (MVP).
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 
-### B4. Financial Econometrics (348)
+### B4. Financial Econometrics (349)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1186,6 +1188,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Compounding Effects in Leveraged ETFs: Beyond the Volatility Drag Paradigm](https://arxiv.org/abs/2504.20116) - A common belief is that leveraged ETFs (LETFs) suffer long-term performance decay due to \emph{volatility drag}.
 - [High-Frequency Volatility Estimation with Fast Multiple Change Points Detection](https://arxiv.org/abs/2303.10550) - We propose a method for constructing sparse high-frequency volatility estimators that are robust against change points in the spot volatility process.
 - [Evaluating Range Value at Risk Forecasts](https://arxiv.org/abs/1902.04489) - The debate of what quantitative risk measure to choose in practice has mainly focused on the dichotomy between Value at Risk (VaR) -- a quantile -- and Expected Shortfall (ES) -- a tail expectation.
+- [Can We Stop the Backtest Yet? Anytime-Valid Promotion Tests for Adaptive Financial Research Agents](https://arxiv.org/abs/2611.03384) - Financial research agents can generate and monitor trading rules faster than a human can document the resulting selection process.
 - [A GMM approach to estimate the roughness of stochastic volatility](https://arxiv.org/abs/2010.04610) - We develop a GMM approach for estimation of log-normal stochastic volatility models driven by a fractional Brownian motion with unrestricted Hurst exponent.
 - [Modeling and evaluating conditional quantile dynamics in VaR forecasts](https://arxiv.org/abs/2305.20067) - We focus on the time-varying modeling of VaR at a given coverage $τ$, assessing whether the quantiles of the distribution of the returns standardized by their conditional means and standard deviations exhibit.
 - [Doubly Multiplicative Error Models with Long- and Short-run Components](https://arxiv.org/abs/2006.03458) - We suggest the Doubly Multiplicative Error class of models (DMEM) for modeling and forecasting realized volatility, which combines two components accommodating low-, respectively, high-frequency features in the data.
