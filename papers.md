@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1788** papers (S and A tier) from the live KB. Updated 2026-11-05.
+> Human-approved curation of the top **1796** papers (S and A tier) from the live KB. Updated 2026-11-05.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -244,7 +244,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (246)
+### A4. Market Microstructure (248)
 
 **S-tier**
 
@@ -437,6 +437,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Efficient and Verified Continuous Double Auctions](https://arxiv.org/abs/2412.08624) - Continuous double auctions are commonly used to match orders at currency, stock, and commodities exchanges.
 - [Liquidity-free implied volatilities: an approach using conic finance](https://arxiv.org/abs/2110.11718) - We consider the problem of calculating risk-neutral implied volatilities of European options without relying on option mid prices but solely on bid and ask prices.
 - [Event History Over Scale: Compact Transformers for Low-Latency Limit Order Book Forecasting](https://arxiv.org/abs/2610.02917) - Short-horizon price-trend prediction from limit order books in equity and intraday electricity markets requires models that combine predictive quality with low single-sample latency and a small serialized model size.
+- [High-Frequency Jump Tests: Which Test Should We Use?](https://arxiv.org/abs/1708.09520) - We conduct an extensive evaluation of price jump tests based on high-frequency financial data.
 - [Risk-Based Auto-Deleveraging](https://arxiv.org/abs/2603.15963) - Auto-deleveraging (ADL) mechanisms are a critical yet understudied component of risk management on cryptocurrency futures exchanges.
 - [When and How Order-Flow Interventions Work After Dealers Adapt](https://arxiv.org/abs/2610.18158) - Learning dealer agents can settle on persistently wide quotes, raising what customers pay to trade.
 - [Beyond Anonymous Order Flow: Wallet Identity as a Feature for Short-Horizon Return Prediction](https://arxiv.org/abs/2611.05218) - Conventional public order-book data summarize trading without identifying the accounts behind it.
@@ -444,6 +445,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Unwinding Toxic Flow with Partial Information](https://arxiv.org/abs/2407.04510) - We consider a central trading desk which aggregates the inflow of clients' orders with unobserved toxicity, i.e.
 - [On a Simple Relationship Between Order Imbalance, Skew and Width in Over-The-Counter Trading](https://arxiv.org/abs/2608.07690) - We consider a market maker who can only obtain and dispose of inventory by responding to a sequence of sealed-bid enquiries, and whose customers arrive with imbalanced intent: sellers more often than buyers, or the.
 - [How Much Screening Buys a Second? Speed, Selection, and the Maker's Spread](https://arxiv.org/abs/2610.21510) - We study the spread a liquidity provider needs to break even against counterparties that can exploit a stale quote, and we place two defenses on a single scale: repricing sooner and screening informed flow.
+- [Multi-scale analysis of lead-lag relationships in high-frequency financial markets](https://arxiv.org/abs/1708.03992) - We propose a novel estimation procedure for scale-by-scale lead-lag relationships of financial assets observed at high-frequency in a non-synchronous manner.
 - [Market Making and Transient Impact in Spot FX](https://arxiv.org/abs/2601.13421) - Dealers in foreign exchange markets provide bid and ask prices to their clients at which they are happy to buy and sell, respectively.
 - [Kyle's Model with Stochastic Liquidity](https://arxiv.org/abs/2204.11069) - We construct an equilibrium for the continuous time Kyle's model with stochastic liquidity, a general distribution of the fundamental price, and correlated stock and volatility dynamics.
 - [Learning the Spoofability of Limit Order Books With Interpretable Probabilistic Neural Networks](https://arxiv.org/abs/2504.15908) - This paper investigates real-time detection of spoofing activity in limit order books, focusing on cryptocurrency centralized exchanges.
@@ -501,7 +503,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (71)
+### B1. Factor Investing (73)
 
 **S-tier**
 
@@ -538,6 +540,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Controlling False Discovery Rates under Cross-Sectional Correlations](https://arxiv.org/abs/2102.07826) - We consider controlling the false discovery rate for testing many time series with an unknown cross-sectional correlation structure.
 - [Not All Factors Crowd Equally: Modeling, Measuring, and Trading on Alpha Decay](https://arxiv.org/abs/2512.11913) - We derive a specific functional form for factor alpha decay -- hyperbolic decay alpha(t) = K/(1+lambda*t) -- from a game-theoretic equilibrium model, and test it against linear and exponential alternatives.
 - [AlphaDiverse: Post-Training Local Quantitative Research Agents for Diverse Exploration in Alpha Factor Mining](https://arxiv.org/abs/2609.29014) - Large language model (LLM)-based multi-agent systems can automate alpha factor mining, but their reliance on external APIs limits control over cost, availability, and confidentiality.
+- [Decoding Stock Market with Quant Alphas](https://arxiv.org/abs/1708.02984) - We give an explicit algorithm and source code for extracting expected returns for stocks from expected returns for alphas.
 - [Alpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning](https://arxiv.org/abs/2512.23515) - Signal decay and regime shifts pose recurring challenges for data-driven investment strategies in non-stationary markets.
 - [Rethinking Beta: A Causal Take on CAPM](https://arxiv.org/abs/2509.05760) - The CAPM regression is typically interpreted as if the market return contemporaneously \emph{causes} individual returns, motivating beta-neutral portfolios and factor attribution.
 - [The Evolving Causal Structure of Equity Risk Factors](https://arxiv.org/abs/2111.05072) - In recent years, multi-factor strategies have gained increasing popularity in the financial industry, as they allow investors to have a better understanding of the risk drivers underlying their portfolios.
@@ -551,6 +554,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [From Feedback Loops to Policy Updates: Reinforcement Fine-Tuning for LLM-Based Alpha Factor Discovery](https://arxiv.org/abs/2605.15412) - Modern quantitative trading increasingly relies on systematic models to extract predictive signals from large-scale financial data, where alpha factor discovery plays a central role in transforming market.
 - [Common Risk Factors in Decentralized AI Subnets](https://arxiv.org/abs/2603.29751) - I derive a size premium from the constant-product automated market maker used to price Bittensor subnet tokens and test the prediction using daily data on 128 subnets.
 - [Asset Price Distributions and Efficient Markets](https://arxiv.org/abs/1810.12840) - We explore a decomposition in which returns on a large class of portfolios relative to the market depend on a smooth non-negative drift and changes in the asset price distribution.
+- [The "Size Premium" in Equity Markets: Where is the Risk?](https://arxiv.org/abs/1708.00644) - We find that when measured in terms of dollar-turnover, and once $β$-neutralised and Low-Vol neutralised, the Size Effect is alive and well.
 - [Style Miner: Find Significant and Stable Explanatory Factors in Time Series with Constrained Reinforcement Learning](https://arxiv.org/abs/2303.11716) - In high-dimensional time-series analysis, it is essential to have a set of key factors (namely, the style factors) that explain the change of the observed variable.
 - [AlphaRLM: Aligning Language Models for Literature-Grounded Symbolic Factor Discovery](https://arxiv.org/abs/2610.14959) - Formulaic alpha mining seeks to discover executable expressions that capture predictive market signals in a vast, noisy search space.
 - [Betting Against (Bad) Beta](https://arxiv.org/abs/2409.00416) - Frazzini and Pedersen (2014) Betting Against Beta (BAB) factor is based on the idea that high beta assets trade at a premium and low beta assets trade at a discount due to investor funding constraints.
@@ -613,7 +617,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (517)
+### B3. Portfolio Optimization (519)
 
 **S-tier**
 
@@ -962,6 +966,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Mean Field Portfolio Games](https://arxiv.org/abs/2106.06185) - We study mean field portfolio games with random market parameters, where each player is concerned with not only her own wealth but also relative performance to her competitors.
 - [Bayesian optimal investment and reinsurance with dependent financial and insurance risks](https://arxiv.org/abs/2103.05777) - Major events like natural catastrophes or the COVID-19 crisis have impact both on the financial market and on claim arrival intensities and claim sizes of insurers.
 - [A game theoretical approach to homothetic robust forward investment performance processes in stochastic factor models](https://arxiv.org/abs/2005.10660) - This paper studies an optimal forward investment problem in an incomplete market with model uncertainty, in which the underlying stocks depend on the correlated stochastic factors.
+- [Portfolio Optimization with Entropic Value-at-Risk](https://arxiv.org/abs/1708.05713) - The entropic value-at-risk (EVaR) is a new coherent risk measure, which is an upper bound for both the value-at-risk (VaR) and conditional value-at-risk (CVaR).
 - [Squeezed Covariance Matrix Estimation: Analytic Eigenvalue Control](https://arxiv.org/abs/2512.23021) - We revisit Gerber's Informational Quality (IQ) framework, a data-driven approach for constructing correlation matrices from co-movement evidence, and address two obstacles that limit its use in portfolio.
 - [Valuing American options and Flexible Forwards contracts in time-dependent models](https://arxiv.org/abs/2606.27335) - A flexible forward (FF) is a customized FX hedging instrument that guarantees a fixed exchange rate while letting the holder choose the delivery date within a pre-agreed window.
 - [Multi-period Mean-Buffered Probability of Exceedance in Defined Contribution Portfolio Optimization](https://arxiv.org/abs/2505.22121) - We investigate multi-period mean-risk portfolio optimization for long-horizon Defined Contribution plans, focusing on buffered Probability of Exceedance (bPoE), a more intuitive, dollar-based alternative to.
@@ -1091,6 +1096,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning Risk Preferences from Investment Portfolios Using Inverse Optimization](https://arxiv.org/abs/2010.01687) - The fundamental principle in Modern Portfolio Theory (MPT) is based on the quantification of the portfolio's risk related to performance.
 - [Relative utility bounds for empirically optimal portfolios](https://arxiv.org/abs/2006.05204) - We consider a single-period portfolio selection problem for an investor, maximizing the expected ratio of the portfolio utility and the utility of a best asset taken in hindsight.
 - [Wealth Effect on Portfolio Allocation in Incomplete Markets](https://arxiv.org/abs/2004.10096) - We develop a novel five-component decomposition of optimal dynamic portfolio choice, which reveals the simultaneous impacts from market incompleteness and wealth-dependent utilities.
+- [DGM: A deep learning algorithm for solving partial differential equations](https://arxiv.org/abs/1708.07469) - High-dimensional PDEs have been a longstanding computational challenge.
 - [Topological Risk Parity](https://arxiv.org/abs/2604.16773) - We develop \emph{Topological Risk Parity} (TRP), a tree-based portfolio construction approach intended for long/short, market neutral, factor-aware portfolios.
 - [Beyond Picking Winners: Correlation-Driven Tail Risk in Venture Capital Portfolio Construction](https://arxiv.org/abs/2604.23087) - We propose a Gaussian-copula-based framework that learns deal-level dependence directly from observed joint success frequencies across founder, geography, and market attributes.
 - [Dynamic Tracking Error and the Total Portfolio Approach](https://arxiv.org/abs/2603.03213) - The Total Portfolio Approach and Strategic Asset Allocation are widely viewed as competing frameworks for institutional portfolio management.
@@ -1138,7 +1144,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 
-### B4. Financial Econometrics (354)
+### B4. Financial Econometrics (356)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1296,6 +1302,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [StaFIR: Convex Learning of Stationarity-Aware Causal Filters](https://arxiv.org/abs/2610.07430) - Reducing nonstationarity in a persistent time series entails deciding how much of its temporal dependence to remove.
 - [Exact Solutions for a GBM-type Stochastic Volatility Model having a Stationary Distribution](https://arxiv.org/abs/1809.08635) - We find various exact solutions for a new stochastic volatility (SV) model: the transition probability density, European-style option values, and (when it exists) the martingale defect.
 - [Consistent Valuation Across Curves Using Pricing Kernels](https://arxiv.org/abs/1801.04994) - The general problem of asset pricing when the discount rate differs from the rate at which an asset's cash flows accrue is considered.
+- [Turbocharging Monte Carlo pricing for the rough Bergomi model](https://arxiv.org/abs/1708.02563) - The rough Bergomi model, introduced by Bayer, Friz and Gatheral [Quant.
 - [Same Returns, Different Risks: How Cryptocurrency Markets Process Infrastructure vs Regulatory Shocks](https://arxiv.org/abs/2602.07046) - We investigate whether cryptocurrency markets differentiate between infrastructure failures and regulatory enforcement at the return level, complementing a companion conditional variance analysis that finds 5.7 times.
 - [Deep calibration of rough stochastic volatility models](https://arxiv.org/abs/1810.03399) - Sparked by Alòs, León, and Vives (2007); Fukasawa (2011, 2017); Gatheral, Jaisson, and Rosenbaum (2018), so-called rough stochastic volatility models such as the rough Bergomi model by Bayer, Friz, and Gatheral.
 - [Fast, Reliable, and Error-Bounded Option Pricing with Pretrained Neural Networks: A GJR--GARCH Study](https://arxiv.org/abs/2606.15502) - Many models in quantitative finance have no closed-form option prices and rely on slow, noisy Monte Carlo simulation; neural surrogates restore speed but offer no error guarantees.
@@ -1305,6 +1312,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Deep Learning Volatility](https://arxiv.org/abs/1901.09647) - We present a neural network based calibration method that performs the calibration task within a few milliseconds for the full implied volatility surface.
 - [A Splitting Strategy for the Calibration of Jump-Diffusion Models](https://arxiv.org/abs/1811.02028) - We present a detailed analysis and implementation of a splitting strategy to identify simultaneously the local-volatility surface and the jump-size distribution from quoted European prices.
 - [Option Pricing with Orthogonal Polynomial Expansions](https://arxiv.org/abs/1711.09193) - We derive analytic series representations for European option prices in polynomial stochastic volatility models.
+- [Sequential testing for structural stability in approximate factor models](https://arxiv.org/abs/1708.02786) - We develop a monitoring procedure to detect changes in a large approximate factor model.
 - [When can weak latent factors be statistically inferred?](https://arxiv.org/abs/2407.03616) - This article establishes a new and comprehensive estimation and inference theory for principal component analysis (PCA) under the weak factor model that allow for cross-sectional dependent idiosyncratic components.
 - [Bootstrap inference in autoregressive duration models](https://arxiv.org/abs/2607.28294) - This paper develops bootstrap inference for autoregressive conditional duration (ACD) models observed over a fixed calendar span, so that the number of durations is random.
 - [Primal and dual optimal stopping with signatures](https://arxiv.org/abs/2312.03444) - We propose two signature-based methods to solve the optimal stopping problem - that is, to price American options - in non-Markovian frameworks.
