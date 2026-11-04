@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1781** papers (S and A tier) from the live KB. Updated 2026-11-05.
+> Human-approved curation of the top **1788** papers (S and A tier) from the live KB. Updated 2026-11-05.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -244,7 +244,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (244)
+### A4. Market Microstructure (246)
 
 **S-tier**
 
@@ -439,6 +439,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Event History Over Scale: Compact Transformers for Low-Latency Limit Order Book Forecasting](https://arxiv.org/abs/2610.02917) - Short-horizon price-trend prediction from limit order books in equity and intraday electricity markets requires models that combine predictive quality with low single-sample latency and a small serialized model size.
 - [Risk-Based Auto-Deleveraging](https://arxiv.org/abs/2603.15963) - Auto-deleveraging (ADL) mechanisms are a critical yet understudied component of risk management on cryptocurrency futures exchanges.
 - [When and How Order-Flow Interventions Work After Dealers Adapt](https://arxiv.org/abs/2610.18158) - Learning dealer agents can settle on persistently wide quotes, raising what customers pay to trade.
+- [Beyond Anonymous Order Flow: Wallet Identity as a Feature for Short-Horizon Return Prediction](https://arxiv.org/abs/2611.05218) - Conventional public order-book data summarize trading without identifying the accounts behind it.
 - [Linking Path-Dependent and Stochastic Volatility Models](https://arxiv.org/abs/2510.02024) - We explore a link between stochastic volatility (SV) and path-dependent volatility (PDV) models.
 - [Unwinding Toxic Flow with Partial Information](https://arxiv.org/abs/2407.04510) - We consider a central trading desk which aggregates the inflow of clients' orders with unobserved toxicity, i.e.
 - [On a Simple Relationship Between Order Imbalance, Skew and Width in Over-The-Counter Trading](https://arxiv.org/abs/2608.07690) - We consider a market maker who can only obtain and dispose of inventory by responding to a sequence of sealed-bid enquiries, and whose customers arrive with imbalanced intent: sellers more often than buyers, or the.
@@ -495,11 +496,12 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Growth rate of liquidity provider's wealth in G3Ms](https://arxiv.org/abs/2403.18177) - We study how trading fees and continuous-time arbitrage affect the profitability of liquidity providers (LPs) in Geometric Mean Market Makers (G3Ms).
 - [Hawkes-Driven OTC Market Making: Volterra-Riccati Approximation](https://arxiv.org/abs/2608.02002) - We formulate an over-the-counter (OTC) market-making problem in which request-for-quote (RFQ) arrivals are modelled by general Hawkes kernels and fills are controlled thinnings of the exogenous request flow.
 - [Càdlàg semimartingale strategies for optimal trade execution in stochastic order book models](https://arxiv.org/abs/2006.05863) - We analyze an optimal trade execution problem in a financial market with stochastic liquidity.
+- [Behavioral Prior Elicitation via LLM for Heterogeneous-Agent Bitcoin Flash-Crash Simulation](https://arxiv.org/abs/2611.03660) - Bitcoin perpetual futures trade continuously with shallow liquidity and high price impact, making them prone to millisecond-scale flash crashes.
 
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (70)
+### B1. Factor Investing (71)
 
 **S-tier**
 
@@ -563,6 +565,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Low-volatility Anomaly and the Adaptive Multi-Factor Model](https://arxiv.org/abs/2003.08302) - The paper provides a new explanation of the low-volatility anomaly.
 - [Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction](https://arxiv.org/abs/2605.13407) - Predicting cross-sectional stock returns is challenging due to low signal-to-noise ratios and evolving market regimes.
 - [Characteristics-driven returns in equilibrium](https://arxiv.org/abs/2203.07865) - We reverse-engineer the equilibrium construction process of asset prices in order to obtain returns which depend on firm characteristics, possibly in a linear fashion.
+- [CosmosAlpha: Multi-Relational Graph Search with Pareto-Guided Exploration for LLM-Driven Alpha Mining](https://arxiv.org/abs/2611.04555) - Discovering predictive alpha factors from noisy financial data is a fundamental yet challenging problem in quantitative finance.
 - [QuantFactor REINFORCE: Mining Steady Formulaic Alpha Factors with Variance-bounded REINFORCE](https://arxiv.org/abs/2409.05144) - Alpha factor mining aims to discover investment signals from the historical financial market data, which can be used to predict asset returns and gain excess profits.
 - [Survivorship Bias in Emerging Market Small-Cap Indices: Evidence from India's NIFTY Smallcap 250](https://arxiv.org/abs/2603.19380) - This study quantifies survivorship bias in India's NIFTY Smallcap 250 index using a dataset of 1,437 stocks over nine years (2016-2025).
 - [Mislearning of Factor Risk Premia under Structural Breaks: A Misspecified Bayesian Learning Framework](https://arxiv.org/abs/2603.21672) - While asset-pricing models increasingly recognize that factor risk premia are subject to structural change, existing literature typically assumes that investors correctly account for such instability.
@@ -610,7 +613,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (516)
+### B3. Portfolio Optimization (517)
 
 **S-tier**
 
@@ -918,6 +921,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Risk Budgeting Portfolios: Existence and Computation](https://arxiv.org/abs/2211.07212) - Modern portfolio theory has provided for decades the main framework for optimizing portfolios.
 - [Risk budget portfolios with convex Non-negative Matrix Factorization](https://arxiv.org/abs/2204.02757) - We propose a portfolio allocation method based on risk factor budgeting using convex Nonnegative Matrix Factorization (NMF).
 - [Simplicial persistence of financial markets: filtering, generative processes and portfolio risk](https://arxiv.org/abs/2009.08794) - We introduce simplicial persistence, a measure of time evolution of network motifs in subsequent temporal layers.
+- [When Is Fresh AI Stock Analysis Worth It? Allocating a Limited Research Budget Across Price Updates, Deep Forecast Refreshes, and Editorial Reviews of Top Stock Picks](https://arxiv.org/abs/2611.04348) - Must long-horizon AI investment research be rewritten every time stock prices move?
 - [Representation of forward performance criteria with random endowment via FBSDE and its application to forward optimized certainty equivalent](https://arxiv.org/abs/2401.00103) - We extend the notion of forward performance criteria to settings with random endowment in incomplete markets.
 - [Portfolio Optimization with Allocation Constraints and Stochastic Factor Market Dynamics](https://arxiv.org/abs/2303.09835) - We study the expected utility portfolio optimization problem in an incomplete financial market where the risky asset dynamics depend on stochastic factors and the portfolio allocation is constrained to lie within a.
 - [Naive Markowitz Policies](https://arxiv.org/abs/2212.07516) - We study a continuous-time Markowitz mean-variance portfolio selection model in which a naive agent, unaware of the underlying time-inconsistency, continuously reoptimizes over time.
@@ -1134,7 +1138,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 
-### B4. Financial Econometrics (353)
+### B4. Financial Econometrics (354)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1271,6 +1275,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Decomposing LIBOR in Transition: Evidence from the Futures Markets](https://arxiv.org/abs/2201.06930) - Applying historical data from the USD LIBOR transition period, we estimate a joint model for SOFR, Fed Funds, and Eurodollar futures rates as well as spot USD LIBOR and term repo rates.
 - [Asymmetric Long-Memory GARCH: Sign-Dependent Kernel Injection in a Two-Dimensional Markov Chain](https://arxiv.org/abs/2609.06422) - We introduce ALM-GARCH, an asymmetric long-memory GARCH model in which positive and negative innovations enter conditional variance with different injection amplitudes and kernel offsets.
 - [Analytic Moments for GARCH Processes](https://arxiv.org/abs/1808.09666) - For a GJR-GARCH specification with a generic innovation distribution we derive analytic expressions for the first four conditional moments of the forward and aggregated returns and variances.
+- [Decomposing Rank Reversals under Temporal Nonstationarity: Alignment, Aggressiveness, and Instability](https://arxiv.org/abs/2611.04116) - Under temporal nonstationarity, model performance rankings reverse across training horizons due to heterogeneous sensitivities to memory.
 - [Optimal Empirical Risk Minimization under Temporal Distribution Shifts](https://arxiv.org/abs/2507.13287) - Temporal distribution shifts pose a key challenge for machine learning models trained and deployed in dynamically evolving environments.
 - [Decoupled Probabilistic Forecasting and Arbitrage-Aware Refinement of Implied Volatility Surfaces](https://arxiv.org/abs/2607.29220) - Implied volatility surface forecasting is essential for option valuation, hedging,and risk management, but remains difficult because future surfaces are stochastic while pricing inputs must satisfy static.
 - [Prediction of linear fractional stable motions using codifference, with application to non-Gaussian rough volatility](https://arxiv.org/abs/2507.15437) - The linear fractional stable motion (LFSM) extends the fractional Brownian motion (fBm) by considering $α$-stable increments.
@@ -1642,7 +1647,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (85)
+### C3. NLP / Sentiment Analysis (86)
 
 
 - [TriAgent: Divergence-Aware Multi-Agent Committees for Cost-Efficient Financial Sentiment Analysis](https://arxiv.org/abs/2607.19794) - Production LLM-based financial sentiment analysis faces a structural cost trap: most queries are trivially classifiable, yet expensive cloud reasoners process them all, and the bill scales linearly with user count.
@@ -1718,6 +1723,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Aligning Multilingual News for Stock Return Prediction](https://arxiv.org/abs/2510.19203) - News spreads rapidly across languages and regions, but translations may lose subtle nuances.
 - [Optimal Text-Based Time-Series Indices](https://arxiv.org/abs/2405.10449) - We propose an approach to construct text-based time-series indices in an optimal way--typically, indices that maximize the contemporaneous relation or the predictive performance with respect to a target variable.
 - [Reading the News Without Hindsight: NoLBERT Topics and the Cross-Section of Stock Returns](https://arxiv.org/abs/2610.22745) - Language models that read financial news are usually trained on text from the same years used to test them, so a backtest can reward hindsight.
+- [Multidimensional Views Behind Target-Price Revisions: An LLM-Based Representation of Analyst Outlooks](https://arxiv.org/abs/2611.04119) - A target price compresses an analyst's multidimensional views into a single number.
 - [Stories that (are) Move(d by) Markets: A Causal Exploration of Market Shocks and Semantic Shifts across Different Partisan Groups](https://arxiv.org/abs/2502.14497) - Macroeconomic fluctuations and the narratives that shape them form a mutually reinforcing cycle: public discourse can spur behavioural changes leading to economic shifts, which then result in changes in the stories.
 - [Disclosed Human-Capital Disruption and Firm-Specific Risk](https://arxiv.org/abs/2608.14859) - Human capital is a central organizational input, but standard financial data reveal little about firm-specific disruptions to workforce availability, cost, skills, and continuity.
 - [Forecasting Commodity Price Shocks Using Temporal and Semantic Fusion of Prices Signals and Agentic Generative AI Extracted Economic News](https://arxiv.org/abs/2508.06497) - Accurate forecasting of commodity price spikes is vital for countries with limited economic buffers, where sudden increases can strain national budgets, disrupt import-reliant sectors, and undermine food and energy.
@@ -1731,7 +1737,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) - General-purpose sentence embedding models often struggle to capture specialized financial semantics, especially in low-resource languages like Korean, due to domain-specific jargon, temporal meaning shifts, and.
 - [Earnings-21: A Practical Benchmark for ASR in the Wild](https://arxiv.org/abs/2104.11348) - Commonly used speech corpora inadequately challenge academic and commercial ASR systems.
 
-### C4. LLM-based Trading Agents (95)
+### C4. LLM-based Trading Agents (96)
 
 
 - [Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems](https://arxiv.org/abs/2608.24069) - LLM-based multi-agent trading systems, in which specialized agents collaborate through structured communication to produce trading decisions, are moving rapidly from research prototypes to live deployments that.
@@ -1773,6 +1779,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining](https://arxiv.org/abs/2603.11838) - In financial backtesting, large language models pretrained on internet-scale data risk introducing lookahead bias that undermines their forecasting validity, as they may have already seen the true outcome during.
 - [Operating-Layer Controls for Onchain Language-Model Agents Under Real Capital](https://arxiv.org/abs/2604.26091) - We study reliability in autonomous language-model agents that translate user mandates into validated tool actions under real capital.
 - [Governed Self-Evolution for Autonomous Investing: A Multi-Agent LLM System with an Invariant Core](https://arxiv.org/abs/2610.30557) - LLM agents that act on live Web data must combine heterogeneous evidence, remember what they have done and improve from outcomes without weakening their own safeguards.
+- [Honest Small Decision Models for Finance: Scale, Specialization Collapse, and Mixed-Corpus Remediation](https://arxiv.org/abs/2611.03755) - Financial workflows need fast, calibrated, auditable decisions, not just generated text.
 - [Knowledge or Calculator? Decomposing the Skill Premium in Verifiable Financial Agent Workflows](https://arxiv.org/abs/2610.03564) - Financial AI agents must do more than retrieve facts: investment workflows require correct quantitative execution, reliable use of procedural resources, and auditable structured outputs.
 - [AlphaForgeBench: Benchmarking End-to-End Trading Strategy Design with Large Language Models](https://arxiv.org/abs/2602.18481) - The rapid advancement of Large Language Models (LLMs) has led to a surge of financial benchmarks, evolving from static knowledge evaluation toward interactive trading simulations.
 - [Evaluating LLMs in Finance Requires Explicit Bias Consideration](https://arxiv.org/abs/2602.14233) - Large Language Models (LLMs) are increasingly integrated into financial workflows, but evaluation practice has not kept up.
