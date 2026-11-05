@@ -1,6 +1,6 @@
 # Research Map
 
-> Current-state landscape from the live KB (12042 relevant papers). Updated 2026-11-06.
+> Current-state landscape from the live KB (12048 relevant papers). Updated 2026-11-06.
 
 ## Domain Landscape
 
@@ -12,29 +12,29 @@
 | A4 Market Microstructure | 1493 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
 | B1 Factor Investing | 331 | 55.9 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
 | B2 Statistical Arbitrage | 133 | 57.3 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
-| B3 Portfolio Optimization | 2716 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 2959 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
+| B3 Portfolio Optimization | 2718 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 2960 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
 | C1 Deep Learning Price Prediction | 1016 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 715 | 55.0 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
-| C3 NLP / Sentiment Analysis | 753 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
-| C4 LLM-based Trading Agents | 526 | 55.3 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
+| C3 NLP / Sentiment Analysis | 754 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
+| C4 LLM-based Trading Agents | 528 | 55.4 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
 | C5 Generative Models / Synthetic Data | 171 | 55.0 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
 ## Key Methods
 
-large language model (551), reinforcement learning (491), deep learning (314), machine learning (271), neural network (243), stochastic control (218), deep reinforcement learning (141), portfolio optimization (137), transformer (123), mean-variance optimization (123), stochastic volatility model (101), heston model (94), dynamic programming (88), hawkes process (88), black-scholes model (87)
+large language model (553), reinforcement learning (491), deep learning (314), machine learning (271), neural network (244), stochastic control (218), deep reinforcement learning (141), portfolio optimization (137), transformer (123), mean-variance optimization (123), stochastic volatility model (101), heston model (94), dynamic programming (88), hawkes process (88), black-scholes model (87)
 
 ## Key Concepts
 
-option pricing (304), portfolio optimization (293), limit order book (185), stochastic volatility (162), transaction costs (146), risk management (126), hedging (114), market impact (111), market making (108), liquidity provision (101), rough volatility (101), systemic risk (97), price impact (96), risk aversion (92), mean reversion (89)
+option pricing (304), portfolio optimization (293), limit order book (185), stochastic volatility (162), transaction costs (147), risk management (126), hedging (114), market impact (111), market making (108), liquidity provision (101), rough volatility (101), systemic risk (97), price impact (96), risk aversion (92), mean reversion (89)
 
 ## Asset Classes
 
-none (3321), equity (1821), multi (1354), options (853), crypto (658), commodity (263), bond (238), futures (97), fx (94), etf (31)
+none (3323), equity (1821), multi (1356), options (853), crypto (658), commodity (263), bond (238), futures (97), fx (94), etf (31)
 
 ## Task Types
 
-analysis (3536), portfolio (1532), prediction (1320), risk (1018), other (433), execution (243), generation (202), market_making (182), arbitrage (155), sentiment (109)
+analysis (3538), portfolio (1533), prediction (1320), risk (1018), other (434), execution (243), generation (202), market_making (182), arbitrage (155), sentiment (109)
 
 ## Research Themes (graph communities)
 
@@ -46,9 +46,9 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · network analysis**
 6. **financial time series · generative adversarial network · diffusion model**
-7. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
+7. **mean reversion · factor model · ornstein uhlenbeck process**
 8. **electricity price forecasting · online learning · probabilistic forecasting**
 9. **distributionally robust optimization · optimal transport · wasserstein distance**
 10. **market efficiency · long range dependence · multifractality**
-11. **linear programming · stochastic dominance · stochastic dominance**
-12. **stochastic portfolio theory · market portfolio · relative arbitrage**
+11. **dependence structure · correlation · universal approximation**
+12. **linear programming · stochastic dominance · stochastic dominance**
