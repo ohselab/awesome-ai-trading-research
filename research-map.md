@@ -46,9 +46,9 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · network analysis**
 6. **financial time series · generative adversarial network · diffusion model**
-7. **mean reversion · factor model · ornstein uhlenbeck process**
-8. **electricity price forecasting · online learning · probabilistic forecasting**
-9. **distributionally robust optimization · optimal transport · wasserstein distance**
-10. **market efficiency · long range dependence · multifractality**
-11. **dependence structure · correlation · universal approximation**
-12. **linear programming · stochastic dominance · stochastic dominance**
+7. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
+8. **distributionally robust optimization · optimal transport · wasserstein distance**
+9. **electricity price forecasting · online learning · probabilistic forecasting**
+10. **market efficiency · multifractality · vector autoregression**
+11. **linear programming · stochastic dominance · stochastic dominance**
+12. **stochastic portfolio theory · market portfolio · relative arbitrage**
