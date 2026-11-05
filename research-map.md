@@ -1,40 +1,40 @@
 # Research Map
 
-> Current-state landscape from the live KB (12106 relevant papers). Updated 2026-11-06.
+> Current-state landscape from the live KB (12142 relevant papers). Updated 2026-11-06.
 
 ## Domain Landscape
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
 | A1 Technical Analysis | 73 | 47.4 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
-| A2 Algorithmic Trading | 1033 | 53.9 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
-| A3 High-Frequency Trading (HFT) | 131 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1499 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
-| B1 Factor Investing | 332 | 55.9 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
-| B2 Statistical Arbitrage | 134 | 57.3 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
-| B3 Portfolio Optimization | 2734 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 2981 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
+| A2 Algorithmic Trading | 1035 | 53.9 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
+| A3 High-Frequency Trading (HFT) | 132 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
+| A4 Market Microstructure | 1504 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
+| B1 Factor Investing | 333 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
+| B2 Statistical Arbitrage | 135 | 57.4 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
+| B3 Portfolio Optimization | 2745 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 2995 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
 | C1 Deep Learning Price Prediction | 1017 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 716 | 55.0 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
-| C3 NLP / Sentiment Analysis | 757 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
+| C3 NLP / Sentiment Analysis | 758 | 52.4 | [TriAgent: Divergence-Aware Multi-Agent Committ](https://arxiv.org/abs/2607.19794) (76.1/A) |
 | C4 LLM-based Trading Agents | 528 | 55.4 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
 | C5 Generative Models / Synthetic Data | 171 | 55.0 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
 ## Key Methods
 
-large language model (553), reinforcement learning (491), deep learning (314), machine learning (271), neural network (244), stochastic control (218), deep reinforcement learning (141), portfolio optimization (137), mean-variance optimization (124), transformer (123), stochastic volatility model (102), heston model (95), hawkes process (89), dynamic programming (88), black-scholes model (87)
+large language model (553), reinforcement learning (492), deep learning (315), machine learning (271), neural network (245), stochastic control (220), deep reinforcement learning (141), portfolio optimization (137), mean-variance optimization (124), transformer (123), stochastic volatility model (102), heston model (96), hawkes process (90), dynamic programming (89), black-scholes model (87)
 
 ## Key Concepts
 
-option pricing (308), portfolio optimization (293), limit order book (187), stochastic volatility (165), transaction costs (149), risk management (126), hedging (116), market impact (112), market making (108), rough volatility (102), liquidity provision (101), systemic risk (97), price impact (96), risk aversion (92), mean reversion (90)
+option pricing (309), portfolio optimization (294), limit order book (187), stochastic volatility (167), transaction costs (150), risk management (126), hedging (116), market impact (113), market making (108), rough volatility (102), liquidity provision (101), systemic risk (97), price impact (97), risk aversion (92), mean reversion (91)
 
 ## Asset Classes
 
-none (3348), equity (1825), multi (1358), options (860), crypto (660), commodity (263), bond (239), futures (97), fx (95), etf (31)
+none (3359), equity (1832), multi (1358), options (867), crypto (660), commodity (265), bond (240), futures (97), fx (96), etf (31)
 
 ## Task Types
 
-analysis (3559), portfolio (1537), prediction (1322), risk (1027), other (437), execution (246), generation (202), market_making (182), arbitrage (155), sentiment (109)
+analysis (3572), portfolio (1541), prediction (1323), risk (1029), other (443), execution (248), generation (202), market_making (182), arbitrage (156), sentiment (109)
 
 ## Research Themes (graph communities)
 
@@ -45,10 +45,10 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 3. **large language model · machine learning · transformer**
 4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · network analysis**
-6. **financial time series · generative adversarial network · diffusion model**
-7. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
+6. **mean reversion · factor model · ornstein uhlenbeck process**
+7. **electricity price forecasting · online learning · probabilistic forecasting**
 8. **distributionally robust optimization · optimal transport · wasserstein distance**
-9. **electricity price forecasting · online learning · probabilistic forecasting**
-10. **market efficiency · multifractality · vector autoregression**
-11. **linear programming · stochastic dominance · stochastic dominance**
-12. **stochastic portfolio theory · market portfolio · relative arbitrage**
+9. **market efficiency · multifractality · vector autoregression**
+10. **volatility clustering · heavy tails · long memory**
+11. **dependence structure · correlation · universal approximation**
+12. **linear programming · stochastic dominance · stochastic dominance**
