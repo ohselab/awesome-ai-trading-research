@@ -53,7 +53,7 @@ Systems Trading & Quant R&D
 
 | Metric                   | Value                                   |
 | ------------------------ | --------------------------------------- |
-| Relevant papers screened | 12142                                   |
+| Relevant papers screened | 12148                                   |
 | S-tier (published)       | 10                                      |
 | A-tier (published)       | 1799                                    |
 | Sub-domains              | 13                                      |
