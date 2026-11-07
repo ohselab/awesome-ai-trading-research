@@ -6,11 +6,11 @@
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
-| A1 Technical Analysis | 73 | 47.4 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
+| A1 Technical Analysis | 74 | 47.3 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
 | A2 Algorithmic Trading | 1037 | 53.9 | [Towards Generalizable Reinforcement Learning f](https://arxiv.org/abs/2307.11685) (83.0/S) |
-| A3 High-Frequency Trading (HFT) | 130 | 57.1 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1513 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
-| B1 Factor Investing | 337 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
+| A3 High-Frequency Trading (HFT) | 131 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
+| A4 Market Microstructure | 1512 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
+| B1 Factor Investing | 336 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
 | B2 Statistical Arbitrage | 135 | 57.2 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
 | B3 Portfolio Optimization | 2765 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
 | B4 Financial Econometrics | 3017 | 53.4 | [Forecasting day-ahead electricity prices: A re](https://arxiv.org/abs/2008.08004) (79.3/A) |
