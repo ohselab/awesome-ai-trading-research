@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1822** papers (S and A tier) from the live KB. Updated 2026-11-08.
+> Human-approved curation of the top **1827** papers (S and A tier) from the live KB. Updated 2026-11-08.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -618,7 +618,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (532)
+### B3. Portfolio Optimization (536)
 
 **S-tier**
 
@@ -837,6 +837,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Costly Trading](https://arxiv.org/abs/2110.15239) - We revisit optimal execution of an active portfolio in the presence of slippage (aka linear, proportional, or absolute-value) costs.
 - [Risk Bounds and Calibration for a Smart Predict-then-Optimize Method](https://arxiv.org/abs/2108.08887) - The predict-then-optimize framework is fundamental in practical stochastic decision-making problems: first predict unknown parameters of an optimization model, then solve the problem using the predicted values.
 - [From Economic Explanation to Performance Improvement in Machine-Learning Portfolios](https://arxiv.org/abs/2610.15144) - To extend conventional model-level feature importance to economically meaningful portfolio outcomes and decisions, we propose a local first-order attribution-propagation framework that maps allocation-function.
+- [Model Uncertainty, Recalibration, and the Emergence of Delta-Vega Hedging](https://arxiv.org/abs/1704.04524) - We study option pricing and hedging with uncertainty about a Black-Scholes reference model which is dynamically recalibrated to the market price of a liquidly traded vanilla option.
 - [Path Space Robust Bayesian Portfolio Selection](https://arxiv.org/abs/2606.24212) - A Bayesian investor learns an unknown asset drift by Kalman-Bucy filtering and trades the mean-variance optimal portfolio, but his observation model may be wrong.
 - [Fixed-Income Pricing and the Replication of Liabilities](https://arxiv.org/abs/2512.14662) - This paper develops a model-free framework for static fixed-income pricing and the replication of liability cash flows.
 - [Portfolio Optimization via Transfer Learning](https://arxiv.org/abs/2511.21221) - Recognizing that asset markets generally exhibit shared informational characteristics, we develop a portfolio strategy based on transfer learning that leverages cross-market information to enhance the investment.
@@ -1013,6 +1014,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Non-asymptotic analysis of SGLD with discontinuous stochastic gradients: a new route to portfolio CVaR minimization](https://arxiv.org/abs/2611.00578) - Conditional-Value-at-Risk (CVaR) optimization is a fundamental tool in portfolio selection, yet its nonsmooth loss structure poses a challenge for the existing theory of stochastic gradient methods including.
 - [The Gibbs Posterior and Parametric Portfolio Choice](https://arxiv.org/abs/2603.02455) - Parametric portfolio policies may experience estimation risk.
 - [Optimization of utility-based shortfall risk: A non-asymptotic viewpoint](https://arxiv.org/abs/2310.18743) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR), which is a popular risk measure in finance.
+- [Risk Minimization, Regret Minimization and Progressive Hedging Algorithms](https://arxiv.org/abs/1705.00340) - This paper begins with a study on the dual representations of risk and regret measures and their impact on modeling multistage decision making under uncertainty.
 - [Convergence of Neural Network Policies for Risk--Reward Optimization](https://arxiv.org/abs/2603.06563) - We develop a neural-network framework for multi-period risk--reward stochastic control problems with constrained two-step feedback policies that may be discontinuous in the state.
 - [S-shaped Utility Maximization with VaR Constraint and Partial Information](https://arxiv.org/abs/2506.10103) - We study S-shaped utility maximisation with VaR constraint and unobservable drift coefficient.
 - [Pathwise Portfolio Theory and Market Viability](https://arxiv.org/abs/2607.18705) - The theory of portfolios, and its allied notions and fundamental results concerning growth optimality, the numéraire property, and ``market viability'' -- which rules out the possibility of financing nontrivial.
@@ -1142,6 +1144,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Best-Arm Identification Methods for Tail-Risk Measures](https://arxiv.org/abs/2008.07606) - Conditional value-at-risk (CVaR) and value-at-risk (VaR) are popular tail-risk measures in finance and insurance industries as well as in highly reliable, safety-critical uncertain environments where often the.
 - [Avoiding zero probability events when computing Value at Risk contributions](https://arxiv.org/abs/2004.13235) - This paper is concerned with the process of risk allocation for a generic multivariate model when the risk measure is chosen as the Value-at-Risk (VaR).
 - [Mean-variance portfolio selection under Volterra Heston model](https://arxiv.org/abs/1904.12442) - Motivated by empirical evidence for rough volatility models, this paper investigates continuous-time mean-variance (MV) portfolio selection under the Volterra Heston model.
+- [Good Deal Hedging and Valuation under Combined Uncertainty about Drift and Volatility](https://arxiv.org/abs/1704.02505) - We study robust notions of good-deal hedging and valuation under combined uncertainty about the drifts and volatilities of asset prices.
 - [Beating the Best Constant Rebalancing Portfolio in Long-Term Investment: A Generalization of the Kelly Criterion and Universal Learning Algorithm for Markets with Serial Dependence](https://arxiv.org/abs/2507.05994) - In the online portfolio optimization framework, existing learning algorithms generate strategies that yield significantly poorer cumulative wealth compared to the best constant rebalancing portfolio in hindsight.
 - [Model-Free Market Risk Hedging Using Crowding Networks](https://arxiv.org/abs/2306.08105) - Crowding is widely regarded as one of the most important risk factors in designing portfolio strategies.
 - [Online Self-Concordant and Relatively Smooth Minimization, With Applications to Online Portfolio Selection and Learning Quantum States](https://arxiv.org/abs/2210.00997) - Consider an online convex optimization problem where the loss functions are self-concordant barriers, smooth relative to a convex function $h$, and possibly non-Lipschitz.
@@ -1157,8 +1160,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Model-free trading and hedging with continuous price paths](https://arxiv.org/abs/1809.00149) - In this paper, we provide a model-independent extension of the paradigm of dynamic hedging of derivative claims.
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
+- [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (366)
+### B4. Financial Econometrics (367)
 
 
 - [Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark](https://arxiv.org/abs/2008.08004) - While the field of electricity price forecasting has benefited from plenty of contributions in the last two decades, it arguably lacks a rigorous approach to evaluating new predictive algorithms.
@@ -1195,6 +1199,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Failure of Fourier pricing techniques to approximate the Greeks](https://arxiv.org/abs/2306.08421) - The Greeks Delta and Gamma of plain vanilla options play a fundamental role in finance, e.g., in hedging or risk management.
 - [Graph Neural Networks for Forecasting Multivariate Realized Volatility with Spillover Effects](https://arxiv.org/abs/2308.01419) - We present a novel methodology for modeling and forecasting multivariate realized volatilities using customized graph neural networks to incorporate spillover effects across stocks.
 - [Asymptotics for volatility derivatives in multi-factor rough volatility models](https://arxiv.org/abs/1903.02833) - We present small-time implied volatility asymptotics for Realised Variance (RV) and VIX options for a number of (rough) stochastic volatility models via large deviations principle.
+- [A Joint Quantile and Expected Shortfall Regression Framework](https://arxiv.org/abs/1704.02213) - We introduce a novel regression framework which simultaneously models the quantile and the Expected Shortfall (ES) of a response variable given a set of covariates.
 - [Forecasting Realized Volatility with Time Series Foundation Models: A Comparison with Econometric Benchmarks](https://arxiv.org/abs/2607.05291) - We ask whether pretrained time series foundation models (TSFMs) improve on established econometric benchmarks for forecasting realized volatility.
 - [Where does the criticality live? Early-warning signals are event-heterogeneous across seven crypto-perpetual liquidation cascades](https://arxiv.org/abs/2607.27070) - Do crypto perpetual-futures crashes carry a reproducible early-warning fingerprint of a critical transition, and in which state variable?
 - [Drawdowns, Drawups, and Occupation Times under General Markov Models](https://arxiv.org/abs/2506.00552) - Drawdown risk, an important metric in financial risk management, poses significant computational challenges due to its highly path-dependent nature.
