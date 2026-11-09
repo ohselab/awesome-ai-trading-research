@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1833** papers (S and A tier) from the live KB. Updated 2026-11-10.
+> Human-approved curation of the top **1834** papers (S and A tier) from the live KB. Updated 2026-11-10.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -247,7 +247,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (248)
+### A4. Market Microstructure (249)
 
 **S-tier**
 
@@ -260,6 +260,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Volatility Parametrizations with Random Coefficients: Analytic Flexibility for Implied Volatility Surfaces](https://arxiv.org/abs/2411.04041) - It is a market practice to express market-implied volatilities in some parametric form.
 - [Market Impact Estimation via Causal Foundation Models](https://arxiv.org/abs/2610.12537) - When a trader executes a large order, the relevant question is not \emph{what will the price be?} but \emph{what would the price have been had I not traded?} Market impact is thus a causal quantity, yet classical.
 - [How to build a cross-impact model from first principles: Theoretical requirements and empirical results](https://arxiv.org/abs/2004.01624) - Trading a financial instrument pushes its price and those of other assets, a phenomenon known as cross-impact.
+- [Does a Trading Policy Need to Know What It Trades? Microstructure Invariance and Zero-Shot Transfer of Execution Policies](https://arxiv.org/abs/2611.08701) - Execution algorithms are calibrated asset by asset, because the queues, trade rates and bid-ask spreads they face differ by orders of magnitude across assets.
 - [REFLEX: Reflexive Equilibrium Fixed-point Learning for Endogenous eXchanges](https://arxiv.org/abs/2608.16155) - In over-the-counter corporate bond markets, dealers compete for client trades by quoting bid and ask prices.
 - [Towards a Theory of Maximal Extractable Value I: Constant Function Market Makers](https://arxiv.org/abs/2207.11835) - Maximal Extractable Value (MEV) refers to excess value captured by miners (or validators) from users in a cryptocurrency network.
 - [Quantifying Sub-Optimality in Routing for Automated Market Makers](https://arxiv.org/abs/2607.20762) - We provide a large-scale empirical audit of DEX routing using 2.98 million WETH-USDC swaps on Ethereum.
