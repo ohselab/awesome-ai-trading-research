@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1848** papers (S and A tier) from the live KB. Updated 2026-11-11.
+> Human-approved curation of the top **1853** papers (S and A tier) from the live KB. Updated 2026-11-11.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -12,7 +12,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (183)
+### A2. Algorithmic Trading (184)
 
 **S-tier**
 
@@ -195,6 +195,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Trading in CEXs and DEXs with Priority Fees and Stochastic Delays](https://arxiv.org/abs/2602.10798) - We develop a mixed control framework that combines absolutely continuous controls with impulse interventions subject to stochastic execution delays.
 - [On the Complexity of Adversarial Decision Making](https://arxiv.org/abs/2206.13063) - A central problem in online learning and decision making -- from bandits to reinforcement learning -- is to understand what modeling assumptions lead to sample-efficient learning guarantees.
 - [OrderFusion+: Probabilistic Buy--Sell Price Trajectory Forecasting in Intraday Electricity Markets](https://arxiv.org/abs/2609.23598) - Intraday electricity markets enable participants to adjust energy positions close to delivery, with price forecasts necessary to support trading and the scheduling of flexible electricity resources as well as.
+- [An Optimal Execution Problem in the Volume-Dependent Almgren-Chriss Model](https://arxiv.org/abs/1701.08972) - In this study, we introduce an explicit trading-volume process into the Almgren-Chriss model, which is a standard model for optimal execution.
 - [QBX: A Compiler for Well-Formed, Auditable Alpha Programs](https://arxiv.org/abs/2610.41689) - Formulaic alpha miners increasingly differ in how they generate candidates, yet each system typically couples its own representation, evaluator, and selector into a bespoke pipeline whose results are difficult to.
 - [Efficient Pricing and Calibration of High-Dimensional Basket Options](https://arxiv.org/abs/2206.09877) - This paper studies equity basket options -- i.e., multi-dimensional derivatives whose payoffs depend on the value of a weighted sum of the underlying stocks -- and develops a new and innovative approach to ensure.
 - [Artificial Intelligence in Equity and Crypto Markets: Progress, Profitability Evidence, and the Limits of Automated Investing](https://arxiv.org/abs/2609.04917) - Artificial intelligence (AI) now supports investment workflows from data and prediction through research, portfolios, execution, and tool use.
@@ -590,7 +591,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (29)
+### B2. Statistical Arbitrage (30)
 
 
 - [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) - We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts.
@@ -620,10 +621,11 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Advanced Statistical Arbitrage with Reinforcement Learning](https://arxiv.org/abs/2403.12180) - Statistical arbitrage is a prevalent trading strategy which takes advantage of mean reverse property of spread of paired stocks.
 - [Temporal Representation Learning for Stock Similarities and Its Applications in Investment Management](https://arxiv.org/abs/2407.13751) - In the era of rapid globalization and digitalization, accurate identification of similar stocks has become increasingly challenging due to the non-stationary nature of financial markets and the ambiguity in.
 - [A General Framework for Pairs Trading with a Control-Theoretic Point of View](https://arxiv.org/abs/1608.03636) - Pairs trading is a market-neutral strategy that exploits historical correlation between stocks to achieve statistical arbitrage.
+- [Optimal Mean-Reverting Spread Trading: Nonlinear Integral Equation Approach](https://arxiv.org/abs/1701.00875) - We study several optimal stopping problems that arise from trading a mean-reverting price spread over a finite horizon.
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (541)
+### B3. Portfolio Optimization (542)
 
 **S-tier**
 
@@ -971,6 +973,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Portfolio Allocation in High Dimensions using Sparse Risk Factors](https://arxiv.org/abs/2105.06584) - We propose a fast and flexible method to scale multivariate return volatility predictions up to high-dimensions using a dynamic risk factor model.
 - [Optimising portfolio diversification and dimensionality](https://arxiv.org/abs/1906.00920) - A new framework for portfolio diversification is introduced which goes beyond the classical mean-variance approach and portfolio allocation strategies such as risk parity.
 - [Betas, Benchmarks and Beating the Market](https://arxiv.org/abs/1807.09919) - We give an explicit formulaic algorithm and source code for building long-only benchmark portfolios and then using these benchmarks in long-only market outperformance strategies.
+- [Monotone Martingale Transport Plans and Skorohod Embedding](https://arxiv.org/abs/1701.06779) - We show that the left-monotone martingale coupling is optimal for any given performance function satisfying the martingale version of the Spence-Mirrlees condition, without assuming additional structural conditions.
 - [Optimal investment under capital gains taxes](https://arxiv.org/abs/2602.15177) - We generalize classical results on the existence of optimal portfolios in discrete time frictionless market models to models with capital gains taxes.
 - [A mathematical study of the excess growth rate](https://arxiv.org/abs/2510.25740) - The excess growth rate, defined as the gap in Jensen's inequality for the logarithm, is a fundamental functional in portfolio theory.
 - [Predictive Decision Synthesis for Portfolios: Betting on Better Models](https://arxiv.org/abs/2405.01598) - We discuss and develop Bayesian dynamic modelling and predictive decision synthesis for portfolio analysis.
@@ -1172,7 +1175,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (376)
+### B4. Financial Econometrics (378)
 
 **S-tier**
 
@@ -1302,6 +1305,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analysis of bank leverage via dynamical systems and deep neural networks](https://arxiv.org/abs/2104.04960) - We consider a model of a simple financial system consisting of a leveraged investor that invests in a risky asset and manages risk by using Value-at-Risk (VaR).
 - [Robust estimation of superhedging prices](https://arxiv.org/abs/1807.04211) - We consider statistical estimation of superhedging prices using historical stock returns in a frictionless market with d traded assets.
 - [Testing the Number of Regimes in Markov Regime Switching Models](https://arxiv.org/abs/1801.06862) - Markov regime switching models have been used in numerous empirical studies in economics and finance.
+- [Efficient asymptotic variance reduction when estimating volatility in high frequency data](https://arxiv.org/abs/1701.01185) - This paper shows how to carry out efficient asymptotic variance reduction when estimating volatility in the presence of stochastic volatility and microstructure noise with the realized kernels (RK) from.
 - [Rating Triggers for Collateral-Inclusive XVA via Machine Learning and SDEs on Lie Groups](https://arxiv.org/abs/2211.00326) - In this paper, we model the rating process of an entity by using a geometrical approach.
 - [From Rough to Multifractal volatility: the log S-fBM model](https://arxiv.org/abs/2201.09516) - We introduce a family of random measures $M_{H,T} (d t)$, namely log S-fBM, such that, for $H>0$, $M_{H,T}(d t) = e^{ω_{H,T}(t)} d t$ where $ω_{H,T}(t)$ is a Gaussian process that can be considered as a stationary.
 - [The credit spread curve. I: Fundamental concepts, fitting, par-adjusted spread, and expected return](https://arxiv.org/abs/2201.01330) - The notion of a credit spread curve is fundamental in fixed income investing, but in practice it is not `given' and needs to be constructed from bond prices either for a particular issuer, or for a sector.
@@ -1433,6 +1437,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Quadratic Local Variance Gamma Model: an arbitrage-free interpolation of class C3 for option prices](https://arxiv.org/abs/2305.13791) - This paper generalizes the local variance gamma model of Carr and Nadtochiy, to a piecewise quadratic local variance function.
 - [The Zumbach effect under rough Heston](https://arxiv.org/abs/1809.02098) - Previous literature has identified an effect, dubbed the Zumbach effect, that is nonzero empirically but conjectured to be zero in any conventional stochastic volatility model.
 - [Surplus-Invariant, Law-Invariant, and Conic Acceptance Sets Must be the Sets Induced by Value-at-Risk](https://arxiv.org/abs/1707.05596) - The regulator is interested in proposing a capital adequacy test by specifying an acceptance set for firms' capital positions at the end of a given period.
+- [Time Series Copulas for Heteroskedastic Data](https://arxiv.org/abs/1701.07152) - We propose parametric copulas that capture serial dependence in stationary heteroskedastic time series.
 - [Robust Volatility Index Calculation with OTM Option-implied Probability](https://arxiv.org/abs/2605.17446) - In financial markets, accurately measuring the risk of future fluctuations in asset prices is of paramount importance.
 - [Clustered Network Connectedness: A New Measurement Framework with Application to Global Equity Markets](https://arxiv.org/abs/2502.15458) - Network connections, both across and within markets, are central in countless economic contexts.
 - [Estimating Dynamic Conditional Spread Densities to Optimise Daily Storage Trading of Electricity](https://arxiv.org/abs/1903.06668) - This paper formulates dynamic density functions, based upon skewed-t and similar representations, to model and forecast electricity price spreads between different hours of the day.

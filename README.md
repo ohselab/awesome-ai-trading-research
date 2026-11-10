@@ -25,7 +25,7 @@ computed in code.
 Before any paper appears here, its S/A pre-score is **re-evaluated with a frontier model and reviewed and approved
 by a human curator** at [OHSE AI Lab](https://ohselab.com). Only the approved S- and A-tier papers are published;
 lower tiers stay internal. Entities (methods, concepts, datasets) are extracted and clustered into the research
-themes below. Currently publishing **12 S-tier** and **1836 A-tier** papers.
+themes below. Currently publishing **12 S-tier** and **1841 A-tier** papers.
 
 ## Research Domains
 
@@ -53,9 +53,9 @@ Systems Trading & Quant R&D
 
 | Metric                   | Value                                   |
 | ------------------------ | --------------------------------------- |
-| Relevant papers screened | 12355                                   |
+| Relevant papers screened | 12394                                   |
 | S-tier (published)       | 12                                      |
-| A-tier (published)       | 1836                                    |
+| A-tier (published)       | 1841                                    |
 | Sub-domains              | 13                                      |
 | Scoring                  | 5-dimension composite (domain-weighted) |
 
@@ -76,7 +76,7 @@ The highest-scoring papers across all domains:
 
 ## Research Themes
 
-Clusters auto-detected from the paper co-occurrence graph: reinforcement learning · portfolio optimization · stochastic control; deep learning · option pricing · neural network; large language model · machine learning · transformer; limit order book · market impact · market making; systemic risk · graph neural network · network analysis; mean reversion · ornstein uhlenbeck process · statistical arbitrage; distributionally robust optimization · optimal transport · wasserstein distance; electricity price forecasting · online learning · probabilistic forecasting.
+Clusters auto-detected from the paper co-occurrence graph: reinforcement learning · portfolio optimization · stochastic control; deep learning · option pricing · neural network; large language model · machine learning · transformer; limit order book · market impact · market making; systemic risk · graph neural network · network analysis; distributionally robust optimization · optimal transport · wasserstein distance; mean reversion · ornstein uhlenbeck process · statistical arbitrage; electricity price forecasting · online learning · probabilistic forecasting.
 
 ## Contributing
 
