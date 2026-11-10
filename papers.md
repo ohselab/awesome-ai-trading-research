@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1847** papers (S and A tier) from the live KB. Updated 2026-11-11.
+> Human-approved curation of the top **1848** papers (S and A tier) from the live KB. Updated 2026-11-11.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -1172,7 +1172,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (375)
+### B4. Financial Econometrics (376)
 
 **S-tier**
 
@@ -1468,6 +1468,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Joint Modelling and Calibration of SPX and VIX by Optimal Transport](https://arxiv.org/abs/2004.02198) - This paper addresses the joint calibration problem of SPX options and VIX options or futures.
 - [Strong convergence rates for Euler approximations to a class of stochastic path-dependent volatility models](https://arxiv.org/abs/1706.07375) - We consider a class of stochastic path-dependent volatility models where the stochastic volatility, whose square follows the Cox-Ingersoll-Ross model, is multiplied by a (leverage) function of the spot price, its.
 - [A Unified Approach for Drawdown (Drawup) of Time-Homogeneous Markov Processes](https://arxiv.org/abs/1702.07786) - Drawdown (resp.
+- [Polynomial-Preserving Processes and Volatility Modelling in Discrete Time](https://arxiv.org/abs/2611.10928) - This paper develops a discrete-time framework for volatility modelling and derivative pricing based on polynomial preservation.
 - [Loss Given Default Prediction Under Measurement-Induced Mixture Distributions: An Information-Theoretic Approach](https://arxiv.org/abs/2511.11596) - Loss Given Default (LGD) modeling faces a fundamental data quality constraint: 90% of available training data consists of proxy estimates based on pre-distress balance sheets rather than actual recovery outcomes from.
 - [Rough Volatility Across Assets](https://arxiv.org/abs/2608.16749) - We measure volatility roughness across asset classes using a common data infrastructure and pipeline.
 - [Affine Volterra covariance processes and application to commodity markets](https://arxiv.org/abs/2609.24548) - We study affine stochastic Volterra equations on the cone of symmetric positive semidefinite matrices.
