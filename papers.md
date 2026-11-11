@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1859** papers (S and A tier) from the live KB. Updated 2026-11-12.
+> Human-approved curation of the top **1861** papers (S and A tier) from the live KB. Updated 2026-11-12.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -1567,7 +1567,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## C. AI/ML Trading
 
-### C1. Deep Learning Price Prediction (38)
+### C1. Deep Learning Price Prediction (39)
 
 
 - [Kronos: A Foundation Model for the Language of Financial Markets](https://arxiv.org/abs/2508.02739) - The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs).
@@ -1599,6 +1599,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Learnable Wavelet Transformer for Long-Short Equity Trading and Risk-Adjusted Return Optimization](https://arxiv.org/abs/2601.13435) - Learning profitable intraday trading policies from financial time series is challenging due to heavy noise, non-stationarity, and strong cross-sectional dependence among related assets.
 - [Pre-Finetuning with Impact Duration Awareness for Stock Movement Prediction](https://arxiv.org/abs/2409.17419) - Understanding the duration of news events' impact on the stock market is crucial for effective time-series forecasting, yet this facet is largely overlooked in current research.
 - [The Label Horizon Paradox: Rethinking Supervision Targets in Financial Forecasting](https://arxiv.org/abs/2602.03395) - While deep learning has revolutionized financial forecasting through sophisticated architectures, the design of the supervision signal itself is rarely scrutinized.
+- [AFNO: Universal Certifiably-Arbitrage-Free Operator Learning Framework for European Call-Price Surfaces](https://arxiv.org/abs/2611.12899) - Neural operators (NOs) have been introduced as deep learning-powered solutions to the computational bottleneck of solving families of problems.
 - [Quantitative Stock Investment by Routing Uncertainty-Aware Trading Experts: A Multi-Task Learning Approach](https://arxiv.org/abs/2207.07578) - Quantitative investment is a fundamental financial task that highly relies on accurate stock prediction and profitable investment decision making.
 - [Honest Small Decision Models for Finance: Scale, Specialization Collapse, and Mixed-Corpus Remediation](https://arxiv.org/abs/2611.03755) - Financial workflows need fast, calibrated, auditable decisions, not just generated text.
 - [FinCast: A Foundation Model for Financial Time-Series Forecasting](https://arxiv.org/abs/2508.19609) - Financial time-series forecasting is critical for maintaining economic stability, guiding informed policymaking, and promoting sustainable investment practices.
@@ -1719,7 +1720,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (86)
+### C3. NLP / Sentiment Analysis (87)
 
 
 - [TriAgent: Divergence-Aware Multi-Agent Committees for Cost-Efficient Financial Sentiment Analysis](https://arxiv.org/abs/2607.19794) - Production LLM-based financial sentiment analysis faces a structural cost trap: most queries are trivially classifiable, yet expensive cloud reasoners process them all, and the bill scales linearly with user count.
@@ -1755,6 +1756,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [EFSA: Towards Event-Level Financial Sentiment Analysis](https://arxiv.org/abs/2404.08681) - In this paper, we extend financial sentiment analysis~(FSA) to event-level since events usually serve as the subject of the sentiment in financial text.
 - [Does Overnight News Explain Overnight Returns?](https://arxiv.org/abs/2507.04481) - Over the past 30 years, nearly all the gains in the U.S.
 - [VideoConviction: A Multimodal Benchmark for Human Conviction and Stock Market Recommendations](https://arxiv.org/abs/2507.08104) - Social media has amplified the reach of financial influencers known as "finfluencers," who share stock recommendations on platforms like YouTube.
+- [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) - Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models.
 - [Buy the Rumor, Sell the News: When Is News Priced In?](https://arxiv.org/abs/2608.14014) - Two old market sayings hold that news is already priced in by the time it is published, and that the rumor is bought while the news is sold.
 - [From Transcripts to Insights: Uncovering Corporate Risks Using Generative AI](https://arxiv.org/abs/2310.17721) - We explore the value of generative AI tools, such as ChatGPT, in helping investors uncover dimensions of corporate risk.
 - [FinLoRA: Benchmarking LoRA Methods for Fine-Tuning LLMs on Financial Datasets](https://arxiv.org/abs/2505.19819) - Low-rank adaptation (LoRA) methods show great potential for scaling pre-trained general-purpose Large Language Models (LLMs) to hundreds or thousands of use scenarios.
