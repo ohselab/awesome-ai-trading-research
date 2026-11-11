@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1861** papers (S and A tier) from the live KB. Updated 2026-11-12.
+> Human-approved curation of the top **1866** papers (S and A tier) from the live KB. Updated 2026-11-12.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -248,7 +248,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (252)
+### A4. Market Microstructure (254)
 
 **S-tier**
 
@@ -421,6 +421,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Cross-Correlation Estimates from Asynchronous Tick-by-Tick Trading Data](https://arxiv.org/abs/2303.16153) - Given two time series, A and B, sampled asynchronously at different times {t_A_i} and {t_B_j}, termed "ticks", how can one best estimate the correlation coefficient ρbetween changes in A and B?
 - [Not All LPs Are Equal: The Active-Passive Gap in Automated Market Maker Liquidity Provision](https://arxiv.org/abs/2609.37963) - Liquidity provision in automated market makers is typically analyzed at the pool level, implicitly assuming LP homogeneity.
 - [Co-impact: Crowding effects in institutional trading activity](https://arxiv.org/abs/1804.09565) - This paper is devoted to the important yet unexplored subject of crowding effects on market impact, that we call "co-impact".
+- [Wavelet-based methods for high-frequency lead-lag analysis](https://arxiv.org/abs/1612.01232) - We propose a novel framework to investigate lead-lag relationships between two financial assets.
 - [The Cost of a Free Lunch: Evidence from U.S. Derivatives Markets](https://arxiv.org/abs/2604.19604) - Put-call parity is a terminal-payoff identity; quoted residuals against traded futures are near zero.
 - [Detecting Multilevel Manipulation from Limit Order Book via Cascaded Contrastive Representation Learning](https://arxiv.org/abs/2508.17086) - Trade-based manipulation (TBM) undermines the fairness and stability of financial markets drastically.
 - [Optimal Liquidation with Signals: the General Propagator Case](https://arxiv.org/abs/2211.00447) - We consider a class of optimal liquidation problems where the agent's transactions create transient price impact driven by a Volterra-type propagator along with temporary price impact.
@@ -436,6 +437,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [On the skew and curvature of implied and local volatilities](https://arxiv.org/abs/2205.11185) - In this paper, we study the relationship between the short-end of the local and the implied volatility surfaces.
 - [Fill Probabilities in a Limit Order Book with State-Dependent Stochastic Order Flows](https://arxiv.org/abs/2403.02572) - This paper studies the fill probabilities of limit orders placed at different price levels in a limit order book.
 - [Learning Not to Spoof](https://arxiv.org/abs/2306.06087) - As intelligent trading agents based on reinforcement learning (RL) gain prevalence, it becomes more important to ensure that RL agents obey laws, regulations, and human behavioral expectations.
+- [Cross-impact and no-dynamic-arbitrage](https://arxiv.org/abs/1612.07742) - We extend the "No-dynamic-arbitrage and market impact"-framework of Jim Gatheral [Quantitative Finance, 10(7): 749-759 (2010)] to the multi-dimensional case where trading in one asset has a cross-impact on the price.
 - [Entropy-Regularized Certainty-Equivalent Bellman Policies for Risk-Sensitive Market Making](https://arxiv.org/abs/2605.24878) - We study a finite-inventory risk-sensitive market making problem in which a dealer controls bid and ask quotes, faces Brownian midprice risk, and receives liquidity-taking orders through point processes with.
 - [Mandatory Disclosure in Oligopolistic Market Making](https://arxiv.org/abs/2604.10194) - We develop a multi-period Kyle-type model that incorporates both mandatory disclosure of informed trades and imperfect competition among market makers.
 - [Optimal Signal Extraction from Order Flow: A Matched Filter Perspective on Normalization and Market Microstructure](https://arxiv.org/abs/2512.18648) - We establish a general matched filter principle for order flow normalization: optimal normalization must match the scaling behaviour of the signal-generating process.
@@ -511,7 +513,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (72)
+### B1. Factor Investing (73)
 
 **S-tier**
 
@@ -555,6 +557,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Evolving Causal Structure of Equity Risk Factors](https://arxiv.org/abs/2111.05072) - In recent years, multi-factor strategies have gained increasing popularity in the financial industry, as they allow investors to have a better understanding of the risk drivers underlying their portfolios.
 - [Is Factor Momentum More than Stock Momentum?](https://arxiv.org/abs/2009.04824) - Yes, but only at short lags.
 - [AlphaAgent](https://arxiv.org/abs/2502.16789) - Alpha mining, a critical component in quantitative investment, focuses on discovering predictive signals for future asset returns in increasingly complex financial markets.
+- [A diagnostic criterion for approximate factor structure](https://arxiv.org/abs/1612.04990) - We build a simple diagnostic criterion for approximate factor structure in large cross-sectional equity datasets.
 - [Machine Learning Enhanced Multi-Factor Quantitative Trading: A Cross-Sectional Portfolio Optimization Approach with Bias Correction](https://arxiv.org/abs/2507.07107) - Rolling-window factor pipelines for Chinese A-share markets contain a subtle but costly flaw: daily price-move limits (+/-10% main-board, +/-20% STAR/ChiNext) render a fraction of closing prices non-executable, yet.
 - [$\text{Alpha}^2$: Discovering Logical Formulaic Alphas using Deep Reinforcement Learning](https://arxiv.org/abs/2406.16505) - Alphas are pivotal in providing signals for quantitative trading.
 - [AlphaPADI: Formulaic Alpha Discovery via Pool-Aware Hierarchical Discrete Diffusion](https://arxiv.org/abs/2610.04959) - Formulaic alpha discovery seeks symbolic expressions that predict cross-sectional asset returns.
@@ -626,7 +629,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (542)
+### B3. Portfolio Optimization (544)
 
 **S-tier**
 
@@ -740,6 +743,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Unbiased deep solvers for linear parametric PDEs](https://arxiv.org/abs/1810.05094) - We develop several deep learning algorithms for approximating families of parametric PDE solutions.
 - [A factor-model approach for correlation scenarios and correlation stress-testing](https://arxiv.org/abs/1807.11381) - In 2012, JPMorgan accumulated a USD~6.2 billion loss on a credit derivatives portfolio, the so-called `London Whale', partly as a consequence of de-correlations of non-perfectly correlated positions that were.
 - [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
+- [Optimal consumption and investment under transaction costs](https://arxiv.org/abs/1612.00720) - In this article we consider the Merton problem in a market with a single risky asset and transaction costs.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
@@ -1080,6 +1084,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Withdrawal Success Optimization](https://arxiv.org/abs/2311.06665) - For $n$ assets and discrete-time rebalancing, the probability to complete a given schedule of investments and withdrawals is maximized over progressively measurable portfolio weight functions.
 - [Separability vs. robustness of Orlicz spaces: financial and economic perspectives](https://arxiv.org/abs/2009.09007) - We investigate robust Orlicz spaces as a generalisation of robust $L^p$-spaces.
 - [Ordering and Inequalities for Mixtures on Risk Aggregation](https://arxiv.org/abs/2007.12338) - Aggregation sets, which represent model uncertainty due to unknown dependence, are an important object in the study of robust risk aggregation.
+- [Optimal Investment under Information Driven Contagious Distress](https://arxiv.org/abs/1612.06133) - We introduce a dynamic optimization framework to analyze optimal portfolio allocations within an information driven contagious distress model.
 - [Optimal trend following portfolios](https://arxiv.org/abs/2201.06635) - This paper derives an optimal portfolio that is based on trend-following signal.
 - [G3M Impermanent Loss Dynamics](https://arxiv.org/abs/2108.06593) - Geometric Mean Market Makers (G3M) such as Uniswap, Sushiswap or Balancer are key building blocks of the nascent Decentralised Finance system.
 - [Optimizing Expected Shortfall under an $\ell_1$ constraint -- an analytic approach](https://arxiv.org/abs/2103.04375) - Expected Shortfall (ES), the average loss above a high quantile, is the current financial regulatory market risk measure.
