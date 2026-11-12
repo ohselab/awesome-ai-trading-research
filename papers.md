@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1876** papers (S and A tier) from the live KB. Updated 2026-11-13.
+> Human-approved curation of the top **1882** papers (S and A tier) from the live KB. Updated 2026-11-13.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -596,7 +596,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (31)
+### B2. Statistical Arbitrage (32)
 
 
 - [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) - We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts.
@@ -610,6 +610,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Graph Learning for Foreign Exchange Rate Prediction and Statistical Arbitrage](https://arxiv.org/abs/2508.14784) - We propose a two-step graph learning approach for foreign exchange statistical arbitrages (FXSAs), addressing two key gaps in prior studies: the absence of graph-learning methods for foreign exchange rate prediction.
 - [A closed-form solution for optimal mean-reverting trading strategies](https://arxiv.org/abs/2003.10502) - When prices reflect all available information, they oscillate around an equilibrium level.
 - [Certified Alpha Capacity: Statistical Arbitrage When Learning Takes Time](https://arxiv.org/abs/2610.01115) - Statistical validation takes time, and alpha can decay before the evidence justifies deployment.
+- [Robust Trading of Implied Skew](https://arxiv.org/abs/1611.05518) - In this paper, we present a method for constructing a (static) portfolio of co-maturing European options whose price sign is determined by the skewness level of the associated implied volatility.
 - [Stochastic factors can matter: improving robust growth under ergodicity](https://arxiv.org/abs/2512.24906) - Drifts of asset returns are notoriously difficult to model accurately and, yet, trading strategies obtained from portfolio optimization are very sensitive to them.
 - [Amortized Neural Filtering for Calibrated Posteriors in Statistical Arbitrage](https://arxiv.org/abs/2610.25802) - Statistical arbitrage trades on an estimate of the state of a residual spread, and conventional practice discards the uncertainty of that estimate.
 - [Signature-Based Optimal Execution for Statistical Arbitrage with Path-Dependent Trading Signals](https://arxiv.org/abs/2606.31387) - We develop a signature-based framework for optimal execution in statistical arbitrage strategies with path-dependent predictive signals.
@@ -631,7 +632,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (546)
+### B3. Portfolio Optimization (549)
 
 **S-tier**
 
@@ -651,6 +652,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Distributionally robust risk evaluation with a causality constraint and structural information](https://arxiv.org/abs/2203.10571) - This work studies the distributionally robust evaluation of expected values over temporal data.
 - [Functional portfolio optimization in stochastic portfolio theory](https://arxiv.org/abs/2103.10925) - In this paper we develop a concrete and fully implementable approach to the optimization of functionally generated portfolios in stochastic portfolio theory.
 - [Large Skew-t Copula Models and Asymmetric Dependence in Intraday Equity Returns](https://arxiv.org/abs/2308.05564) - Skew-t copula models are attractive for the modeling of financial data because they allow for asymmetric and extreme tail dependence.
+- [Optimal shrinkage-based portfolio selection in high dimensions](https://arxiv.org/abs/1611.01958) - In this paper we estimate the mean-variance portfolio in the high-dimensional case using the recent results from the theory of random matrices.
 - [Dynamic Shrinkage Estimation of the High-Dimensional Minimum-Variance Portfolio](https://arxiv.org/abs/2106.02131) - In this paper, new results in random matrix theory are derived which allow us to construct a shrinkage estimator of the global minimum variance (GMV) portfolio when the shrinkage target is a random object.
 - [Robustifying Markowitz](https://arxiv.org/abs/2212.13996) - Markowitz mean-variance portfolios with sample mean and covariance as input parameters feature numerous issues in practice.
 - [Distributionally Robust End-to-End Portfolio Construction](https://arxiv.org/abs/2206.05134) - We propose an end-to-end distributionally robust system for portfolio construction that integrates the asset return prediction model with a distributionally robust portfolio optimization model.
@@ -777,6 +779,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Deep Risk Model: A Deep Learning Solution for Mining Latent Risk Factors to Improve Covariance Matrix Estimation](https://arxiv.org/abs/2107.05201) - Modeling and managing portfolio risk is perhaps the most important step to achieve growing and preserving investment performance.
 - [Robust Asymptotic Growth in Stochastic Portfolio Theory under Long-Only Constraints](https://arxiv.org/abs/2009.08533) - We consider the problem of maximizing the asymptotic growth rate of an investor under drift uncertainty in the setting of stochastic portfolio theory (SPT).
 - [Semi-Static and Sparse Variance-Optimal Hedging](https://arxiv.org/abs/1709.05519) - We consider hedging of a contingent claim by a 'semi-static' strategy composed of a dynamic position in one asset and static (buy-and-hold) positions in other assets.
+- [LQG for portfolio optimization](https://arxiv.org/abs/1611.00997) - We introduce a generic solver for dynamic portfolio allocation problems when the market exhibits return predictability, price impact and partial observability.
 - [Optimal Portfolio Choice with Cross-Impact Propagators](https://arxiv.org/abs/2403.10273) - We consider a class of optimal portfolio choice problems in continuous time where the agent's transactions create both transient cross-impact driven by a matrix-valued Volterra propagator, as well as temporary price.
 - [A Framework for Measures of Risk under Uncertainty](https://arxiv.org/abs/2110.10792) - A risk analyst assesses potential financial losses based on multiple sources of information.
 - [Hedging with Bitcoin Futures: The Effect of Liquidation Loss Aversion and Aggressive Trading](https://arxiv.org/abs/2101.01261) - We consider the hedging problem where a futures position can be automatically liquidated by the exchange without notice.
@@ -1132,6 +1135,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning Risk Preferences from Investment Portfolios Using Inverse Optimization](https://arxiv.org/abs/2010.01687) - The fundamental principle in Modern Portfolio Theory (MPT) is based on the quantification of the portfolio's risk related to performance.
 - [Relative utility bounds for empirically optimal portfolios](https://arxiv.org/abs/2006.05204) - We consider a single-period portfolio selection problem for an investor, maximizing the expected ratio of the portfolio utility and the utility of a best asset taken in hindsight.
 - [Wealth Effect on Portfolio Allocation in Incomplete Markets](https://arxiv.org/abs/2004.10096) - We develop a novel five-component decomposition of optimal dynamic portfolio choice, which reveals the simultaneous impacts from market incompleteness and wealth-dependent utilities.
+- [Cover's universal portfolio, stochastic portfolio theory and the numeraire portfolio](https://arxiv.org/abs/1611.09631) - Cover's celebrated theorem states that the long run yield of a properly chosen "universal" portfolio is as good as the long run yield of the best retrospectively chosen constant rebalanced portfolio.
 - [Topological Risk Parity](https://arxiv.org/abs/2604.16773) - We develop \emph{Topological Risk Parity} (TRP), a tree-based portfolio construction approach intended for long/short, market neutral, factor-aware portfolios.
 - [Beyond Picking Winners: Correlation-Driven Tail Risk in Venture Capital Portfolio Construction](https://arxiv.org/abs/2604.23087) - We propose a Gaussian-copula-based framework that learns deal-level dependence directly from observed joint success frequencies across founder, geography, and market attributes.
 - [Dynamic Tracking Error and the Total Portfolio Approach](https://arxiv.org/abs/2603.03213) - The Total Portfolio Approach and Strategic Asset Allocation are widely viewed as competing frameworks for institutional portfolio management.
@@ -1185,7 +1189,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (387)
+### B4. Financial Econometrics (389)
 
 **S-tier**
 
@@ -1452,6 +1456,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Efficient option pricing in the rough Heston model using weak simulation schemes](https://arxiv.org/abs/2310.04146) - We provide an efficient and accurate simulation scheme for the rough Heston model in the standard ($H>0$) as well as the hyper-rough regime ($H > -1/2$).
 - [iCOS: Option-Implied COS Method](https://arxiv.org/abs/2309.00943) - This paper proposes the option-implied Fourier-cosine method, iCOS, for non-parametric estimation of risk-neutral densities, option prices, and option sensitivities.
 - [Asymmetric excitation of left- and right-tail extreme events probed using a Hawkes model: application to financial returns](https://arxiv.org/abs/2011.12291) - We construct a two-tailed peak-over-threshold Hawkes model that captures asymmetric self- and cross-excitation in and between left- and right-tail extreme values within a time series.
+- [Random matrix approach to estimation of high-dimensional factor models](https://arxiv.org/abs/1611.05571) - In dealing with high-dimensional data sets, factor models are often useful for dimension reduction.
 - [Sparse Asymptotic PCA: Identifying Sparse Latent Factors Across Time Horizon in High-Dimensional Time Series](https://arxiv.org/abs/2407.09738) - This paper introduces a novel sparse latent factor modeling framework using sparse asymptotic Principal Component Analysis (APCA) to analyze the co-movements of high-dimensional panel data over time.
 - [The Quadratic Local Variance Gamma Model: an arbitrage-free interpolation of class C3 for option prices](https://arxiv.org/abs/2305.13791) - This paper generalizes the local variance gamma model of Carr and Nadtochiy, to a piecewise quadratic local variance function.
 - [The Zumbach effect under rough Heston](https://arxiv.org/abs/1809.02098) - Previous literature has identified an effect, dubbed the Zumbach effect, that is nonzero empirically but conjectured to be zero in any conventional stochastic volatility model.
@@ -1500,6 +1505,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Transfer Learning Across Fixed-Income Product Classes](https://arxiv.org/abs/2505.07676) - We propose a framework for transfer learning of discount curves across different fixed-income product classes.
 - [Short Selling with Margin Risk and Recall Risk](https://arxiv.org/abs/1903.11804) - Short sales are regarded as negative purchases in textbook asset pricing theory.
 - [On smile properties of volatility derivatives and exotic products: understanding the VIX skew](https://arxiv.org/abs/1808.03610) - We develop a method to study the implied volatility for exotic options and volatility derivatives with European payoffs such as VIX options.
+- [Multinomial VaR Backtests: A simple implicit approach to backtesting expected shortfall](https://arxiv.org/abs/1611.04851) - Under the Fundamental Review of the Trading Book (FRTB) capital charges for the trading book are based on the coherent expected shortfall (ES) risk measure, which show greater sensitivity to tail risk.
 - [INEUS: Iterative Neural Solver for High-Dimensional PIDEs](https://arxiv.org/abs/2605.06281) - In this paper, we introduce INEUS, a meshfree iterative neural solver for partial integro-differential equations (PIDEs).
 - [Differential Machine Learning for 0DTE Options with Stochastic Volatility and Jumps](https://arxiv.org/abs/2603.07600) - We present a differential machine learning method for zero-days-to-expiry (0DTE) options under a stochastic-volatility jump-diffusion model.
 - [Proof-Carrying No-Arbitrage Surfaces: Constructive PCA-Smolyak Meets Chain-Consistent Diffusion with c-EMOT Certificates](https://arxiv.org/abs/2511.09175) - We study the construction of SPX--VIX (multi\textendash product) option surfaces that are simultaneously free of static arbitrage and dynamically chain\textendash consistent across maturities.
