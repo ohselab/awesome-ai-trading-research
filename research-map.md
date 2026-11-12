@@ -48,7 +48,7 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 6. **distributionally robust optimization · optimal transport · wasserstein distance**
 7. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
 8. **electricity price forecasting · online learning · probabilistic forecasting**
-9. **market efficiency · long memory · long range dependence**
+9. **market efficiency · long memory · stochastic portfolio theory**
 10. **dependence structure · correlation · universal approximation**
 11. **linear programming · stochastic dominance · stochastic dominance**
 12. **defined contribution pension · dynamic asset allocation · mortality risk**
