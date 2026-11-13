@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1885** papers (S and A tier) from the live KB. Updated 2026-11-14.
+> Human-approved curation of the top **1887** papers (S and A tier) from the live KB. Updated 2026-11-14.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -516,7 +516,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (73)
+### B1. Factor Investing (74)
 
 **S-tier**
 
@@ -577,6 +577,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Network Momentum across Asset Classes](https://arxiv.org/abs/2308.11294) - We investigate the concept of network momentum, a novel trading signal derived from momentum spillover across assets.
 - [ESG as Priced Crash Insurance: State-Dependent Tail Risk and Deconfounding Evidence](https://arxiv.org/abs/2605.04479) - This research establishes ESG as a state dependent insurance mechanism against equity crashes by addressing the decoupling of unconditional alpha from tail risk resilience.
 - [From Search to Research: Exploring Search Scaling in Autonomous Quantitative Factor Mining](https://arxiv.org/abs/2609.35559) - Inference scaling has been shown to improve large language model (LLM) performance, and this principle naturally extends to autonomous LLM agents through increased search budgets, which we refer to as *search scaling*.
+- [Global Seasonality Factor Investing](https://arxiv.org/abs/2611.15657) - We study seasonality as a factor for predicting risk-adjusted returns across global futures markets.
 - [High-Dimensional Estimation, Basis Assets, and the Adaptive Multi-Factor Model](https://arxiv.org/abs/1804.08472) - The paper proposes a new algorithm for the high-dimensional financial data -- the Groupwise Interpretable Basis Selection (GIBS) algorithm, to estimate a new Adaptive Multi-Factor (AMF) asset pricing model, implied.
 - [Any Axes Are Allowed: A Characteristic-Axis Integral Diagnosis of Factor Models](https://arxiv.org/abs/2607.05091) - This paper extends the cap-axis integral diagnostic to general characteristic axes and measures factor-model pricing errors as bridge-alpha curves.
 - [Turnover-Adjusted Information Ratio](https://arxiv.org/abs/2105.10306) - In this paper, we study the behavior of information ratio (IR) as determined by the fundamental law of active investment management.
@@ -1634,7 +1635,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
 
-### C2. Reinforcement Learning Portfolio Management (106)
+### C2. Reinforcement Learning Portfolio Management (107)
 
 
 - [Distributional Model Equivalence for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2307.01708) - We consider the problem of learning models for risk-sensitive reinforcement learning.
@@ -1720,6 +1721,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Tail-Safe Hedging: Explainable Risk-Sensitive Reinforcement Learning with a White-Box CBF--QP Safety Layer in Arbitrage-Free Markets](https://arxiv.org/abs/2510.04555) - We introduce Tail-Safe, a deployability-oriented framework for derivatives hedging that unifies distributional, risk-sensitive reinforcement learning with a white-box control-barrier-function (CBF) quadratic-program.
 - [Regret Bounds for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2210.05650) - In safety-critical applications of reinforcement learning such as healthcare and robotics, it is often desirable to optimize risk-sensitive objectives that account for tail outcomes rather than expected reward.
 - [Risk-Sensitive Markov Decision Processes with Long-Run CVaR Criterion](https://arxiv.org/abs/2210.08740) - CVaR (Conditional Value at Risk) is a risk metric widely used in finance.
+- [Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach](https://arxiv.org/abs/2611.14699) - Reinforcement-learning portfolio policies can optimize allocations from prices, covariances, and prior positions, yet they lack a calibrated, replayable mechanism for certifying that a proposed allocation respects a.
 - [On the Convergence and Optimality of Policy Gradient for Markov Coherent Risk](https://arxiv.org/abs/2103.02827) - In order to model risk aversion in reinforcement learning, an emerging line of research adapts familiar algorithms to optimize coherent risk functionals, a class that includes conditional value-at-risk (CVaR).
 - [Decomposable Reward Modeling and Realistic Environment Design for Reinforcement Learning-Based Forex Trading](https://arxiv.org/abs/2604.00031) - Applying reinforcement learning (RL) to foreign exchange (Forex) trading remains challenging because realistic environments, well-defined reward functions, and expressive action spaces must be satisfied.
 - [Natural-gas storage modelling by deep reinforcement learning](https://arxiv.org/abs/2511.02646) - We introduce GasRL, a simulator that couples a calibrated representation of the natural gas market with a model of storage-operator policies trained with deep reinforcement learning (RL).
