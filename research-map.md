@@ -1,6 +1,6 @@
 # Research Map
 
-> Current-state landscape from the live KB (12495 relevant papers). Updated 2026-11-13.
+> Current-state landscape from the live KB (12495 relevant papers). Updated 2026-11-14.
 
 ## Domain Landscape
 
