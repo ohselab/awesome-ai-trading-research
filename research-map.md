@@ -50,5 +50,5 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 8. **electricity price forecasting · online learning · probabilistic forecasting**
 9. **market efficiency · long memory · multifractality**
 10. **dependence structure · correlation · universal approximation**
-11. **linear programming · stochastic dominance · stochastic dominance**
+11. **linear programming · stochastic dominance · second order stochastic dominance**
 12. **defined contribution pension · mortality risk · longevity risk**
