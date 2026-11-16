@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1916** papers (S and A tier) from the live KB. Updated 2026-11-17.
+> Human-approved curation of the top **1920** papers (S and A tier) from the live KB. Updated 2026-11-17.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -252,7 +252,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (259)
+### A4. Market Microstructure (260)
 
 **S-tier**
 
@@ -440,6 +440,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Online Learning of Order Flow and Market Impact with Bayesian Change-Point Detection Methods](https://arxiv.org/abs/2307.02375) - Financial order flow exhibits a remarkable level of persistence, wherein buy (sell) trades are often followed by subsequent buy (sell) trades over extended periods.
 - [Measuring price impact and information content of trades in a time-varying setting](https://arxiv.org/abs/2212.12687) - We propose a non-linear observation-driven version of the Hasbrouck (1991) model for dynamically estimating trades' market impact and information content.
 - [On the skew and curvature of implied and local volatilities](https://arxiv.org/abs/2205.11185) - In this paper, we study the relationship between the short-end of the local and the implied volatility surfaces.
+- [Generalized Optimal Liquidation Problems Across Multiple Trading Venues](https://arxiv.org/abs/1607.04553) - In this paper, we generalize the Almgren-Chriss's market impact model to a more realistic and flexible framework and employ it to derive and analyze some aspects of optimal liquidation problem in a security market.
 - [Fill Probabilities in a Limit Order Book with State-Dependent Stochastic Order Flows](https://arxiv.org/abs/2403.02572) - This paper studies the fill probabilities of limit orders placed at different price levels in a limit order book.
 - [Learning Not to Spoof](https://arxiv.org/abs/2306.06087) - As intelligent trading agents based on reinforcement learning (RL) gain prevalence, it becomes more important to ensure that RL agents obey laws, regulations, and human behavioral expectations.
 - [Entropy-Regularized Certainty-Equivalent Bellman Policies for Risk-Sensitive Market Making](https://arxiv.org/abs/2605.24878) - We study a finite-inventory risk-sensitive market making problem in which a dealer controls bid and ask quotes, faces Brownian midprice risk, and receives liquidity-taking orders through point processes with.
@@ -522,7 +523,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (73)
+### B1. Factor Investing (74)
 
 **S-tier**
 
@@ -531,6 +532,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 **A-tier**
 
 - [Deep Learning in Asset Pricing](https://arxiv.org/abs/1904.00745) - We use deep neural networks to estimate an asset pricing model for individual stock returns that takes advantage of the vast amount of conditioning information, while keeping a fully flexible form and accounting for.
+- [Statistical Industry Classification](https://arxiv.org/abs/1607.04883) - We give complete algorithms and source code for constructing (multilevel) statistical industry classifications, including methods for fixing the number of clusters at each level (and the number of levels).
 - [Deep Partial Least Squares for Empirical Asset Pricing](https://arxiv.org/abs/2206.10014) - We use deep partial least squares (DPLS) to estimate an asset pricing model for individual stock returns that exploits conditioning information in a flexible and dynamic way while attributing excess returns to a.
 - [AlphaEval: A Comprehensive and Efficient Evaluation Framework for Formula Alpha Mining](https://arxiv.org/abs/2508.13174) - Formula alpha mining, which generates predictive signals from financial data, is critical for quantitative investment.
 - [Agentic Empirical Asset Pricing: Methodological Foundations](https://arxiv.org/abs/2609.00731) - Recent advances in LLM agents enable a new paradigm for asset pricing, which we call Agentic Empirical Asset Pricing (AEAP): systems that autonomously conduct the scientific discovery process itself.
@@ -1207,7 +1209,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (401)
+### B4. Financial Econometrics (403)
 
 **S-tier**
 
@@ -1380,6 +1382,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Skewness in Stochastic Volatility Models: A Penalized Prior Approach](https://arxiv.org/abs/2508.10778) - Financial time series often exhibit skewness and heavy tails, making it essential to use models that incorporate these characteristics to ensure greater reliability in the results.
 - [SABR-Informed Multitask Gaussian Process: A Synthetic-to-Real Framework for Implied Volatility Surface Construction](https://arxiv.org/abs/2506.22888) - This study introduces a SABR-informed multitask Gaussian process for constructing implied volatility surfaces from sparse option quotes.
 - [From (Martingale) Schrodinger bridges to a new class of Stochastic Volatility Models](https://arxiv.org/abs/1904.04554) - Following closely the construction of the Schrodinger bridge, we build a new class of Stochastic Volatility Models exactly calibrated to market instruments such as for example Vanillas, options on realized variance.
+- [Deep Learning for Mortgage Risk](https://arxiv.org/abs/1607.02470) - We develop a deep learning model of multi-period mortgage risk and use it to analyze an unprecedented dataset of origination and monthly performance records for over 120 million mortgages originated across the US.
 - [Here, there and everywhere: state-dependent time-inconsistent stochastic control](https://arxiv.org/abs/2603.22022) - This paper addresses the challenge of time-inconsistent stochastic control within a continuous-time framework.
 - [Joint Estimation of Conditional Mean and Covariance for Unbalanced Panels](https://arxiv.org/abs/2410.21858) - We develop a nonparametric, kernel-based joint estimator for conditional mean and covariance matrices in large and unbalanced panels.
 - [Short-time asymptotics for non self-similar stochastic volatility models](https://arxiv.org/abs/2204.10103) - We provide a short-time large deviation principle (LDP) for stochastic volatility models, where the volatility is expressed as a function of a Volterra process.
@@ -1391,6 +1394,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Kernel Estimation of Spot Volatility of Stochastic Differential Equations](https://arxiv.org/abs/1612.04507) - Kernel Estimation is one of the most widely used estimation methods in non-parametric Statistics, having a wide-range of applications, including spot volatility estimation of stochastic processes.
 - [Same Returns, Different Risks: How Cryptocurrency Markets Process Infrastructure vs Regulatory Shocks](https://arxiv.org/abs/2602.07046) - We investigate whether cryptocurrency markets differentiate between infrastructure failures and regulatory enforcement at the return level, complementing a companion conditional variance analysis that finds 5.7 times.
 - [Deep calibration of rough stochastic volatility models](https://arxiv.org/abs/1810.03399) - Sparked by Alòs, León, and Vives (2007); Fukasawa (2011, 2017); Gatheral, Jaisson, and Rosenbaum (2018), so-called rough stochastic volatility models such as the rough Bergomi model by Bayer, Friz, and Gatheral.
+- [Asymmetric volatility connectedness on forex markets](https://arxiv.org/abs/1607.08214) - We show how bad and good volatility propagate through forex markets, i.e., we provide evidence for asymmetric volatility connectedness on forex markets.
 - [Fast, Reliable, and Error-Bounded Option Pricing with Pretrained Neural Networks: A GJR--GARCH Study](https://arxiv.org/abs/2606.15502) - Many models in quantitative finance have no closed-form option prices and rely on slow, noisy Monte Carlo simulation; neural surrogates restore speed but offer no error guarantees.
 - [Proof of non-convergence of the short-maturity expansion for the SABR model](https://arxiv.org/abs/2107.12439) - We study the convergence properties of the short maturity expansion of option prices in the uncorrelated log-normal ($β=1$) SABR model.
 - [An Equilibrium Model for the Cross-Section of Liquidity Premia](https://arxiv.org/abs/2011.13625) - We study a risk-sharing economy where an arbitrary number of heterogenous agents trades an arbitrary number of risky assets subject to quadratic transaction costs.
