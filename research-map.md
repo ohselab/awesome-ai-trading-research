@@ -45,10 +45,10 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 3. **large language model · machine learning · transformer**
 4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · network analysis**
-6. **mean reversion · factor model · ornstein uhlenbeck process**
-7. **optimal transport · distributionally robust optimization · wasserstein distance**
+6. **mean reversion · ornstein uhlenbeck process · statistical arbitrage**
+7. **factor model · random matrix theory · nonstationarity**
 8. **electricity price forecasting · online learning · probabilistic forecasting**
-9. **market efficiency · long memory · multifractality**
-10. **dependence structure · correlation · universal approximation**
-11. **linear programming · stochastic dominance · second order stochastic dominance**
-12. **defined contribution pension · mortality risk · longevity risk**
+9. **optimal transport · distributionally robust optimization · wasserstein distance**
+10. **market efficiency · long memory · stochastic portfolio theory**
+11. **dependence structure · correlation · universal approximation**
+12. **linear programming · stochastic dominance · second order stochastic dominance**
