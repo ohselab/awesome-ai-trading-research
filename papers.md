@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1927** papers (S and A tier) from the live KB. Updated 2026-11-18.
+> Human-approved curation of the top **1931** papers (S and A tier) from the live KB. Updated 2026-11-18.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -642,7 +642,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (562)
+### B3. Portfolio Optimization (564)
 
 **S-tier**
 
@@ -760,6 +760,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
+- [Multi-Period Portfolio Optimization: Translation of Autocorrelation Risk to Excess Variance](https://arxiv.org/abs/1606.06578) - Growth-optimal portfolios are guaranteed to accumulate higher wealth than any other investment strategy in the long run.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
 - [Risk, utility and sensitivity to large losses](https://arxiv.org/abs/2405.12154) - Risk and utility functionals are fundamental building blocks in economics and finance.
 - [Sparse Portfolio Selection via Topological Data Analysis based Clustering](https://arxiv.org/abs/2401.16920) - This paper uses topological data analysis (TDA) tools and introduces a data-driven clustering-based stock selection strategy tailored for sparse portfolio construction.
@@ -1010,6 +1011,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Mean Field Portfolio Games](https://arxiv.org/abs/2106.06185) - We study mean field portfolio games with random market parameters, where each player is concerned with not only her own wealth but also relative performance to her competitors.
 - [Bayesian optimal investment and reinsurance with dependent financial and insurance risks](https://arxiv.org/abs/2103.05777) - Major events like natural catastrophes or the COVID-19 crisis have impact both on the financial market and on claim arrival intensities and claim sizes of insurers.
 - [A game theoretical approach to homothetic robust forward investment performance processes in stochastic factor models](https://arxiv.org/abs/2005.10660) - This paper studies an optimal forward investment problem in an incomplete market with model uncertainty, in which the underlying stocks depend on the correlated stochastic factors.
+- [Model-free portfolio theory and its functional master formula](https://arxiv.org/abs/1606.03325) - We use pathwise Itô calculus to prove two strictly pathwise versions of the master formula in Fernholz' stochastic portfolio theory.
 - [Squeezed Covariance Matrix Estimation: Analytic Eigenvalue Control](https://arxiv.org/abs/2512.23021) - We revisit Gerber's Informational Quality (IQ) framework, a data-driven approach for constructing correlation matrices from co-movement evidence, and address two obstacles that limit its use in portfolio.
 - [Valuing American options and Flexible Forwards contracts in time-dependent models](https://arxiv.org/abs/2606.27335) - A flexible forward (FF) is a customized FX hedging instrument that guarantees a fixed exchange rate while letting the holder choose the delivery date within a pre-agreed window.
 - [Multi-period Mean-Buffered Probability of Exceedance in Defined Contribution Portfolio Optimization](https://arxiv.org/abs/2505.22121) - We investigate multi-period mean-risk portfolio optimization for long-horizon Defined Contribution plans, focusing on buffered Probability of Exceedance (bPoE), a more intuitive, dollar-based alternative to.
@@ -1212,7 +1214,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (405)
+### B4. Financial Econometrics (406)
 
 **S-tier**
 
@@ -1326,6 +1328,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Lead-lag detection and network clustering for multivariate time series with an application to the US equity market](https://arxiv.org/abs/2201.08283) - In multivariate time series systems, it has been observed that certain groups of variables partially lead the evolution of the system, while other variables follow this evolution with a time delay; the result is a.
 - [Distributional Modeling and Forecasting of Natural Gas Prices](https://arxiv.org/abs/2010.06227) - We examine the problem of modeling and forecasting European Day-Ahead and Month-Ahead natural gas prices.
 - [Principal component error in high-dimensional factor models](https://arxiv.org/abs/2609.20550) - In a statistical factor model, principal components (or eigenvectors) of a sample covariance matrix serve as estimates of {\it principal directions}, the true drivers of co-movement of a collection of observed variables.
+- [Exact Smooth Term-Structure Estimation](https://arxiv.org/abs/1606.03899) - We present a non-parametric method to estimate the discount curve from market quotes based on the Moore-Penrose pseudoinverse.
 - [tsbootstrap: Distribution-Free Uncertainty Quantification and Conformal Prediction for Time Series](https://arxiv.org/abs/2607.06690) - Finance, sensing, and demand streams violate the exchangeability that IID conformal prediction and the IID bootstrap assume, and existing libraries implement either a general resampling engine or conformal.
 - [Model Risk via Signature-Induced Optimal Transport](https://arxiv.org/abs/2607.20343) - We propose a signature-induced, optimal transport framework for path-space model risk, in which ambiguity between stochastic path laws is factorized through optimal transport costs on signature coordinates under a.
 - [Long-Horizon Forecasting of Complete Financial Statements with Forma](https://arxiv.org/abs/2608.11327) - Specialist training beats generalist scale when forecasting financial statements.
@@ -1670,7 +1673,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
 
-### C2. Reinforcement Learning Portfolio Management (107)
+### C2. Reinforcement Learning Portfolio Management (108)
 
 
 - [Distributional Model Equivalence for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2307.01708) - We consider the problem of learning models for risk-sensitive reinforcement learning.
@@ -1734,6 +1737,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [FinRL-Meta: A Universe of Near-Real Market Environments for Data-Driven Deep Reinforcement Learning in Quantitative Finance](https://arxiv.org/abs/2112.06753) - Deep reinforcement learning (DRL) has shown huge potentials in building financial market simulators recently.
 - [Autonomous AI Agents for Option Hedging: Enhancing Financial Stability through Shortfall Aware Reinforcement Learning](https://arxiv.org/abs/2603.06587) - The deployment of autonomous AI agents in derivatives markets has widened a practical gap between static model calibration and realized hedging outcomes.
 - [FinRL-Podracer: High Performance and Scalable Deep Reinforcement Learning for Quantitative Finance](https://arxiv.org/abs/2111.05188) - Machine learning techniques are playing more and more important roles in finance market investment.
+- [Safe and Efficient Off-Policy Reinforcement Learning](https://arxiv.org/abs/1606.02647) - In this work, we take a fresh look at some old and new algorithms for off-policy, return-based reinforcement learning.
 - [Insights on Time-consistent Deep Hedging under Elicitable Dynamic Risk Measures](https://arxiv.org/abs/2609.02014) - We study deep hedging in the context of dynamics risk measures, where sequential decisions are time-consistent.
 - [Model-based gym environments for limit order book trading](https://arxiv.org/abs/2209.07823) - Within the mathematical finance literature there is a rich catalogue of mathematical models for studying algorithmic trading problems -- such as market-making and optimal execution -- in limit order books.
 - [RASR: Risk-Averse Soft-Robust MDPs with EVaR and Entropic Risk](https://arxiv.org/abs/2209.04067) - Prior work on safe Reinforcement Learning (RL) has studied risk-aversion to randomness in dynamics (aleatory) and to model uncertainty (epistemic) in isolation.
