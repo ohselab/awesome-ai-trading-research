@@ -1,20 +1,20 @@
 # Research Map
 
-> Current-state landscape from the live KB (12767 relevant papers). Updated 2026-11-19.
+> Current-state landscape from the live KB (12815 relevant papers). Updated 2026-11-19.
 
 ## Domain Landscape
 
 | Sub-domain | Papers | Avg score | Top paper |
 |---|---|---|---|
-| A1 Technical Analysis | 79 | 47.1 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
-| A2 Algorithmic Trading | 1071 | 53.9 | [Does a Trading Policy Need to Know What It Tra](https://arxiv.org/abs/2611.08701) (83.8/S) |
-| A3 High-Frequency Trading (HFT) | 131 | 57.2 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
-| A4 Market Microstructure | 1601 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
+| A1 Technical Analysis | 81 | 47.2 | [Enhancing Time Series Momentum Strategies Usin](https://arxiv.org/abs/1904.04912) (66.5/A) |
+| A2 Algorithmic Trading | 1076 | 53.9 | [Does a Trading Policy Need to Know What It Tra](https://arxiv.org/abs/2611.08701) (83.8/S) |
+| A3 High-Frequency Trading (HFT) | 133 | 57.3 | [Packets, Transactions and Queues: Design Princ](https://arxiv.org/abs/2609.32848) (83.7/S) |
+| A4 Market Microstructure | 1602 | 55.4 | [Depositing More Should Not Earn Less: Supplier](https://arxiv.org/abs/2610.36899) (81.8/S) |
 | B1 Factor Investing | 351 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
 | B2 Statistical Arbitrage | 145 | 57.5 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
-| B3 Portfolio Optimization | 2934 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 3218 | 53.5 | [A Joint Quantile and Expected Shortfall Regres](https://arxiv.org/abs/1704.02213) (81.1/S) |
-| C1 Deep Learning Price Prediction | 1025 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
+| B3 Portfolio Optimization | 2955 | 56.7 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
+| B4 Financial Econometrics | 3234 | 53.5 | [A Joint Quantile and Expected Shortfall Regres](https://arxiv.org/abs/1704.02213) (81.1/S) |
+| C1 Deep Learning Price Prediction | 1026 | 47.3 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 730 | 55.1 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
 | C3 NLP / Sentiment Analysis | 771 | 52.4 | [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) (76.2/A) |
 | C4 LLM-based Trading Agents | 538 | 55.6 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
@@ -22,19 +22,19 @@
 
 ## Key Methods
 
-large language model (561), reinforcement learning (501), deep learning (317), machine learning (273), neural network (249), stochastic control (229), portfolio optimization (146), deep reinforcement learning (142), mean-variance optimization (131), transformer (125), stochastic volatility model (111), heston model (102), dynamic programming (97), hawkes process (97), black-scholes model (95)
+large language model (561), reinforcement learning (501), deep learning (318), machine learning (273), neural network (249), stochastic control (230), portfolio optimization (146), deep reinforcement learning (142), mean-variance optimization (132), transformer (125), stochastic volatility model (111), heston model (104), dynamic programming (97), hawkes process (97), black-scholes model (96)
 
 ## Key Concepts
 
-option pricing (332), portfolio optimization (308), limit order book (197), stochastic volatility (183), transaction costs (164), risk management (127), market impact (127), hedging (124), market making (113), rough volatility (108), systemic risk (105), liquidity provision (105), price impact (105), mean reversion (98), risk aversion (96)
+option pricing (335), portfolio optimization (311), limit order book (198), stochastic volatility (185), transaction costs (165), market impact (128), risk management (127), hedging (127), market making (114), rough volatility (108), systemic risk (105), liquidity provision (105), price impact (105), mean reversion (99), risk aversion (96)
 
 ## Asset Classes
 
-none (3627), equity (1907), multi (1384), options (929), crypto (669), commodity (278), bond (259), fx (104), futures (100), etf (37)
+none (3647), equity (1914), multi (1388), options (933), crypto (669), commodity (278), bond (260), fx (104), futures (101), etf (37)
 
 ## Task Types
 
-analysis (3808), portfolio (1640), prediction (1348), risk (1092), other (468), execution (273), generation (206), market_making (188), arbitrage (161), sentiment (110)
+analysis (3826), portfolio (1647), prediction (1352), risk (1097), other (468), execution (275), generation (206), market_making (189), arbitrage (161), sentiment (110)
 
 ## Research Themes (graph communities)
 

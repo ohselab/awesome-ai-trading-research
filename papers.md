@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1937** papers (S and A tier) from the live KB. Updated 2026-11-19.
+> Human-approved curation of the top **1941** papers (S and A tier) from the live KB. Updated 2026-11-19.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -12,7 +12,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (188)
+### A2. Algorithmic Trading (189)
 
 **S-tier**
 
@@ -167,6 +167,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Trading Electrons: Predicting DART Spread Spikes in ISO Electricity Markets](https://arxiv.org/abs/2601.05085) - We study the problem of forecasting and optimally trading day-ahead versus real-time (DART) price spreads in U.S.
 - [Neural variance reduction for stochastic differential equations](https://arxiv.org/abs/2209.12885) - Variance reduction techniques are of crucial importance for the efficiency of Monte Carlo simulations in finance applications.
 - [AlphaEvolve: A Learning Framework to Discover Novel Alphas in Quantitative Investment](https://arxiv.org/abs/2103.16196) - Alphas are stock prediction models capturing trading signals in a stock market.
+- [Optimality of VWAP Execution Strategies under General Shaped Market Impact Functions](https://arxiv.org/abs/1605.03683) - In this short note, we study an optimization problem of expected implementation shortfall (IS) cost under general shaped market impact functions.
 - [Perpetual Demand Lending Pools](https://arxiv.org/abs/2502.06028) - Decentralized perpetuals protocols have collectively reached billions of dollars of daily trading volume, yet are still not serious competitors on the basis of trading volume with centralized venues such as Binance.
 - [Crypto Inverse-Power Options and Fractional Stochastic Volatility](https://arxiv.org/abs/2403.16006) - Recent empirical evidence has highlighted the crucial role of jumps in both price and volatility within the cryptocurrency market.
 - [Tradable Itô Signatures: A Model-Free, Interpretable Framework for Dynamic Hedging](https://arxiv.org/abs/2608.18120) - We propose an interpretable machine-learning framework for dynamic hedging using the Itô signature transform, which turns asset-price paths into a set of linear features that universally represent nonlinear functions.
@@ -208,7 +209,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [From Alpha to Execution: Trading Horizons, Regimes, and Schedules under Concave Impact and Hurst Scaling](https://arxiv.org/abs/2610.23749) - Classical execution models assume linear impact, diffusive prices, and an exogenous horizon.
 - [Optimal trading using signals](https://arxiv.org/abs/1811.03718) - In this paper we propose a mathematical framework to address the uncertainty emergingwhen the designer of a trading algorithm uses a threshold on a signal as a control.
 
-### A3. High-Frequency Trading (HFT) (37)
+### A3. High-Frequency Trading (HFT) (38)
 
 **S-tier**
 
@@ -240,6 +241,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asymptotic Expansions for High-Frequency Option Data](https://arxiv.org/abs/2304.12450) - We derive a nonparametric higher-order asymptotic expansion for small-time changes of conditional characteristic functions of Itô semimartingale increments.
 - [Deep Learning for Digital Asset Limit Order Books](https://arxiv.org/abs/2010.01241) - This paper shows that temporal CNNs accurately predict bitcoin spot price movements from limit order book data.
 - [Adaptive trading strategies across liquidity pools](https://arxiv.org/abs/2008.07807) - In this article, we provide a flexible framework for optimal trading in an asset listed on different venues.
+- [Optimal market making](https://arxiv.org/abs/1605.01862) - Market makers provide liquidity to other market participants: they propose prices at which they stand ready to buy and sell a wide variety of assets.
 - [Forecasting duration in high-frequency financial data using a self-exciting flexible residual point process](https://arxiv.org/abs/2604.00346) - This paper presents a method for forecasting limit order book durations using a self-exciting flexible residual point process.
 - [NAPLES;Mining the lead-lag Relationship from Non-synchronous and High-frequency Data](https://arxiv.org/abs/2002.00724) - In time-series analysis, the term "lead-lag effect" is used to describe a delayed effect on a given time series caused by another time series.
 - [Optimal Execution with Quadratic Variation Inventories](https://arxiv.org/abs/2104.14615) - The first half of the paper is devoted to description and implementation of statistical tests arguing for the presence of a Brownian component in the inventories and wealth processes of individual traders.
@@ -645,7 +647,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (566)
+### B3. Portfolio Optimization (567)
 
 **S-tier**
 
@@ -953,6 +955,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Multi-Period Portfolio Optimization using Model Predictive Control with Mean-Variance and Risk Parity Frameworks](https://arxiv.org/abs/2103.10813) - We employ model predictive control for a multi-period portfolio optimization problem.
 - [Long-time trajectorial large deviations for affine stochastic volatility models and application to variance reduction for option pricing](https://arxiv.org/abs/1809.06153) - This work extends the variance reduction method for the pricing of possibly path-dependent derivatives, which was developed in (Genin and Tankov, 2016) for exponential Lévy models, to affine stochastic volatility.
 - [Finite-horizon Optimal Consumption and Investment with Costly Income Adjustment](https://arxiv.org/abs/2611.03076) - We study optimal consumption and investment for an investor who receives labor income until a fixed retirement date, can raise the income rate irreversibly at a constant price per unit of income flow, and cannot.
+- [Hedging with Small Uncertainty Aversion](https://arxiv.org/abs/1605.06429) - We study the pricing and hedging of derivative securities with uncertainty about the volatility of the underlying asset.
 - [Black-Litterman, Bayesian Shrinkage, and Factor Models in Portfolio Selection: You Can Have It All](https://arxiv.org/abs/2308.09264) - Mean-variance analysis is widely used in portfolio management to identify the best portfolio that makes an optimal trade-off between expected return and volatility.
 - [Internal multi-portfolio rebalancing processes: Linking resource allocation models and biproportional matrix techniques to portfolio management](https://arxiv.org/abs/2201.06183) - This paper describes multi-portfolio `internal' rebalancing processes used in the finance industry.
 - [Mean Field Game of Optimal Relative Investment with Jump Risk](https://arxiv.org/abs/2108.00799) - This paper studies the n-player game and the mean field game under the CRRA relative performance on terminal wealth, in which the interaction occurs by peer competition.
@@ -1219,7 +1222,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (406)
+### B4. Financial Econometrics (407)
 
 **S-tier**
 
@@ -1425,6 +1428,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Low-rank and graphon limits for dynamic threshold distress contagion in heterogeneous financial networks](https://arxiv.org/abs/2608.04529) - We study a deterministic contagion model for a large population of financial institutions connected by a weighted directed exposure matrix.
 - [150 Years of Return Predictability Around the World: A Holistic View](https://arxiv.org/abs/2209.00121) - Using new annual data of 16 developed countries across bond, equity, and housing markets, I study the return predictability using the payout-price ratios, i.e., coupon price, dividend price, and rent price.
 - [Geometrically Convergent Simulation of the Extrema of Lévy Processes](https://arxiv.org/abs/1810.11039) - We develop a novel approximate simulation algorithm for the joint law of the position, the running supremum and the time of the supremum of a general Lévy process at an arbitrary finite time.
+- [The Jacobi Stochastic Volatility Model](https://arxiv.org/abs/1605.07099) - We introduce a novel stochastic volatility model where the squared volatility of the asset return follows a Jacobi process.
 - [First-passage horizons in horizontal visibility graphs: a rank-invariant estimator of path roughness for rough volatility models](https://arxiv.org/abs/2512.02352) - Horizontal visibility graphs (HVGs) encode the ordinal structure of time series and provide graph-local summaries of path topology.
 - [Financial Information Theory](https://arxiv.org/abs/2511.16339) - This paper introduces a comprehensive framework for Financial Information Theory by applying information-theoretic concepts such as entropy, Kullback-Leibler divergence, mutual information, normalized mutual.
 - [Behavioral Machine Learning? Regularization and Forecast Bias](https://arxiv.org/abs/2303.16158) - Standard forecast efficiency tests interpret violations as evidence of behavioral bias.
