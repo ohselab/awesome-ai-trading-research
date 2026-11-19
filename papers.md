@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1941** papers (S and A tier) from the live KB. Updated 2026-11-20.
+> Human-approved curation of the top **1942** papers (S and A tier) from the live KB. Updated 2026-11-20.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -1640,7 +1640,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## C. AI/ML Trading
 
-### C1. Deep Learning Price Prediction (38)
+### C1. Deep Learning Price Prediction (39)
 
 
 - [Kronos: A Foundation Model for the Language of Financial Markets](https://arxiv.org/abs/2508.02739) - The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs).
@@ -1664,6 +1664,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Forecast Collapse in Time-Series Foundation Models](https://arxiv.org/abs/2608.14106) - When forecasting hourly returns for 1,000 US equities, we observe an unexpected phenomenon: predictions become nearly flat and show poor stock ranking, as measured by cross-sectional correlation.
 - [Online learning techniques for prediction of temporal tabular datasets with regime changes](https://arxiv.org/abs/2301.00790) - The application of deep learning to non-stationary temporal datasets can lead to overfitted models that underperform under regime changes.
 - [STOCK-JEPA: Prior-Anchored Latent Revision Representation Learning in Equity Markets](https://arxiv.org/abs/2610.07006) - Learning effective representations helps characterize the structure and dynamics of equity markets from financial data with a low signal-to-noise ratio.
+- [When Price Charts Rhyme: Historical Visual Retrieval for Stock Return Prediction](https://arxiv.org/abs/2611.23723) - We study whether visually similar price histories predict similar future returns, using a vision model to retrieve each stock's most similar charts from three decades of U.S.
 - [A Market-Rule-Informed Neural Network for Efficient Imbalance Electricity Price Forecasting](https://arxiv.org/abs/2605.09061) - Accurate and efficient imbalance electricity price forecasting is critical for industrial energy trading systems, especially as battery assets and automated bidding pipelines increasingly participate in balancing.
 - [Volatility Based Kernels and Moving Average Means for Accurate Forecasting with Gaussian Processes](https://arxiv.org/abs/2207.06544) - A broad class of stochastic volatility models are defined by systems of stochastic differential equations.
 - [CryptoGAT: Are Time Series Models Effective for Cryptocurrency Forecasting?](https://arxiv.org/abs/2606.27670) - Cryptocurrency price prediction is a significant challenge in quantitative investment.
