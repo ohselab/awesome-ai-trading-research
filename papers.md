@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1942** papers (S and A tier) from the live KB. Updated 2026-11-20.
+> Human-approved curation of the top **1947** papers (S and A tier) from the live KB. Updated 2026-11-20.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -255,7 +255,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (261)
+### A4. Market Microstructure (262)
 
 **S-tier**
 
@@ -471,6 +471,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [On bid and ask side-specific tick sizes](https://arxiv.org/abs/2005.14126) - The tick size, which is the smallest increment between two consecutive prices for a given asset, is a key parameter of market microstructure.
 - [Optimal make-take fees for market making regulation](https://arxiv.org/abs/1805.02741) - We consider an exchange who wishes to set suitable make-take fees to attract liquidity on its platform.
 - [Statistical inference for the doubly stochastic self-exciting process](https://arxiv.org/abs/1607.05831) - We introduce and show the existence of a Hawkes self-exciting point process with exponentially-decreasing kernel and where parameters are time-varying.
+- [Linear models for the impact of order flow on prices II. The Mixture Transition Distribution model](https://arxiv.org/abs/1604.07556) - Modeling the impact of the order flow on asset prices is of primary importance to understand the behavior of financial markets.
 - [Metaorder modelling and identification from public data](https://arxiv.org/abs/2602.19590) - Market-order flow in financial markets exhibits long-range correlations.
 - [Second Thoughts: How 1-second subslots transform CEX-DEX Arbitrage on Ethereum](https://arxiv.org/abs/2601.00738) - This paper examines the impact of reducing Ethereum slot time on decentralized exchange activity, with a focus on CEX-DEX arbitrage behavior.
 - [Inferring Latent Market Forces: Evaluating LLM Detection of Gamma Exposure Patterns via Obfuscation Testing](https://arxiv.org/abs/2512.17923) - We introduce obfuscation testing, a novel methodology for validating whether large language models detect structural market patterns through causal reasoning rather than temporal association.
@@ -647,7 +648,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (567)
+### B3. Portfolio Optimization (570)
 
 **S-tier**
 
@@ -1128,6 +1129,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asian Option Pricing with Orthogonal Polynomials](https://arxiv.org/abs/1802.01307) - In this paper we derive a series expansion for the price of a continuously sampled arithmetic Asian option in the Black-Scholes setting.
 - [Discrete-type approximations for non-Markovian optimal stopping problems: Part II](https://arxiv.org/abs/1707.05250) - In this paper, we present a Longstaff-Schwartz-type algorithm for optimal stopping time problems based on the Brownian motion filtration.
 - [Optimal trading policies for wind energy producer](https://arxiv.org/abs/1610.04458) - We study the optimal trading policies for a wind energy producer who aims to sell the future production in the open forward, spot, intraday and adjustment markets, and who has access to imperfect dynamically updated.
+- [On Dynamic Deviation Measures and Continuous-Time Portfolio Optimisation](https://arxiv.org/abs/1604.08037) - In this paper we propose the notion of dynamic deviation measure, as a dynamic time-consistent extension of the (static) notion of deviation measure.
 - [Temperature Anomalies and Climate Physical Risk in Portfolio Construction](https://arxiv.org/abs/2604.11143) - Driven by the increasing frequency and intensity of natural disasters and chronic climate threats, we investigate the impact of physical climate risk on global equity portfolios.
 - [STN-GPR: A Singularity Tensor Network Framework for Efficient Option Pricing](https://arxiv.org/abs/2603.26318) - We develop a tensor-network surrogate for option pricing, targeting large-scale portfolio revaluation problems arising in market risk management (e.g., VaR and Expected Shortfall computations).
 - [Robust and Sparse Portfolio Selection: Quantitative Insights and Efficient Algorithms](https://arxiv.org/abs/2412.19462) - We extend the classical mean-variance (MV) framework and propose a robust and sparse portfolio selection model incorporating an ellipsoidal uncertainty set to reduce the impact of estimation errors and fixed.
@@ -1205,6 +1207,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Avoiding zero probability events when computing Value at Risk contributions](https://arxiv.org/abs/2004.13235) - This paper is concerned with the process of risk allocation for a generic multivariate model when the risk measure is chosen as the Value-at-Risk (VaR).
 - [Mean-variance portfolio selection under Volterra Heston model](https://arxiv.org/abs/1904.12442) - Motivated by empirical evidence for rough volatility models, this paper investigates continuous-time mean-variance (MV) portfolio selection under the Volterra Heston model.
 - [Multiperiod Martingale Transport](https://arxiv.org/abs/1703.10588) - Consider a multiperiod optimal transport problem where distributions $μ_{0},\dots,μ_{n}$ are prescribed and a transport corresponds to a scalar martingale $X$ with marginals $X_{t}\simμ_{t}$.
+- [Super-hedging American Options with Semi-static Trading Strategies under Model Uncertainty](https://arxiv.org/abs/1604.04608) - We consider the super-hedging price of an American option in a discrete-time market in which stocks are available for dynamic trading and European options are available for static trading.
 - [Beating the Best Constant Rebalancing Portfolio in Long-Term Investment: A Generalization of the Kelly Criterion and Universal Learning Algorithm for Markets with Serial Dependence](https://arxiv.org/abs/2507.05994) - In the online portfolio optimization framework, existing learning algorithms generate strategies that yield significantly poorer cumulative wealth compared to the best constant rebalancing portfolio in hindsight.
 - [Model-Free Market Risk Hedging Using Crowding Networks](https://arxiv.org/abs/2306.08105) - Crowding is widely regarded as one of the most important risk factors in designing portfolio strategies.
 - [Online Self-Concordant and Relatively Smooth Minimization, With Applications to Online Portfolio Selection and Learning Quantum States](https://arxiv.org/abs/2210.00997) - Consider an online convex optimization problem where the loss functions are self-concordant barriers, smooth relative to a convex function $h$, and possibly non-Lipschitz.
@@ -1221,8 +1224,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
+- [On the value of being American](https://arxiv.org/abs/1604.02269) - The virtue of an American option is that it can be exercised at any time.
 
-### B4. Financial Econometrics (407)
+### B4. Financial Econometrics (408)
 
 **S-tier**
 
@@ -1455,6 +1459,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Tail risk forecasting using Bayesian realized EGARCH models](https://arxiv.org/abs/2008.05147) - This paper develops a Bayesian framework for the realized exponential generalized autoregressive conditional heteroskedasticity (realized EGARCH) model, which can incorporate multiple realized volatility measures for.
 - [Vol-of-vol expansion for (rough) stochastic volatility models](https://arxiv.org/abs/1910.03245) - We introduce an asymptotic small noise expansion, a so called vol-of-vol expansion, for potentially infinite dimensional and rough stochastic volatility models.
 - [SINH-acceleration: efficient evaluation of probability distributions, option pricing, and Monte-Carlo simulations](https://arxiv.org/abs/1808.05295) - Characteristic functions of several popular classes of distributions and processes admit analytic continuation into unions of strips and open coni around $\mathbb{R}\subset \mathbb{C}$.
+- [Regime switching vine copula models for global equity and volatility indices](https://arxiv.org/abs/1604.05598) - For nearly every major stock market there exist equity and implied volatility indices.
 - [A Censored Transformed Model for Proportional Outcomes with Boundary Mass and an Application to Loss Given Default Modeling](https://arxiv.org/abs/2606.21515) - We introduce the zero-one censored transformed normal (ZOC-TN) model for proportional responses with potential probability mass at the boundaries 0 and 1.
 - [Asymptotic and finite-sample distributions of one- and two-sample empirical relative entropy, with application to change-point detection](https://arxiv.org/abs/2512.16411) - Relative entropy, as a divergence metric between two distributions, can be used for offline change-point detection and extends classical methods that mainly rely on moment-based discrepancies.
 - [Marketron Through the Looking Glass: From Equity Dynamics to Option Pricing in Incomplete Markets](https://arxiv.org/abs/2508.09863) - The Marketron model, introduced by [Halperin, Itkin, 2025], describes price formation in inelastic markets as the nonlinear diffusion of a quasiparticle (the marketron) in a multidimensional space comprising the.
