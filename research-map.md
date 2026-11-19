@@ -22,19 +22,19 @@
 
 ## Key Methods
 
-large language model (561), reinforcement learning (501), deep learning (318), machine learning (273), neural network (249), stochastic control (230), portfolio optimization (146), deep reinforcement learning (142), mean-variance optimization (132), transformer (125), stochastic volatility model (111), heston model (104), dynamic programming (97), hawkes process (97), black-scholes model (96)
+large language model (562), reinforcement learning (501), deep learning (318), machine learning (273), neural network (249), stochastic control (230), portfolio optimization (146), deep reinforcement learning (142), mean-variance optimization (132), transformer (125), stochastic volatility model (111), heston model (104), dynamic programming (97), hawkes process (97), black-scholes model (96)
 
 ## Key Concepts
 
-option pricing (335), portfolio optimization (311), limit order book (198), stochastic volatility (185), transaction costs (165), market impact (128), risk management (127), hedging (127), market making (114), rough volatility (108), systemic risk (105), liquidity provision (105), price impact (105), mean reversion (99), risk aversion (96)
+option pricing (335), portfolio optimization (311), limit order book (198), stochastic volatility (185), transaction costs (165), market impact (128), risk management (127), hedging (127), market making (114), rough volatility (108), systemic risk (105), liquidity provision (105), price impact (105), mean reversion (100), risk aversion (96)
 
 ## Asset Classes
 
-none (3647), equity (1914), multi (1388), options (933), crypto (669), commodity (278), bond (260), fx (104), futures (101), etf (37)
+none (3648), equity (1916), multi (1388), options (933), crypto (669), commodity (278), bond (260), fx (104), futures (101), etf (37)
 
 ## Task Types
 
-analysis (3826), portfolio (1647), prediction (1352), risk (1097), other (468), execution (275), generation (206), market_making (189), arbitrage (161), sentiment (110)
+analysis (3828), portfolio (1647), prediction (1353), risk (1097), other (468), execution (275), generation (206), market_making (189), arbitrage (161), sentiment (110)
 
 ## Research Themes (graph communities)
 
