@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1952** papers (S and A tier) from the live KB. Updated 2026-11-21.
+> Human-approved curation of the top **1955** papers (S and A tier) from the live KB. Updated 2026-11-21.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -527,7 +527,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (74)
+### B1. Factor Investing (75)
 
 **S-tier**
 
@@ -596,6 +596,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction](https://arxiv.org/abs/2605.13407) - Predicting cross-sectional stock returns is challenging due to low signal-to-noise ratios and evolving market regimes.
 - [Characteristics-driven returns in equilibrium](https://arxiv.org/abs/2203.07865) - We reverse-engineer the equilibrium construction process of asset prices in order to obtain returns which depend on firm characteristics, possibly in a linear fashion.
 - [QuantFactor REINFORCE: Mining Steady Formulaic Alpha Factors with Variance-bounded REINFORCE](https://arxiv.org/abs/2409.05144) - Alpha factor mining aims to discover investment signals from the historical financial market data, which can be used to predict asset returns and gain excess profits.
+- [Auto-Alpha: A Framework for Autonomous Factor Research](https://arxiv.org/abs/2611.25732) - Autonomous factor research requires generating economic hypotheses as well as implementing and testing them.
 - [Survivorship Bias in Emerging Market Small-Cap Indices: Evidence from India's NIFTY Smallcap 250](https://arxiv.org/abs/2603.19380) - This study quantifies survivorship bias in India's NIFTY Smallcap 250 index using a dataset of 1,437 stocks over nine years (2016-2025).
 - [Mislearning of Factor Risk Premia under Structural Breaks: A Misspecified Bayesian Learning Framework](https://arxiv.org/abs/2603.21672) - While asset-pricing models increasingly recognize that factor risk premia are subject to structural change, existing literature typically assumes that investors correctly account for such instability.
 - [Learning to Learn Financial Networks for Optimising Momentum Strategies](https://arxiv.org/abs/2308.12212) - Network momentum provides a novel type of risk premium, which exploits the interconnections among assets in a financial network to predict future returns.
@@ -647,7 +648,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (571)
+### B3. Portfolio Optimization (572)
 
 **S-tier**
 
@@ -868,6 +869,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Continuity of Utility Maximization under Weak Convergence](https://arxiv.org/abs/1811.01420) - In this paper we find tight sufficient conditions for the continuity of the value of the utility maximization problem from terminal wealth with respect to the convergence in distribution of the underlying processes.
 - [Optimal investment with transient price impact](https://arxiv.org/abs/1804.07392) - We introduce a price impact model which accounts for finite market depth, tightness and resilience.
 - [Pricing American options using martingale bases](https://arxiv.org/abs/1604.03317) - In this work, we propose an algorithm to price American options by directly solving the dual minimization problem introduced by Rogers.
+- [Feasible sub-replicating portfolios for basket options via the block rearrangement algorithm](https://arxiv.org/abs/2611.26119) - We construct sub-replicating portfolios of vanilla options for a basket call when the marginal distributions of the underlying assets are known and their dependence is not.
 - [Leveraged positions on decentralized lending platforms](https://arxiv.org/abs/2601.14005) - We develop a mathematical framework to optimize leveraged staking ("loopy") strategies in Decentralized Finance (DeFi), in which a staked asset is supplied as collateral, the underlying is borrowed and re-staked, and.
 - [Optimal Capital Deployment Under Stochastic Deal Arrivals: A Continuous-Time ADP Approach](https://arxiv.org/abs/2508.10300) - Suppose you are a fund manager with \$100 million to deploy and two years to invest it.
 - [Battery valuation on electricity intraday markets with liquidity costs](https://arxiv.org/abs/2412.15959) - In this paper, we propose a complete modelling framework to value several batteries in the electricity intraday market at the trading session scale.
@@ -1226,7 +1228,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (412)
+### B4. Financial Econometrics (413)
 
 **S-tier**
 
@@ -1430,6 +1432,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dyson-Schwinger Effective-Action Methods for Rough Volatility: A Correlation-Response Architecture for Calibration, Exotics and Risk](https://arxiv.org/abs/2609.37741) - We develop a non-perturbative framework for stochastic-volatility option pricing organised by the two-particle-irreducible (2PI) effective action and the Dyson-Schwinger gap equations of quantum field theory.
 - [Dirichlet Forms and Finite Element Methods for the SABR Model](https://arxiv.org/abs/1801.02719) - We propose a deterministic numerical method for pricing vanilla options under the SABR stochastic volatility model, based on a finite element discretization of the Kolmogorov pricing equations via non-symmetric.
 - [Early exercise decision in American options with dividends, stochastic volatility and jumps](https://arxiv.org/abs/1612.03031) - Using a fast numerical technique, we investigate a large database of investor suboptimal non-exercise of short maturity American call options on dividend-paying stocks listed on the Dow Jones.
+- [A joint framework for SPX, VIX and VXX](https://arxiv.org/abs/2611.25047) - Options on VXX bring the dynamics of the VIX futures curve into the joint SPX-VIX calibration problem.
 - [Forecast collapse of transformer-based models under squared loss in financial time series](https://arxiv.org/abs/2604.00064) - We study trajectory forecasting under squared loss for time series with weak conditional structure, using highly expressive prediction models.
 - [Inference for Volatility Functionals of Multivariate Itô Semimartingales Observed with Jump and Noise](https://arxiv.org/abs/1810.04725) - This paper presents the nonparametric inference for nonlinear volatility functionals of general multivariate Itô semimartingales, in high-frequency and noisy setting.
 - [Low-rank and graphon limits for dynamic threshold distress contagion in heterogeneous financial networks](https://arxiv.org/abs/2608.04529) - We study a deterministic contagion model for a large population of financial institutions connected by a weighted directed exposure matrix.
