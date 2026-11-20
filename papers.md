@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1955** papers (S and A tier) from the live KB. Updated 2026-11-21.
+> Human-approved curation of the top **1966** papers (S and A tier) from the live KB. Updated 2026-11-21.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -254,7 +254,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (262)
+### A4. Market Microstructure (263)
 
 **S-tier**
 
@@ -344,6 +344,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asymptotic Normality for the Fourier spot volatility estimator in the presence of microstructure noise](https://arxiv.org/abs/2209.08967) - The main contribution of the paper is proving that the Fourier spot volatility estimator introduced in [Malliavin and Mancino, 2002] is consistent and asymptotically efficient if the price process is contaminated by.
 - [Closed-Loop Nash Competition for Liquidity](https://arxiv.org/abs/2112.02961) - We study a multi-player stochastic differential game, where agents interact through their joint price impact on an asset that they trade to exploit a common trading signal.
 - [Optimal Trading Speed on Blockchain](https://arxiv.org/abs/2611.13616) - On blockchain-based exchanges, faster blocks weaken the priority-fee competition among arbitrageurs and shift rents from the block producer to them.
+- [David vs Goliath (You against the Markets), A Dynamic Programming Approach to Separate the Impact and Timing of Trading Costs](https://arxiv.org/abs/1603.00984) - We develop a fundamentally different stochastic dynamic programming model of trading costs.
 - [The Quarter-Hour Effect: Periodic Algorithmic Trading and Return Predictability in Cryptocurrency Futures](https://arxiv.org/abs/2607.09426) - Cryptocurrency markets exhibit periodic bursts in volatility and volume at one-, five-, and quarter-hour marks.
 - [JAX-LOB: A GPU-Accelerated limit order book simulator to unlock large scale reinforcement learning for trading](https://arxiv.org/abs/2308.13289) - Financial exchanges across the world use limit order books (LOBs) to process orders and match trades.
 - [Duality Theory for Exponential Utility--Based Hedging in the Almgren--Chriss Model](https://arxiv.org/abs/2210.03917) - In this paper, we obtain a duality result for the exponential utility maximization problem where trading is subject to quadratic transaction costs and the investor is required to liquidate her position at the.
@@ -648,7 +649,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (572)
+### B3. Portfolio Optimization (580)
 
 **S-tier**
 
@@ -661,6 +662,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 - [Tax-Aware Portfolio Construction via Convex Optimization](https://arxiv.org/abs/2008.04985) - We describe an optimization-based tax-aware portfolio construction method that adds tax liability to standard Markowitz-based portfolio construction.
 - [Mean-Covariance Robust Risk Measurement](https://arxiv.org/abs/2112.09959) - We introduce a universal framework for mean-covariance robust risk measurement and portfolio optimization.
+- [How to Combine a Billion Alphas](https://arxiv.org/abs/1603.05937) - We give an explicit algorithm and source code for computing optimal weights for combining a large number N of alphas.
 - [Cleaning large-dimensional covariance matrices for correlated samples](https://arxiv.org/abs/2107.01352) - We elucidate the problem of estimating large-dimensional covariance matrices in the presence of correlations between samples.
 - [Bayesian Optimization of Risk Measures](https://arxiv.org/abs/2007.05554) - We consider Bayesian optimization of objective functions of the form $ρ[ F(x, W) ]$, where $F$ is a black-box expensive-to-evaluate function and $ρ$ denotes either the VaR or CVaR risk measure, computed with respect.
 - [Covariance matrix filtering with bootstrapped hierarchies](https://arxiv.org/abs/2003.05807) - Statistical inference of the dependence between objects often relies on covariance matrices.
@@ -766,6 +768,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
+- [On the overlaps between eigenvectors of correlated random matrices](https://arxiv.org/abs/1603.04364) - We obtain general, exact formulas for the overlaps between the eigenvectors of large correlated random matrices, with additive or multiplicative noise.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
 - [Risk, utility and sensitivity to large losses](https://arxiv.org/abs/2405.12154) - Risk and utility functionals are fundamental building blocks in economics and finance.
 - [Sparse Portfolio Selection via Topological Data Analysis based Clustering](https://arxiv.org/abs/2401.16920) - This paper uses topological data analysis (TDA) tools and introduces a data-driven clustering-based stock selection strategy tailored for sparse portfolio construction.
@@ -797,6 +800,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Deep Risk Model: A Deep Learning Solution for Mining Latent Risk Factors to Improve Covariance Matrix Estimation](https://arxiv.org/abs/2107.05201) - Modeling and managing portfolio risk is perhaps the most important step to achieve growing and preserving investment performance.
 - [Robust Asymptotic Growth in Stochastic Portfolio Theory under Long-Only Constraints](https://arxiv.org/abs/2009.08533) - We consider the problem of maximizing the asymptotic growth rate of an investor under drift uncertainty in the setting of stochastic portfolio theory (SPT).
 - [Semi-Static and Sparse Variance-Optimal Hedging](https://arxiv.org/abs/1709.05519) - We consider hedging of a contingent claim by a 'semi-static' strategy composed of a dynamic position in one asset and static (buy-and-hold) positions in other assets.
+- [Clustering Financial Time Series: How Long is Enough?](https://arxiv.org/abs/1603.04017) - Researchers have used from 30 days to several years of daily returns as source data for clustering financial time series based on their correlations.
 - [Optimal Portfolio Choice with Cross-Impact Propagators](https://arxiv.org/abs/2403.10273) - We consider a class of optimal portfolio choice problems in continuous time where the agent's transactions create both transient cross-impact driven by a matrix-valued Volterra propagator, as well as temporary price.
 - [A Framework for Measures of Risk under Uncertainty](https://arxiv.org/abs/2110.10792) - A risk analyst assesses potential financial losses based on multiple sources of information.
 - [Hedging with Bitcoin Futures: The Effect of Liquidation Loss Aversion and Aggressive Trading](https://arxiv.org/abs/2101.01261) - We consider the hedging problem where a futures position can be automatically liquidated by the exchange without notice.
@@ -847,6 +851,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Cost of Misspecifying Price Impact](https://arxiv.org/abs/2306.00599) - Portfolio managers' orders trade off return and trading cost predictions.
 - [Model-free Portfolio Theory: A Rough Path Approach](https://arxiv.org/abs/2109.01843) - Based on a rough path foundation, we develop a model-free approach to stochastic portfolio theory (SPT).
 - [Infinite horizon utility maximisation from inter-temporal wealth](https://arxiv.org/abs/2009.00972) - We develop a duality theory for the problem of maximising expected lifetime utility from inter-temporal wealth over an infinite horizon, under the minimal no-arbitrage assumption of No Unbounded Profit with Bounded.
+- [Risk-Constrained Kelly Gambling](https://arxiv.org/abs/1603.06183) - We consider the classic Kelly gambling problem with general distribution of outcomes, and an additional risk constraint that limits the probability of a drawdown of wealth to a given undesirable level.
 - [Bayesian Parametric Portfolio Policies](https://arxiv.org/abs/2602.21173) - Parametric Portfolio Policies (PPP) estimate optimal portfolio weights directly as functions of observable signals by maximizing expected utility, bypassing the need to model asset returns and covariances.
 - [Equilibrium Investment with Random Risk Aversion: (Non-)uniqueness, Optimality, and Comparative Statics](https://arxiv.org/abs/2512.00830) - This paper studies a continuous-time portfolio selection problem under a general distribution of random risk aversion (RRA).
 - [Data-driven Multiperiod Robust Mean-Variance Optimization](https://arxiv.org/abs/2306.16681) - We study robust mean-variance optimization in multiperiod portfolio selection by allowing the true probability measure to be inside a Wasserstein ball centered at the empirical probability measure.
@@ -952,6 +957,8 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Mean-Variance Portfolio Management with Functional Optimization](https://arxiv.org/abs/2005.12774) - This paper introduces a new functional optimization approach to portfolio optimization problems by treating the unknown weight vector as a function of past values instead of treating them as fixed unknown.
 - [Non-concave expected utility optimization with uncertain time horizon](https://arxiv.org/abs/2005.13831) - We consider an expected utility maximization problem where the utility function is not necessarily concave and the time horizon is uncertain.
 - [Spouse-Protected Tontines: Household Decumulation via Neural-Network Optimization](https://arxiv.org/abs/2609.39569) - We develop a spouse-protected tontine in which a first death changes the household state but generates no pool transfer.
+- [Robust Optimization of Credit Portfolios](https://arxiv.org/abs/1603.08169) - We introduce a dynamic credit portfolio framework where optimal investment strategies are robust against misspecifications of the reference credit model.
+- [Exponentially concave functions and high dimensional stochastic portfolio theory](https://arxiv.org/abs/1603.01865) - We consider the following problem in stochastic portfolio theory.
 - [Modeling Stochastic Multi-Agent Interaction in Intraday Battery Energy Storage Dispatch with Market Power](https://arxiv.org/abs/2605.01178) - We develop a stochastic game-theoretic model for intraday dispatch of grid-scale battery energy storage systems (BESSs).
 - [Yau's Affine-Normal Descent for Large-Scale Unrestricted Higher-Moment Portfolio Optimization](https://arxiv.org/abs/2604.25378) - Unrestricted mean-variance-skewness-kurtosis portfolio optimization can capture asymmetry and tail risk, but sample-moment formulations become computationally impractical when the asset universe is large: they.
 - [Breaking the Dimensional Barrier: A Pontryagin-Guided Direct Policy Optimization for Continuous-Time Multi-Asset Portfolio Choice](https://arxiv.org/abs/2504.11116) - We introduce the Pontryagin-Guided Direct Policy Optimization (PG-DPO) framework for high-dimensional continuous-time portfolio choice.
@@ -976,6 +983,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Risk Budgeting Portfolios: Existence and Computation](https://arxiv.org/abs/2211.07212) - Modern portfolio theory has provided for decades the main framework for optimizing portfolios.
 - [Risk budget portfolios with convex Non-negative Matrix Factorization](https://arxiv.org/abs/2204.02757) - We propose a portfolio allocation method based on risk factor budgeting using convex Nonnegative Matrix Factorization (NMF).
 - [Simplicial persistence of financial markets: filtering, generative processes and portfolio risk](https://arxiv.org/abs/2009.08794) - We introduce simplicial persistence, a measure of time evolution of network motifs in subsequent temporal layers.
+- [Trading Strategies Generated by Lyapunov Functions](https://arxiv.org/abs/1603.08245) - Functional portfolio generation, initiated by E.R.
 - [Representation of forward performance criteria with random endowment via FBSDE and its application to forward optimized certainty equivalent](https://arxiv.org/abs/2401.00103) - We extend the notion of forward performance criteria to settings with random endowment in incomplete markets.
 - [Portfolio Optimization with Allocation Constraints and Stochastic Factor Market Dynamics](https://arxiv.org/abs/2303.09835) - We study the expected utility portfolio optimization problem in an incomplete financial market where the risky asset dynamics depend on stochastic factors and the portfolio allocation is constrained to lie within a.
 - [Naive Markowitz Policies](https://arxiv.org/abs/2212.07516) - We study a continuous-time Markowitz mean-variance portfolio selection model in which a naive agent, unaware of the underlying time-inconsistency, continuously reoptimizes over time.
@@ -1187,6 +1195,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Bayesian Inference of the Multi-Period Optimal Portfolio for an Exponential Utility](https://arxiv.org/abs/1705.06533) - We consider the estimation of the multi-period optimal portfolio obtained by maximizing an exponential utility.
 - [Asset liquidation under drift uncertainty and regime-switching volatility](https://arxiv.org/abs/1701.08579) - Optimal liquidation of an asset with unknown constant drift and stochastic regime-switching volatility is studied.
 - [LQG for portfolio optimization](https://arxiv.org/abs/1611.00997) - We introduce a generic solver for dynamic portfolio allocation problems when the market exhibits return predictability, price impact and partial observability.
+- [Asymptotic Optimal Strategy for Portfolio Optimization in a Slowly Varying Stochastic Environment](https://arxiv.org/abs/1603.03538) - In this paper, we study the portfolio optimization problem with general utility functions and when the return and volatility of underlying asset are slowly varying.
 - [Uncertainty-Aware Deep Hedging](https://arxiv.org/abs/2603.10137) - Deep hedging trains neural networks to manage derivative risk under market frictions, but produces hedge ratios with no measure of model confidence -- a significant barrier to deployment.
 - [skfolio: Portfolio Optimization in Python](https://arxiv.org/abs/2507.04176) - Portfolio optimization is a fundamental challenge in quantitative finance, requiring robust computational tools that integrate statistical rigor with practical implementation.
 - [Stochastic portfolio theory with price impact](https://arxiv.org/abs/2506.07993) - We develop a framework for stochastic portfolio theory (SPT), which incorporates modern nonlinear price impact and impact decay models.
@@ -1228,7 +1237,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (413)
+### B4. Financial Econometrics (415)
 
 **S-tier**
 
@@ -1300,6 +1309,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Cap-Axis Integral Diagnostic of Factor Models](https://arxiv.org/abs/2607.01765) - I propose a cap-axis integral diagnostic for factor-model evaluation.
 - [On the universality of the volatility formation process: when machine learning and rough volatility agree](https://arxiv.org/abs/2206.14114) - We train an LSTM network based on a pooled dataset made of hundreds of liquid stocks aiming to forecast the next daily realized volatility for all stocks.
 - [Estimating and backtesting risk under heavy tails](https://arxiv.org/abs/2010.09937) - While the {estimation} of risk is an important question in the daily business of banking and insurance, many existing plug-in estimation procedures suffer from an unnecessary bias.
+- [Unbiased estimation of risk](https://arxiv.org/abs/1603.02615) - The estimation of risk measures recently gained a lot of attention, partly because of the backtesting issues of expected shortfall related to elicitability.
 - [Fast and explicit European option pricing under tempered stable processes](https://arxiv.org/abs/2510.01211) - We provide series expansions for the tempered stable densities and for the price of European-style contracts in the exponential Lévy model driven by the tempered stable process.
 - [Compounding Effects in Leveraged ETFs: Beyond the Volatility Drag Paradigm](https://arxiv.org/abs/2504.20116) - A common belief is that leveraged ETFs (LETFs) suffer long-term performance decay due to \emph{volatility drag}.
 - [High-Frequency Volatility Estimation with Fast Multiple Change Points Detection](https://arxiv.org/abs/2303.10550) - We propose a method for constructing sparse high-frequency volatility estimators that are robust against change points in the spot volatility process.
@@ -1558,6 +1568,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Loss Given Default Prediction Under Measurement-Induced Mixture Distributions: An Information-Theoretic Approach](https://arxiv.org/abs/2511.11596) - Loss Given Default (LGD) modeling faces a fundamental data quality constraint: 90% of available training data consists of proxy estimates based on pre-distress balance sheets rather than actual recovery outcomes from.
 - [Rough Volatility Across Assets](https://arxiv.org/abs/2608.16749) - We measure volatility roughness across asset classes using a common data infrastructure and pipeline.
 - [Affine Volterra covariance processes and application to commodity markets](https://arxiv.org/abs/2609.24548) - We study affine stochastic Volterra equations on the cone of symmetric positive semidefinite matrices.
+- [General dynamic term structures under default risk](https://arxiv.org/abs/1603.03198) - We consider the problem of modelling the term structure of defaultable bonds, under minimal assumptions on the default time.
 - [Same Error, Different Function: The Optimizer as an Implicit Prior in Financial Time Series](https://arxiv.org/abs/2603.02620) - Neural networks applied to financial time series operate in a regime of underspecification, where model predictors achieve indistinguishable out-of-sample error.
 - [Financial Bond Similarity Search Using Representation Learning](https://arxiv.org/abs/2602.07020) - Finding similar bonds remains challenging in fixed-income analytics, as numerical financial attributes often overshadow categorical non-financial ones such as issuer sector and domicile.
 - [Asymptotic universal moment matching properties of normal distributions](https://arxiv.org/abs/2508.03790) - Moment matching is an easy-to-implement and usually effective method to reduce variance of Monte Carlo simulation estimates.
