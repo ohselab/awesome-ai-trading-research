@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1976** papers (S and A tier) from the live KB. Updated 2026-11-22.
+> Human-approved curation of the top **1977** papers (S and A tier) from the live KB. Updated 2026-11-22.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -653,7 +653,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (585)
+### B3. Portfolio Optimization (586)
 
 **S-tier**
 
@@ -807,6 +807,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Asymptotic Growth in Stochastic Portfolio Theory under Long-Only Constraints](https://arxiv.org/abs/2009.08533) - We consider the problem of maximizing the asymptotic growth rate of an investor under drift uncertainty in the setting of stochastic portfolio theory (SPT).
 - [Semi-Static and Sparse Variance-Optimal Hedging](https://arxiv.org/abs/1709.05519) - We consider hedging of a contingent claim by a 'semi-static' strategy composed of a dynamic position in one asset and static (buy-and-hold) positions in other assets.
 - [Clustering Financial Time Series: How Long is Enough?](https://arxiv.org/abs/1603.04017) - Researchers have used from 30 days to several years of daily returns as source data for clustering financial time series based on their correlations.
+- [Bias-variance trade-off in portfolio optimization under Expected Shortfall with $\ell_2$ regularization](https://arxiv.org/abs/1602.08297) - The optimization of a large random portfolio under the Expected Shortfall risk measure with an $\ell_2$ regularizer is carried out by analytical calculation.
 - [Optimal Portfolio Choice with Cross-Impact Propagators](https://arxiv.org/abs/2403.10273) - We consider a class of optimal portfolio choice problems in continuous time where the agent's transactions create both transient cross-impact driven by a matrix-valued Volterra propagator, as well as temporary price.
 - [A Framework for Measures of Risk under Uncertainty](https://arxiv.org/abs/2110.10792) - A risk analyst assesses potential financial losses based on multiple sources of information.
 - [Hedging with Bitcoin Futures: The Effect of Liquidation Loss Aversion and Aggressive Trading](https://arxiv.org/abs/2101.01261) - We consider the hedging problem where a futures position can be automatically liquidated by the exchange without notice.
