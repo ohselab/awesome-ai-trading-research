@@ -46,9 +46,9 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 4. **limit order book · market impact · market making**
 5. **systemic risk · graph neural network · credit risk**
 6. **mean reversion · factor model · ornstein uhlenbeck process**
-7. **electricity price forecasting · online learning · probabilistic forecasting**
-8. **optimal transport · distributionally robust optimization · wasserstein distance**
-9. **market efficiency · volatility clustering · long memory**
+7. **optimal transport · distributionally robust optimization · incomplete markets**
+8. **market efficiency · volatility clustering · long memory**
+9. **electricity price forecasting · online learning · probabilistic forecasting**
 10. **dependence structure · correlation · universal approximation**
 11. **linear programming · stochastic dominance · second order stochastic dominance**
 12. **stochastic volterra equation · stochastic volterra equation · volterra heston model**
