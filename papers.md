@@ -1,15 +1,16 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1971** papers (S and A tier) from the live KB. Updated 2026-11-23.
+> Human-approved curation of the top **1976** papers (S and A tier) from the live KB. Updated 2026-11-23.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
 
 ## A. System Trading (Rule-Based)
 
-### A1. Technical Analysis (1)
+### A1. Technical Analysis (2)
 
 
+- [101 Formulaic Alphas](https://arxiv.org/abs/1601.00991) - We present explicit formulas - that are also computer code - for 101 real-life quantitative trading alphas.
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
 ### A2. Algorithmic Trading (189)
@@ -651,7 +652,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (585)
+### B3. Portfolio Optimization (587)
 
 **S-tier**
 
@@ -1127,6 +1128,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Framework of State-dependent Utility Optimization with General Benchmarks](https://arxiv.org/abs/2101.06675) - Benchmarks in the utility function have various interpretations, including performance guarantees and risk constraints in fund contracts and reference levels in cumulative prospect theory.
 - [A fully data-driven approach to minimizing CVaR for portfolio of assets via SGLD with discontinuous updating](https://arxiv.org/abs/2007.01672) - A new approach in stochastic optimization via the use of stochastic gradient Langevin dynamics (SGLD) algorithms, which is a variant of stochastic gradient decent (SGD) methods, allows us to efficiently approximate.
 - [Personalized Robo-Advising: Enhancing Investment through Client Interaction](https://arxiv.org/abs/1911.01391) - Automated investment managers, or robo-advisors, have emerged as an alternative to traditional financial advisors.
+- [Portfolio Optimisation Under Flexible Dynamic Dependence Modelling](https://arxiv.org/abs/1601.05199) - Signals coming from multivariate higher order conditional moments as well as the information contained in exogenous covariates, can be effectively exploited by rational investors to allocate their wealth among.
 - [A Practical Guide to Simulating Correlated Binary Outcomes](https://arxiv.org/abs/2607.16801) - Simulating dependent Bernoulli outcomes with prescribed means and pairwise Pearson correlations is a common task in risk modeling.
 - [Big portfolio selection by graph-based conditional moments method](https://arxiv.org/abs/2301.11697) - How to do big portfolio selection is very important but challenging for both researchers and practitioners.
 - [Financially Guided Deep Portfolio Optimization](https://arxiv.org/abs/2605.28853) - Portfolio optimization in real-world financial markets is notoriously difficult due to non-stationarity, noisy data, and high transaction costs.
@@ -1243,8 +1245,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
+- [Multistage Portfolio Optimization: A Duality Result in Conic Market Models](https://arxiv.org/abs/1601.00712) - We prove a general duality result for multi-stage portfolio optimization problems in markets with proportional transaction costs.
 
-### B4. Financial Econometrics (413)
+### B4. Financial Econometrics (415)
 
 **S-tier**
 
@@ -1516,6 +1519,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [No-Arbitrage Deep Calibration for Volatility Smile and Skewness](https://arxiv.org/abs/2310.16703) - Volatility smile and skewness are two key properties of option prices that are represented by the implied volatility (IV) surface.
 - [Option Pricing Under a Discrete-Time Markov Switching Stochastic Volatility with Co-Jump Model](https://arxiv.org/abs/2006.15054) - We consider option pricing using a discrete-time Markov switching stochastic volatility with co-jump model, which can model volatility clustering and varying mean-reversion speeds of volatility.
 - [Analytic techniques for option pricing under a hyperexponential Lévy model](https://arxiv.org/abs/1705.05934) - We develop series expansions in powers of $q^{-1}$ and $q^{-1/2}$ of solutions of the equation $ψ(z) = q$, where $ψ(z)$ is the Laplace exponent of a hyperexponential Lévy process.
+- [Long Forward Probabilities, Recovery and the Term Structure of Bond Risk Premiums](https://arxiv.org/abs/1601.06477) - We show that the martingale component in the long-term factorization of the stochastic discount factor due to Alvarez and Jermann (2005) and Hansen and Scheinkman (2009) is highly volatile, produces a.
 - [Faster Monotone Implied Volatility Solver](https://arxiv.org/abs/2605.22427) - We present ThiopheneIV, a Black-Scholes implied-volatility solver with a monotone core and explicit production guards.
 - [Rough volatility dynamics in commodity markets](https://arxiv.org/abs/2603.26514) - In this paper, we develop a general rough volatility model for commodities that provides an automatic calibration of the initial term structure of the futures prices and an appropriate treatment of the Samuelson effect.
 - [Iterative detection of global factors near the BBP phase transition](https://arxiv.org/abs/2607.06908) - Detecting the number of global factors in high-dimensional correlation matrices is a central problem in multivariate statistics and random matrix theory, with important implications for asset pricing and econophysics.
@@ -1607,6 +1611,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Change of drift in one-dimensional diffusions](https://arxiv.org/abs/1910.11904) - It is generally understood that a given one-dimensional diffusion may be transformed by Cameron-Martin-Girsanov measure change into another one-dimensional diffusion with the same volatility but a different drift.
 - [Conditional Density Estimation with Neural Networks: Best Practices and Benchmarks](https://arxiv.org/abs/1903.00954) - Given a set of empirical observations, conditional density estimation aims to capture the statistical relationship between a conditional variable $\mathbf{x}$ and a dependent variable $\mathbf{y}$ by modeling their.
 - [Forecasting day-ahead electricity prices in Europe: the importance of considering market integration](https://arxiv.org/abs/1708.07061) - Motivated by the increasing integration among electricity markets, in this paper we propose two different methods to incorporate market integration in electricity price forecasting and to improve the predictive.
+- [Model-Free Discretisation-Invariant Swap Contracts](https://arxiv.org/abs/1602.00235) - Realised pay-offs for discretisation-invariant swaps are those which satisfy a restricted `aggregation property' of Neuberger [2012] for twice continuously differentiable deterministic functions of a multivariate.
 - [An Interpretable Generative Framework for Anomaly Detection in High-Dimensional Financial Time Series](https://arxiv.org/abs/2603.07864) - Detecting structural instability and anomalies in high-dimensional financial time series is challenging due to complex temporal dependence and evolving cross-sectional structure.
 - [Fast Times, Slow Times: Timescale Separation in Financial Timeseries Data](https://arxiv.org/abs/2601.11201) - Financial time series exhibit multiscale behavior, with interaction between multiple processes operating on different timescales.
 - [The TruEnd-procedure: Treating trailing zero-valued balances in credit data](https://arxiv.org/abs/2404.17008) - A novel procedure is presented for finding the true but latent endpoints within the repayment histories of individual loans.

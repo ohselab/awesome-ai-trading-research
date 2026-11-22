@@ -25,7 +25,7 @@ computed in code.
 Before any paper appears here, its S/A pre-score is **re-evaluated with a frontier model and reviewed and approved
 by a human curator** at [OHSE AI Lab](https://ohselab.com). Only the approved S- and A-tier papers are published;
 lower tiers stay internal. Entities (methods, concepts, datasets) are extracted and clustered into the research
-themes below. Currently publishing **12 S-tier** and **1959 A-tier** papers.
+themes below. Currently publishing **12 S-tier** and **1964 A-tier** papers.
 
 ## Research Domains
 
@@ -53,9 +53,9 @@ Systems Trading & Quant R&D
 
 | Metric                   | Value                                   |
 | ------------------------ | --------------------------------------- |
-| Relevant papers screened | 13002                                   |
+| Relevant papers screened | 13051                                   |
 | S-tier (published)       | 12                                      |
-| A-tier (published)       | 1959                                    |
+| A-tier (published)       | 1964                                    |
 | Sub-domains              | 13                                      |
 | Scoring                  | 5-dimension composite (domain-weighted) |
 
@@ -76,7 +76,7 @@ The highest-scoring papers across all domains:
 
 ## Research Themes
 
-Clusters auto-detected from the paper co-occurrence graph: reinforcement learning · portfolio optimization · stochastic control; option pricing · deep learning · neural network; large language model · machine learning · transformer; limit order book · market impact · market making; systemic risk · graph neural network · credit risk; mean reversion · factor model · ornstein uhlenbeck process; optimal transport · distributionally robust optimization · incomplete markets; market efficiency · volatility clustering · long memory.
+Clusters auto-detected from the paper co-occurrence graph: portfolio optimization · stochastic control · transaction cost; option pricing · deep learning · neural network; large language model · machine learning · transformer; limit order book · market impact · market making; reinforcement learning · deep reinforcement learning · portfolio management; systemic risk · graph neural network · credit risk; market efficiency · volatility clustering · long memory; optimal transport · distributionally robust optimization · wasserstein distance.
 
 ## Contributing
 
