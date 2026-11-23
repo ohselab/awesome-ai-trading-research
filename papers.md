@@ -531,7 +531,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (74)
+### B1. Factor Investing (75)
 
 **S-tier**
 
@@ -582,6 +582,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A diagnostic criterion for approximate factor structure](https://arxiv.org/abs/1612.04990) - We build a simple diagnostic criterion for approximate factor structure in large cross-sectional equity datasets.
 - [Dynamic Latent-Factor Model with High-Dimensional Asset Characteristics](https://arxiv.org/abs/2405.15721) - We develop novel estimation procedures with supporting econometric theory for a dynamic latent-factor model with high-dimensional asset characteristics, that is, the number of characteristics is on the order of the.
 - [Re-evaluating Short- and Long-Term Trend Factors in CTA Replication: A Bayesian Graphical Approach](https://arxiv.org/abs/2507.15876) - Commodity Trading Advisors (CTAs) have historically relied on trend-following rules that operate on vastly different horizons from long-term breakouts that capture major directional moves to short-term momentum.
+- [The Excess Returns of "Quality" Stocks: A Behavioral Anomaly](https://arxiv.org/abs/1601.04478) - This note investigates the causes of the quality anomaly, which is one of the strongest and most scalable anomalies in equity markets.
 - [From Feedback Loops to Policy Updates: Reinforcement Fine-Tuning for LLM-Based Alpha Factor Discovery](https://arxiv.org/abs/2605.15412) - Modern quantitative trading increasingly relies on systematic models to extract predictive signals from large-scale financial data, where alpha factor discovery plays a central role in transforming market.
 - [Common Risk Factors in Decentralized AI Subnets](https://arxiv.org/abs/2603.29751) - I derive a size premium from the constant-product automated market maker used to price Bittensor subnet tokens and test the prediction using daily data on 128 subnets.
 - [Asset Price Distributions and Efficient Markets](https://arxiv.org/abs/1810.12840) - We explore a decomposition in which returns on a large class of portfolios relative to the market depend on a smooth non-negative drift and changes in the asset price distribution.
@@ -652,7 +653,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (587)
+### B3. Portfolio Optimization (586)
 
 **S-tier**
 
@@ -1128,7 +1129,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Framework of State-dependent Utility Optimization with General Benchmarks](https://arxiv.org/abs/2101.06675) - Benchmarks in the utility function have various interpretations, including performance guarantees and risk constraints in fund contracts and reference levels in cumulative prospect theory.
 - [A fully data-driven approach to minimizing CVaR for portfolio of assets via SGLD with discontinuous updating](https://arxiv.org/abs/2007.01672) - A new approach in stochastic optimization via the use of stochastic gradient Langevin dynamics (SGLD) algorithms, which is a variant of stochastic gradient decent (SGD) methods, allows us to efficiently approximate.
 - [Personalized Robo-Advising: Enhancing Investment through Client Interaction](https://arxiv.org/abs/1911.01391) - Automated investment managers, or robo-advisors, have emerged as an alternative to traditional financial advisors.
-- [Portfolio Optimisation Under Flexible Dynamic Dependence Modelling](https://arxiv.org/abs/1601.05199) - Signals coming from multivariate higher order conditional moments as well as the information contained in exogenous covariates, can be effectively exploited by rational investors to allocate their wealth among.
 - [A Practical Guide to Simulating Correlated Binary Outcomes](https://arxiv.org/abs/2607.16801) - Simulating dependent Bernoulli outcomes with prescribed means and pairwise Pearson correlations is a common task in risk modeling.
 - [Big portfolio selection by graph-based conditional moments method](https://arxiv.org/abs/2301.11697) - How to do big portfolio selection is very important but challenging for both researchers and practitioners.
 - [Financially Guided Deep Portfolio Optimization](https://arxiv.org/abs/2605.28853) - Portfolio optimization in real-world financial markets is notoriously difficult due to non-stationarity, noisy data, and high transaction costs.
@@ -1204,6 +1204,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Bayesian Inference of the Multi-Period Optimal Portfolio for an Exponential Utility](https://arxiv.org/abs/1705.06533) - We consider the estimation of the multi-period optimal portfolio obtained by maximizing an exponential utility.
 - [Asset liquidation under drift uncertainty and regime-switching volatility](https://arxiv.org/abs/1701.08579) - Optimal liquidation of an asset with unknown constant drift and stochastic regime-switching volatility is studied.
 - [LQG for portfolio optimization](https://arxiv.org/abs/1611.00997) - We introduce a generic solver for dynamic portfolio allocation problems when the market exhibits return predictability, price impact and partial observability.
+- [Portfolio Optimisation Under Flexible Dynamic Dependence Modelling](https://arxiv.org/abs/1601.05199) - Signals coming from multivariate higher order conditional moments as well as the information contained in exogenous covariates, can be effectively exploited by rational investors to allocate their wealth among.
 - [Uncertainty-Aware Deep Hedging](https://arxiv.org/abs/2603.10137) - Deep hedging trains neural networks to manage derivative risk under market frictions, but produces hedge ratios with no measure of model confidence -- a significant barrier to deployment.
 - [skfolio: Portfolio Optimization in Python](https://arxiv.org/abs/2507.04176) - Portfolio optimization is a fundamental challenge in quantitative finance, requiring robust computational tools that integrate statistical rigor with practical implementation.
 - [Stochastic portfolio theory with price impact](https://arxiv.org/abs/2506.07993) - We develop a framework for stochastic portfolio theory (SPT), which incorporates modern nonlinear price impact and impact decay models.
@@ -1245,7 +1246,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
-- [Multistage Portfolio Optimization: A Duality Result in Conic Market Models](https://arxiv.org/abs/1601.00712) - We prove a general duality result for multi-stage portfolio optimization problems in markets with proportional transaction costs.
 
 ### B4. Financial Econometrics (415)
 
@@ -1398,6 +1398,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Markovian projections for functionals of Itô semimartingales with jumps](https://arxiv.org/abs/2506.00762) - Given an Itô semimartingale $X$, its Markovian projection is an Itô semimartingale $\widehat{X}$, with Markovian differential characteristics, that matches the one-dimensional marginal laws of $X$.
 - [Overnight GARCH-Itô Volatility Models](https://arxiv.org/abs/2102.13467) - Various parametric volatility models for financial data have been developed to incorporate high-frequency realized volatilities and better capture market dynamics.
 - [Tail Risk Premia for Long-Term Equity Investors](https://arxiv.org/abs/1602.00865) - We use the P&L on a particular class of swaps, representing variance and higher moments for log returns, as estimators in our empirical study on the S&P500 that investigates the factors determining variance and.
+- [A unified view of LIBOR models](https://arxiv.org/abs/1601.01352) - We provide a unified framework for modeling LIBOR rates using general semimartingales as driving processes and generic functional forms to describe the evolution of the dynamics.
 - [AdaVol: An Adaptive Recursive Volatility Prediction Method](https://arxiv.org/abs/2006.02077) - Quasi-Maximum Likelihood (QML) procedures are theoretically appealing and widely used for statistical inference.
 - [Linear Credit Risk Models](https://arxiv.org/abs/1605.07419) - We introduce a novel class of credit risk models in which the drift of the survival process of a firm is a linear function of the factors.
 - [Multi-regime Markov-switching models with time-varying transition probabilities: An application to U.S. Treasury yields](https://arxiv.org/abs/2605.14976) - This paper studies Markov-switching (MS) models with time-varying transition probabilities (TVTP) under various specifications of the transition probability matrix.
@@ -1519,7 +1520,6 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [No-Arbitrage Deep Calibration for Volatility Smile and Skewness](https://arxiv.org/abs/2310.16703) - Volatility smile and skewness are two key properties of option prices that are represented by the implied volatility (IV) surface.
 - [Option Pricing Under a Discrete-Time Markov Switching Stochastic Volatility with Co-Jump Model](https://arxiv.org/abs/2006.15054) - We consider option pricing using a discrete-time Markov switching stochastic volatility with co-jump model, which can model volatility clustering and varying mean-reversion speeds of volatility.
 - [Analytic techniques for option pricing under a hyperexponential Lévy model](https://arxiv.org/abs/1705.05934) - We develop series expansions in powers of $q^{-1}$ and $q^{-1/2}$ of solutions of the equation $ψ(z) = q$, where $ψ(z)$ is the Laplace exponent of a hyperexponential Lévy process.
-- [Long Forward Probabilities, Recovery and the Term Structure of Bond Risk Premiums](https://arxiv.org/abs/1601.06477) - We show that the martingale component in the long-term factorization of the stochastic discount factor due to Alvarez and Jermann (2005) and Hansen and Scheinkman (2009) is highly volatile, produces a.
 - [Faster Monotone Implied Volatility Solver](https://arxiv.org/abs/2605.22427) - We present ThiopheneIV, a Black-Scholes implied-volatility solver with a monotone core and explicit production guards.
 - [Rough volatility dynamics in commodity markets](https://arxiv.org/abs/2603.26514) - In this paper, we develop a general rough volatility model for commodities that provides an automatic calibration of the initial term structure of the futures prices and an appropriate treatment of the Samuelson effect.
 - [Iterative detection of global factors near the BBP phase transition](https://arxiv.org/abs/2607.06908) - Detecting the number of global factors in high-dimensional correlation matrices is a central problem in multivariate statistics and random matrix theory, with important implications for asset pricing and econophysics.
