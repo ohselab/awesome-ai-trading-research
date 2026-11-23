@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1977** papers (S and A tier) from the live KB. Updated 2026-11-24.
+> Human-approved curation of the top **1981** papers (S and A tier) from the live KB. Updated 2026-11-24.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -210,7 +210,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal trading using signals](https://arxiv.org/abs/1811.03718) - In this paper we propose a mathematical framework to address the uncertainty emergingwhen the designer of a trading algorithm uses a threshold on a signal as a control.
 - [Optimal Execution of Limit and Market Orders with Trade Director, Speed Limiter, and Fill Uncertainty](https://arxiv.org/abs/1604.04963) - We study the optimal execution of market and limit orders with permanent and temporary price impacts as well as uncertainty in the filling of limit orders.
 
-### A3. High-Frequency Trading (HFT) (37)
+### A3. High-Frequency Trading (HFT) (38)
 
 **S-tier**
 
@@ -238,6 +238,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Market Making: To Quote, or not To Quote](https://arxiv.org/abs/2508.16588) - Market making is a popular trading strategy, which aims to generate profit from the spread between the quotes posted at either side of the market.
 - [CoinTossX: An open-source low-latency high-throughput matching engine](https://arxiv.org/abs/2102.10925) - We deploy and demonstrate the CoinTossX low-latency, high-throughput, open-source matching engine with orders sent using the Julia and Python languages.
 - [Fools Rush In: Competitive Effects of Reaction Time in Automated Trading](https://arxiv.org/abs/1912.02775) - We explore the competitive effects of reaction time of automated trading strategies in simulated financial markets containing a single exchange with public limit order book and continuous double auction matching.
+- [Model-Free Approaches to Discern Non-Stationary Microstructure Noise and Time-Varying Liquidity in High-Frequency Data](https://arxiv.org/abs/1512.06159) - In this paper, we provide non-parametric statistical tools to test stationarity of microstructure noise in general hidden Ito semimartingales, and discuss how to measure liquidity risk using high frequency financial.
 - [Optimal Execution under Incomplete Information](https://arxiv.org/abs/2411.04616) - We study optimal liquidation strategies under partial information for a single asset within a finite time horizon.
 - [Asymptotic Expansions for High-Frequency Option Data](https://arxiv.org/abs/2304.12450) - We derive a nonparametric higher-order asymptotic expansion for small-time changes of conditional characteristic functions of Itô semimartingale increments.
 - [Deep Learning for Digital Asset Limit Order Books](https://arxiv.org/abs/2010.01241) - This paper shows that temporal CNNs accurately predict bitcoin spot price movements from limit order book data.
@@ -653,7 +654,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (586)
+### B3. Portfolio Optimization (588)
 
 **S-tier**
 
@@ -842,6 +843,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Investment with Costly Expert Opinions](https://arxiv.org/abs/2409.11569) - We consider the Merton problem of optimizing expected power utility of terminal wealth in the case of an unobservable Markov-modulated drift.
 - [Doubly Robust Mean-CVaR Portfolio](https://arxiv.org/abs/2309.11693) - In this study, we address the challenge of portfolio optimization, a critical aspect of managing investment risks and maximizing returns.
 - [Implicit Generative Copulas](https://arxiv.org/abs/2109.14567) - Copulas are a powerful tool for modeling multivariate distributions as they allow to separately estimate the univariate marginal distributions and the joint dependency structure.
+- [Optimal Control of Conditional Value-at-Risk in Continuous Time](https://arxiv.org/abs/1512.05015) - We consider continuous-time stochastic optimal control problems featuring Conditional Value-at-Risk (CVaR) in the objective.
 - [Double Descent in Portfolio Optimization: Dance between Theoretical Sharpe Ratio and Estimation Accuracy](https://arxiv.org/abs/2411.18830) - We study the relationship between model complexity and out-of-sample performance in the context of mean-variance portfolio optimization.
 - [Utility maximization under endogenous pricing](https://arxiv.org/abs/2005.04312) - We study the expected utility maximization problem of a large investor who is allowed to make transactions on tradable assets in an incomplete financial market with endogenous permanent market impacts.
 - [Risk measures beyond frictionless markets](https://arxiv.org/abs/2111.08294) - We develop a general theory of risk measures that determines the optimal amount of capital to raise and invest in a portfolio of reference traded securities in order to meet a pre-specified regulatory requirement.
@@ -1246,6 +1248,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
+- [Sparse Mean-Variance Portfolios: A Penalized Utility Approach](https://arxiv.org/abs/1512.02310) - This paper considers mean-variance optimization under uncertainty, specifically when one desires a sparsified set of optimal portfolio weights.
 
 ### B4. Financial Econometrics (415)
 
@@ -1716,7 +1719,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
 
-### C2. Reinforcement Learning Portfolio Management (110)
+### C2. Reinforcement Learning Portfolio Management (111)
 
 
 - [Distributional Model Equivalence for Risk-Sensitive Reinforcement Learning](https://arxiv.org/abs/2307.01708) - We consider the problem of learning models for risk-sensitive reinforcement learning.
@@ -1771,6 +1774,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [High-Confidence Off-Policy (or Counterfactual) Variance Estimation](https://arxiv.org/abs/2101.09847) - Many sequential decision-making systems leverage data collected using prior policies to propose a new policy.
 - [Deep Hedging of Derivatives Using Reinforcement Learning](https://arxiv.org/abs/2103.16409) - This paper shows how reinforcement learning can be used to derive optimal hedging strategies for derivatives when there are transaction costs.
 - [Continuous-time Risk-sensitive Reinforcement Learning via Quadratic Variation Penalty](https://arxiv.org/abs/2404.12598) - This paper studies continuous-time risk-sensitive reinforcement learning (RL) under the entropy-regularized, exploratory diffusion process formulation with the exponential-form objective.
+- [Risk-Constrained Reinforcement Learning with Percentile Risk Criteria](https://arxiv.org/abs/1512.01629) - In many sequential decision-making problems one is interested in minimizing an expected cumulative cost while taking into account \emph{risk}, i.e., increased awareness of events of small probability and high.
 - [FR-LUX: Friction-Aware, Regime-Conditioned Policy Optimization for Implementable Portfolio Management](https://arxiv.org/abs/2510.02986) - Transaction costs and regime shifts are major reasons why paper portfolios fail in live trading.
 - [A Deep Reinforcement Learning Framework for the Financial Portfolio Management Problem](https://arxiv.org/abs/1706.10059) - Financial portfolio management is the process of constant redistribution of a fund into different financial products.
 - [q-Learning in Continuous Time](https://arxiv.org/abs/2207.00713) - We study the continuous-time counterpart of Q-learning for reinforcement learning (RL) under the entropy-regularized, exploratory diffusion process formulation introduced by Wang et al.
