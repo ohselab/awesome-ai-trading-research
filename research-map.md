@@ -40,8 +40,8 @@ analysis (3933), portfolio (1682), prediction (1363), risk (1136), other (483), 
 
 Co-occurrence graph of methods/concepts, partitioned by modularity:
 
-1. **portfolio optimization · stochastic control · transaction cost**
-2. **option pricing · deep learning · neural network**
+1. **option pricing · deep learning · neural network**
+2. **portfolio optimization · stochastic control · transaction cost**
 3. **large language model · machine learning · transformer**
 4. **limit order book · market impact · market making**
 5. **reinforcement learning · deep reinforcement learning · portfolio management**
