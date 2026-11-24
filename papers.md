@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1985** papers (S and A tier) from the live KB. Updated 2026-11-25.
+> Human-approved curation of the top **1991** papers (S and A tier) from the live KB. Updated 2026-11-25.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -13,7 +13,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [101 Formulaic Alphas](https://arxiv.org/abs/1601.00991) - We present explicit formulas - that are also computer code - for 101 real-life quantitative trading alphas.
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (189)
+### A2. Algorithmic Trading (191)
 
 **S-tier**
 
@@ -158,6 +158,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A data-driven merit order: Learning a fundamental electricity price model](https://arxiv.org/abs/2501.02963) - Electricity price forecasting approaches generally fall into two categories: data-driven models, which learn from historical patterns, or fundamental models, which simulate market mechanisms.
 - [Approximately optimal trade execution strategies under fast mean-reversion](https://arxiv.org/abs/2307.07024) - In a fixed time horizon, appropriately executing a large amount of a particular asset -- meaning a considerable portion of the volume traded within this frame -- is challenging.
 - [Optimal VWAP execution under transient price impact](https://arxiv.org/abs/1901.02327) - We solve the problem of optimal liquidation with volume weighted average price (VWAP) benchmark when the market impact is linear and transient.
+- [The Limits of Behavioral Early Warning for Copy-Trading Blow-Ups: A Pre-Registered, Full-Universe On-Chain Study (Hyperliquid)](https://arxiv.org/abs/2611.27988) - A common, rarely-tested assumption behind copy-trading risk controls is that "behavioral monitoring catches blow-ups": that a master trader's conduct drifts before the equity damage that wipes out followers.
 - [Look-Ahead-Freedom as Temporal Non-Interference: A Verifiable Correctness Property for Backtesting and Agentic Trading Pipelines](https://arxiv.org/abs/2607.04958) - Look-ahead bias (using information from after a decision epoch to make the decision at that epoch) is the dominant way a backtest or a machine-learning evaluation flatters a system that will disappoint in deployment.
 - [A semi-static replication approach to efficient hedging and pricing of callable IR derivatives](https://arxiv.org/abs/2202.01027) - We present a semi-static hedging algorithm for callable interest rate derivatives under an affine, multi-factor term-structure model.
 - [Trend-Following Strategies via Dynamic Momentum Learning](https://arxiv.org/abs/2106.08420) - Time series momentum strategies are widely applied in the quantitative financial industry and its academic research has grown rapidly since the work of Moskowitz, Ooi and Pedersen (2012).
@@ -168,6 +169,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Trading Electrons: Predicting DART Spread Spikes in ISO Electricity Markets](https://arxiv.org/abs/2601.05085) - We study the problem of forecasting and optimally trading day-ahead versus real-time (DART) price spreads in U.S.
 - [Neural variance reduction for stochastic differential equations](https://arxiv.org/abs/2209.12885) - Variance reduction techniques are of crucial importance for the efficiency of Monte Carlo simulations in finance applications.
 - [AlphaEvolve: A Learning Framework to Discover Novel Alphas in Quantitative Investment](https://arxiv.org/abs/2103.16196) - Alphas are stock prediction models capturing trading signals in a stock market.
+- [Empirical Limits of Risk-Averse Reinforcement Learning versus Gas-Aware Routing in Deterministic DeFi Execution](https://arxiv.org/abs/2611.27987) - The migration of order execution to Automated Market Makers (AMMs) introduces two deterministic frictions absent from classical microstructure: closed-form constant-product slippage and Maximal Extractable Value.
 - [Perpetual Demand Lending Pools](https://arxiv.org/abs/2502.06028) - Decentralized perpetuals protocols have collectively reached billions of dollars of daily trading volume, yet are still not serious competitors on the basis of trading volume with centralized venues such as Binance.
 - [Crypto Inverse-Power Options and Fractional Stochastic Volatility](https://arxiv.org/abs/2403.16006) - Recent empirical evidence has highlighted the crucial role of jumps in both price and volatility within the cryptocurrency market.
 - [Tradable Itô Signatures: A Model-Free, Interpretable Framework for Dynamic Hedging](https://arxiv.org/abs/2608.18120) - We propose an interpretable machine-learning framework for dynamic hedging using the Itô signature transform, which turns asset-price paths into a set of linear features that universally represent nonlinear functions.
@@ -531,7 +533,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (75)
+### B1. Factor Investing (76)
 
 **S-tier**
 
@@ -586,6 +588,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [From Feedback Loops to Policy Updates: Reinforcement Fine-Tuning for LLM-Based Alpha Factor Discovery](https://arxiv.org/abs/2605.15412) - Modern quantitative trading increasingly relies on systematic models to extract predictive signals from large-scale financial data, where alpha factor discovery plays a central role in transforming market.
 - [Common Risk Factors in Decentralized AI Subnets](https://arxiv.org/abs/2603.29751) - I derive a size premium from the constant-product automated market maker used to price Bittensor subnet tokens and test the prediction using daily data on 128 subnets.
 - [Asset Price Distributions and Efficient Markets](https://arxiv.org/abs/1810.12840) - We explore a decomposition in which returns on a large class of portfolios relative to the market depend on a smooth non-negative drift and changes in the asset price distribution.
+- [Per-Prediction Uncertainty Is Not a Regime Detector: A Detectability Bound and Two-Level Deployment for Cross-Sectional Equity Rankers](https://arxiv.org/abs/2611.27992) - Quantitative finance is increasingly exploring AI-native and agent-mediated allocation: when should an allocator trust a cross-sectional ranker after a silent regime shift that volatility controls miss?
 - [Style Miner: Find Significant and Stable Explanatory Factors in Time Series with Constrained Reinforcement Learning](https://arxiv.org/abs/2303.11716) - In high-dimensional time-series analysis, it is essential to have a set of key factors (namely, the style factors) that explain the change of the observed variable.
 - [AlphaRLM: Aligning Language Models for Literature-Grounded Symbolic Factor Discovery](https://arxiv.org/abs/2610.14959) - Formulaic alpha mining seeks to discover executable expressions that capture predictive market signals in a vast, noisy search space.
 - [Betting Against (Bad) Beta](https://arxiv.org/abs/2409.00416) - Frazzini and Pedersen (2014) Betting Against Beta (BAB) factor is based on the idea that high beta assets trade at a premium and low beta assets trade at a discount due to investor funding constraints.
@@ -653,7 +656,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (593)
+### B3. Portfolio Optimization (594)
 
 **S-tier**
 
@@ -1088,6 +1091,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Utility Maximization in a Multivariate Financial Market with Stochastic Drift](https://arxiv.org/abs/2009.14559) - We study a utility maximization problem in a financial market with a stochastic drift process, combining a worst-case approach with filtering techniques.
 - [Ex Ante and Scenario-Conditional Value of Information in Dynamic Portfolio Choice](https://arxiv.org/abs/2610.14821) - Portfolio decisions are often made under uncertainty about expected returns, and investors revise their beliefs as new information arrives.
 - [Non-asymptotic analysis of SGLD with discontinuous stochastic gradients: a new route to portfolio CVaR minimization](https://arxiv.org/abs/2611.00578) - Conditional-Value-at-Risk (CVaR) optimization is a fundamental tool in portfolio selection, yet its nonsmooth loss structure poses a challenge for the existing theory of stochastic gradient methods including.
+- [Wasserstein Penalisation as an Endogenous Breadth Constraint in Penalised Mean-Variance Portfolio Selection](https://arxiv.org/abs/2611.30046) - A manager who wants a long-only book and has read that Wasserstein-robust mean-variance selection improves risk-adjusted performance faces two decisions: how much robustness to buy, and how diversified to be.
 - [The Gibbs Posterior and Parametric Portfolio Choice](https://arxiv.org/abs/2603.02455) - Parametric portfolio policies may experience estimation risk.
 - [Optimization of utility-based shortfall risk: A non-asymptotic viewpoint](https://arxiv.org/abs/2310.18743) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR), which is a popular risk measure in finance.
 - [Risk Minimization, Regret Minimization and Progressive Hedging Algorithms](https://arxiv.org/abs/1705.00340) - This paper begins with a study on the dual representations of risk and regret measures and their impact on modeling multistage decision making under uncertainty.
@@ -1254,7 +1258,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (416)
+### B4. Financial Econometrics (417)
 
 **S-tier**
 
@@ -1418,6 +1422,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analytic Moments for GARCH Processes](https://arxiv.org/abs/1808.09666) - For a GJR-GARCH specification with a generic innovation distribution we derive analytic expressions for the first four conditional moments of the forward and aggregated returns and variances.
 - [Pricing Variance Swaps on Time-Changed Markov Processes](https://arxiv.org/abs/1705.01069) - We prove that the variance swap rate (fair strike) equals the price of a co-terminal European-style contract when the underlying is an exponential Markov process, time-changed by an arbitrary continuous stochastic.
 - [Calibration of a Hybrid Local-Stochastic Volatility Stochastic Rates Model with a Control Variate Particle Method](https://arxiv.org/abs/1701.06001) - We propose a novel and generic calibration technique for four-factor foreign-exchange hybrid local-stochastic volatility models with stochastic short rates.
+- [Marked INAR model and the rough Hawkes--Heston limit](https://arxiv.org/abs/2611.29565) - We develop a discrete-time Monte Carlo algorithm for the rough Hawkes-Heston model based on a nearly unstable marked integer-valued autoregressive (INAR) process.
 - [Optimal Empirical Risk Minimization under Temporal Distribution Shifts](https://arxiv.org/abs/2507.13287) - Temporal distribution shifts pose a key challenge for machine learning models trained and deployed in dynamically evolving environments.
 - [Decoupled Probabilistic Forecasting and Arbitrage-Aware Refinement of Implied Volatility Surfaces](https://arxiv.org/abs/2607.29220) - Implied volatility surface forecasting is essential for option valuation, hedging,and risk management, but remains difficult because future surfaces are stochastic while pricing inputs must satisfy static.
 - [Prediction of linear fractional stable motions using codifference, with application to non-Gaussian rough volatility](https://arxiv.org/abs/2507.15437) - The linear fractional stable motion (LFSM) extends the fractional Brownian motion (fBm) by considering $α$-stable increments.
@@ -1838,7 +1843,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (87)
+### C3. NLP / Sentiment Analysis (88)
 
 
 - [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) - Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models.
@@ -1864,6 +1869,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [PumpSense: Real-Time Detection and Target Extraction of Crypto Pump-and-Dumps on Telegram](https://arxiv.org/abs/2605.09431) - Cryptocurrency pump-and-dump schemes coordinated via Telegram threaten market integrity.
 - [Event-Aware Sentiment Factors from LLM-Augmented Financial Tweets: A Transparent Framework for Interpretable Quant Trading](https://arxiv.org/abs/2508.07408) - In this study, we wish to showcase the unique utility of large language models (LLMs) in financial semantic annotation and alpha signal discovery.
 - [Joint News, Attention Spillover,and Stock Returns](https://arxiv.org/abs/1703.02715) - Analyzing a comprehensive news dataset, we document that joint news coverage triggers attention contagion, causing temporarily inflated valuations for affected stocks.
+- [CCFinance: Reconstructing Financial News Samples from Web Archives](https://arxiv.org/abs/2611.30737) - Proprietary news archives assign stories to firms, so reproducing a financial study often requires access to both the articles and the vendor's assignments.
 - [Which Voices Move Markets? Speaker Identity and the Cross-Section of Post-Earnings Returns](https://arxiv.org/abs/2604.13260) - We utilize FinBERT, a domain-specific transformer model, to parse 6.5 million sentences from 16,428 S&P 500 quarterly earnings call transcripts (2015-2025) and demonstrate that post-earnings stock returns are not.
 - [Seeing the Goal, Missing the Truth: Human Accountability for AI Bias](https://arxiv.org/abs/2602.09504) - This research explores how human-defined goals influence the behavior of Large Language Models (LLMs) through purpose-conditioned cognition.
 - [FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets](https://arxiv.org/abs/2310.04793) - In the swiftly expanding domain of Natural Language Processing (NLP), the potential of GPT-based models for the financial sector is increasingly evident.
