@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1991** papers (S and A tier) from the live KB. Updated 2026-11-25.
+> Human-approved curation of the top **1995** papers (S and A tier) from the live KB. Updated 2026-11-25.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -656,7 +656,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (594)
+### B3. Portfolio Optimization (598)
 
 **S-tier**
 
@@ -794,6 +794,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [From Value Bounds to Policy-Distance and Active-Face Certificates: Same-Grid Duality for Constrained Dynamic Portfolios](https://arxiv.org/abs/2608.05901) - Neural and numerical policy solvers can produce feasible controls even when the optimal rule and its binding constraints are unavailable.
 - [Hedging option books using neural-SDE market models](https://arxiv.org/abs/2205.15991) - We study the capability of arbitrage-free neural-SDE market models to yield effective strategies for hedging options.
 - [Multilevel nested simulation for efficient risk estimation](https://arxiv.org/abs/1802.05016) - We investigate the problem of computing a nested expectation of the form $\mathbb{P}[\mathbb{E}[X|Y] \!\geq\!0]\!=\!\mathbb{E}[\textrm{H}(\mathbb{E}[X|Y])]$ where $\textrm{H}$ is the Heaviside function.
+- [Magic points in finance: Empirical integration for parametric option pricing](https://arxiv.org/abs/1511.00884) - We propose an offline-online procedure for Fourier transform based option pricing.
 - [From Binary Screens to Continuous Compliance: A Shariah Screening Measure for Portfolio Design](https://arxiv.org/abs/2512.22858) - Islamic equity screening relies on multiple binary rulebooks that often classify the same firm differently.
 - [Optimal Control of Reserve Asset Portfolios for Stablecoins](https://arxiv.org/abs/2508.09429) - Stablecoins promise par convertibility, yet issuers must balance immediate liquidity against yield on reserves to keep the peg credible.
 - [Breaking the Dimensional Barrier for Constrained Dynamic Portfolio Choice](https://arxiv.org/abs/2501.12600) - We propose a scalable, policy-centric framework for continuous-time multi-asset portfolio-consumption optimization under inequality constraints.
@@ -889,6 +890,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Continuity of Utility Maximization under Weak Convergence](https://arxiv.org/abs/1811.01420) - In this paper we find tight sufficient conditions for the continuity of the value of the utility maximization problem from terminal wealth with respect to the convergence in distribution of the underlying processes.
 - [Optimal investment with transient price impact](https://arxiv.org/abs/1804.07392) - We introduce a price impact model which accounts for finite market depth, tightness and resilience.
 - [Pricing American options using martingale bases](https://arxiv.org/abs/1604.03317) - In this work, we propose an algorithm to price American options by directly solving the dual minimization problem introduced by Rogers.
+- [Optimal Trading with Linear and (small) Non-Linear Costs](https://arxiv.org/abs/1511.07359) - We reconsider the problem of optimal trading in the presence of linear and quadratic costs, for arbitrary linear costs but in the limit where quadratic costs are small.
 - [Leveraged positions on decentralized lending platforms](https://arxiv.org/abs/2601.14005) - We develop a mathematical framework to optimize leveraged staking ("loopy") strategies in Decentralized Finance (DeFi), in which a staked asset is supplied as collateral, the underlying is borrowed and re-staked, and.
 - [Optimal Capital Deployment Under Stochastic Deal Arrivals: A Continuous-Time ADP Approach](https://arxiv.org/abs/2508.10300) - Suppose you are a fund manager with \$100 million to deploy and two years to invest it.
 - [Battery valuation on electricity intraday markets with liquidity costs](https://arxiv.org/abs/2412.15959) - In this paper, we propose a complete modelling framework to value several batteries in the electricity intraday market at the trading session scale.
@@ -960,6 +962,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Adversarial Training for Deep Hedging in Nonstationary Markets](https://arxiv.org/abs/2610.07162) - Deep hedging learns trading policies from historical or simulated market trajectories, yet under nonstationarity these training paths may not represent future market conditions.
 - [Neural network regression for Bermudan option pricing](https://arxiv.org/abs/1907.06474) - The pricing of Bermudan options amounts to solving a dynamic programming principle, in which the main difficulty, especially in high dimension, comes from the conditional expectation involved in the computation of.
 - [Portfolio choice, portfolio liquidation, and portfolio transition under drift uncertainty](https://arxiv.org/abs/1611.07843) - This paper presents several models addressing optimal portfolio choice, optimal portfolio liquidation, and optimal portfolio transition issues, in which the expected returns of risky assets are unknown.
+- [Shrinkage = Factor Model](https://arxiv.org/abs/1511.04764) - Shrunk sample covariance matrix is a factor model of a special form combining some (typically, style) risk factor(s) and principal components with a (block-)diagonal factor covariance matrix.
 - [Two Sides of Schur Damping: High-Dimensional Pseudo-Likelihoods and Portfolio Allocation](https://arxiv.org/abs/2606.14798) - Two communities that rarely cite each other -- spatial statisticians fitting high-dimensional weather fields, and quantitative investors building portfolios -- have independently arrived at the same mathematical.
 - [Sustainable Investment: ESG Impacts on Large Portfolio](https://arxiv.org/abs/2602.14439) - This paper investigates the impact of environmental, social, and governance (ESG) constraint on a regularized mean-variance (MV) portfolio optimization problem in a large-dimensional setting, in which a positive.
 - [Wishart conditional tail risk measures: An analytic approach](https://arxiv.org/abs/2602.06401) - This study introduces a new analytical framework for quantifying multivariate risk measures.
@@ -1180,6 +1183,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Active and Passive Portfolio Management with Latent Factors](https://arxiv.org/abs/1903.06928) - We address a portfolio selection problem that combines active (outperformance) and passive (tracking) objectives using techniques from convex analysis.
 - [Extending the Oracle Approximating Shrinkage to General Distributions](https://arxiv.org/abs/2610.22144) - The Oracle Approximating Shrinkage (OAS) estimator provides a closed-form, data-driven shrinkage intensity for regularizing sample covariance matrices toward a scaled identity target, but its derivation assumes.
 - [Mixing LSMC and PDE Methods to Price Bermudan Options](https://arxiv.org/abs/1803.07216) - We develop a mixed least squares Monte Carlo-partial differential equation (LSMC-PDE) method for pricing Bermudan style options on assets whose volatility is stochastic.
+- [Foundations for Wash Sales](https://arxiv.org/abs/1511.03704) - Consider an ephemeral sale-and-repurchase of a security resulting in the same position before the sale and after the repurchase.
 - [Optimal Covariance Cleaning for Heavy-Tailed Distributions: Insights from Information Theory](https://arxiv.org/abs/2304.14098) - In optimal covariance cleaning theory, minimizing the Frobenius norm between the true population covariance matrix and a rotational invariant estimator is a key step.
 - [Constrained monotone mean-variance problem with random coefficients](https://arxiv.org/abs/2212.14188) - This paper studies the monotone mean-variance (MMV) problem and the classical mean-variance (MV) problem with convex cone trading constraints in a market with random coefficients.
 - [Well Posedness of Utility Maximization Problems Under Partial Information in a Market with Gaussian Drift](https://arxiv.org/abs/2205.08614) - This paper investigates well posedness of utility maximization problems for financial markets where stock returns depend on a hidden Gaussian mean-reverting drift process.
