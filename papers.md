@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **1992** papers (S and A tier) from the live KB. Updated 2026-11-26.
+> Human-approved curation of the top **2002** papers (S and A tier) from the live KB. Updated 2026-11-26.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -532,7 +532,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (76)
+### B1. Factor Investing (77)
 
 **S-tier**
 
@@ -595,6 +595,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Network Momentum across Asset Classes](https://arxiv.org/abs/2308.11294) - We investigate the concept of network momentum, a novel trading signal derived from momentum spillover across assets.
 - [ESG as Priced Crash Insurance: State-Dependent Tail Risk and Deconfounding Evidence](https://arxiv.org/abs/2605.04479) - This research establishes ESG as a state dependent insurance mechanism against equity crashes by addressing the decoupling of unconditional alpha from tail risk resilience.
 - [From Search to Research: Exploring Search Scaling in Autonomous Quantitative Factor Mining](https://arxiv.org/abs/2609.35559) - Inference scaling has been shown to improve large language model (LLM) performance, and this principle naturally extends to autonomous LLM agents through increased search budgets, which we refer to as *search scaling*.
+- [Deconstructing the Low-Vol Anomaly](https://arxiv.org/abs/1510.01679) - We study several aspects of the so-called low-vol and low-beta anomalies, some already documented (such as the universality of the effect over different geographical zones), others hitherto not clearly discussed in.
 - [High-Dimensional Estimation, Basis Assets, and the Adaptive Multi-Factor Model](https://arxiv.org/abs/1804.08472) - The paper proposes a new algorithm for the high-dimensional financial data -- the Groupwise Interpretable Basis Selection (GIBS) algorithm, to estimate a new Adaptive Multi-Factor (AMF) asset pricing model, implied.
 - [Any Axes Are Allowed: A Characteristic-Axis Integral Diagnosis of Factor Models](https://arxiv.org/abs/2607.05091) - This paper extends the cap-axis integral diagnostic to general characteristic axes and measures factor-model pricing errors as bridge-alpha curves.
 - [Turnover-Adjusted Information Ratio](https://arxiv.org/abs/2105.10306) - In this paper, we study the behavior of information ratio (IR) as determined by the fundamental law of active investment management.
@@ -655,7 +656,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (595)
+### B3. Portfolio Optimization (602)
 
 **S-tier**
 
@@ -705,6 +706,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Neural Network Approach to Portfolio Optimization with Leverage Constraints:a Case Study on High Inflation Investment](https://arxiv.org/abs/2304.05297) - Motivated by the current global high inflation scenario, we aim to discover a dynamic multi-period allocation strategy to optimally outperform a passive benchmark while adhering to a bounded leverage limit.
 - [Optimal Portfolio Using Factor Graphical Lasso](https://arxiv.org/abs/2011.00435) - Graphical models are a powerful tool to estimate a high-dimensional inverse covariance (precision) matrix, which has been applied for a portfolio allocation problem.
 - [Canonical Portfolios: Optimal Asset and Signal Combination](https://arxiv.org/abs/2202.10817) - This paper presents a novel framework for analyzing the optimal asset and signal combination problem.
+- [Optimal Rebalancing Frequencies for Multidimensional Portfolios](https://arxiv.org/abs/1510.05097) - We study optimal investment with multiple assets in the presence of small proportional transaction costs.
 - [Asset and Factor Risk Budgeting: A Balanced Approach](https://arxiv.org/abs/2312.11132) - Portfolio optimization methods have evolved significantly since Markowitz introduced the mean-variance framework in 1952.
 - [The Decision Geometry of Covariance Estimation for the Global Minimum-Variance Portfolio under Heavy Tails](https://arxiv.org/abs/2606.27462) - The global minimum-variance portfolio (GMVP) is the canonical decision built from an estimated covariance matrix, yet covariance estimators are universally evaluated by matrix-norm loss, which is not the object the.
 - [Functional Tensor Trains for High-Order Greeks and Exposure Tails of Multi-Asset Structured Products](https://arxiv.org/abs/2610.42119) - Risk management of worst-of autocallables needs price sensitivities (Greeks) up to third order and the potential future exposure, a tail quantile of the note's future value.
@@ -763,6 +765,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Distributionally Robust Martingale Optimal Transport](https://arxiv.org/abs/2106.07191) - We study the problem of bounding path-dependent expectations (within any finite time horizon $d$) over the class of discrete-time martingales whose marginal distributions lie within a prescribed tolerance of a given.
 - [DGM: A deep learning algorithm for solving partial differential equations](https://arxiv.org/abs/1708.07469) - High-dimensional PDEs have been a longstanding computational challenge.
 - [A Universal End-to-End Approach to Portfolio Optimization via Deep Learning](https://arxiv.org/abs/2111.09170) - We propose a universal end-to-end framework for portfolio optimization where asset distributions are directly obtained.
+- [Portfolio Optimization under Expected Shortfall: Contour Maps of Estimation Error](https://arxiv.org/abs/1510.04943) - The contour maps of the error of historical resp.
 - [Excess Out-of-Sample Risk and Fleeting Modes](https://arxiv.org/abs/2205.01012) - Using Random Matrix Theory, we propose a universal and versatile tool to reveal the existence of "fleeting modes", i.e.
 - [Correlation scenarios and correlation stress testing](https://arxiv.org/abs/2107.06839) - We develop a general approach for stress testing correlations of financial asset portfolios.
 - [Signal Correlation, IC, and PnL Dependence](https://arxiv.org/abs/2609.09588) - Signal correlation and PnL correlation are correlations over different index sets - across assets at each date versus across dates for scalar payoffs - and practitioners often treat the first as a proxy for the second.
@@ -855,6 +858,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Utility maximization under endogenous pricing](https://arxiv.org/abs/2005.04312) - We study the expected utility maximization problem of a large investor who is allowed to make transactions on tradable assets in an incomplete financial market with endogenous permanent market impacts.
 - [Risk measures beyond frictionless markets](https://arxiv.org/abs/2111.08294) - We develop a general theory of risk measures that determines the optimal amount of capital to raise and invest in a portfolio of reference traded securities in order to meet a pre-specified regulatory requirement.
 - [Model-free bounds for multi-asset options using option-implied information and their exact computation](https://arxiv.org/abs/2006.14288) - We consider derivatives written on multiple underlyings in a one-period financial market, and we are interested in the computation of model-free upper and lower bounds for their arbitrage-free prices.
+- [Risk management under Omega measure](https://arxiv.org/abs/1510.05790) - We prove that the Omega measure, which considers all moments when assessing portfolio performance, is equivalent to the widely used Sharpe ratio under jointly elliptic distributions of returns.
 - [Decision-Focused Forecasting: A Differentiable Multistage Optimisation Architecture](https://arxiv.org/abs/2405.14719) - Most decision-focused learning work has focused on single stage problems whereas many real-world decision problems are more appropriately modelled using multistage optimisation.
 - [Mixing-Law Uncertainty in Multivariate Normal Mean-Variance Mixtures: Semi-parametric Estimation and Robust Cumulative-Prospect Decisions](https://arxiv.org/abs/2607.18813) - The distribution of a normal mean-variance mixture depends on the law of its positive mixing variable.
 - [Separated Signal Libraries: Packing, Saturation, and Joint Spectral Limits](https://arxiv.org/abs/2609.17609) - We study libraries of cross-sectional signals: at each date, a forecast vector over $d$ assets intended to predict the next period's cross-sectional return.
@@ -863,6 +867,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Portfolio diversification and model uncertainty: a robust dynamic mean-variance approach](https://arxiv.org/abs/1809.01464) - This paper focuses on a dynamic multi-asset mean-variance portfolio selection problem under model uncertainty.
 - [Computational Methods for Martingale Optimal Transport problems](https://arxiv.org/abs/1710.07911) - We establish numerical methods for solving the martingale optimal transport problem (MOT) - a version of the classical optimal transport with an additional martingale constraint on transport's dynamics.
 - [Inverse Optimization of Convex Risk Functions](https://arxiv.org/abs/1607.07099) - The theory of convex risk functions has now been well established as the basis for identifying the families of risk functions that should be used in risk averse optimization problems.
+- [Coherent CVA and FVA with Liability Side Pricing of Derivatives](https://arxiv.org/abs/1510.07199) - This article presents FVA and CVA of a bilateral derivative in a coherent manner, based on recent developments in fair value accounting and ISDA standards.
 - [Testing for the Minimum Mean-Variance Spanning Set](https://arxiv.org/abs/2501.19213) - This paper explores the estimation and inference of the minimum spanning set (MSS), the smallest subset of risky assets that spans the mean-variance efficient frontier of the full asset set.
 - [Rough kernel hedging](https://arxiv.org/abs/2501.09683) - Building on the functional-analytic framework of operator-valued kernels and un-truncated signature kernels, we propose a scalable, provably convergent signature-based algorithm for a broad class of high-dimensional.
 - [The Cost of Misspecifying Price Impact](https://arxiv.org/abs/2306.00599) - Portfolio managers' orders trade off return and trading cost predictions.
@@ -1026,6 +1031,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [When to efficiently rebalance a portfolio](https://arxiv.org/abs/2308.08745) - A constant weight asset allocation is a popular investment strategy and is optimal under a suitable continuous model.
 - [Law-invariant functionals that collapse to the mean: Beyond convexity](https://arxiv.org/abs/2106.01281) - We establish general "collapse to the mean" principles that provide conditions under which a law-invariant functional reduces to an expectation.
 - [Portfolio Diversification and Concentration under Dependence Uncertainty: A Majorization Approach](https://arxiv.org/abs/2609.04496) - Modern portfolio theory identifies diversification as the primary tool for risk reduction.
+- [Pathwise no-arbitrage in a class of Delta hedging strategies](https://arxiv.org/abs/1511.00026) - We consider a strictly pathwise setting for Delta hedging exotic options, based on Föllmer's pathwise Itō calculus.
 - [Tractable bank capital structure: optimal control under Basel III constraints](https://arxiv.org/abs/2603.14557) - Banks must optimize risky investments, dividend payouts, and capital structure under tight Basel III solvency and liquidity constraints, while costly equity issuance serves as a distress-recovery tool.
 - [On Reference-Regulated Multiperiod Mean-Variance Portfolio Optimization in High Dimensions](https://arxiv.org/abs/2606.13697) - The multiperiod mean-variance (MV) portfolio optimization serves as a vital expansion of Markowitz's static MV portfolio selection framework.
 - [Understanding the Long-Only Minimum Variance Portfolio](https://arxiv.org/abs/2603.07692) - For a covariance matrix coming from a factor model of returns, we investigate the relationship between the long-only global minimum variance portfolio and the asset exposures to the factors.
@@ -1096,6 +1102,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimization of utility-based shortfall risk: A non-asymptotic viewpoint](https://arxiv.org/abs/2310.18743) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR), which is a popular risk measure in finance.
 - [Risk Minimization, Regret Minimization and Progressive Hedging Algorithms](https://arxiv.org/abs/1705.00340) - This paper begins with a study on the dual representations of risk and regret measures and their impact on modeling multistage decision making under uncertainty.
 - [Estimation of Risk Contributions with MCMC](https://arxiv.org/abs/1702.03098) - Determining risk contributions of unit exposures to portfolio-wide economic capital is an important task in financial risk management.
+- [Hedging with Temporary Price Impact](https://arxiv.org/abs/1510.03223) - We consider the problem of hedging a European contingent claim in a Bachelier model with transient price impact as proposed by Almgren and Chriss.
 - [Convergence of Neural Network Policies for Risk--Reward Optimization](https://arxiv.org/abs/2603.06563) - We develop a neural-network framework for multi-period risk--reward stochastic control problems with constrained two-step feedback policies that may be discontinuous in the state.
 - [S-shaped Utility Maximization with VaR Constraint and Partial Information](https://arxiv.org/abs/2506.10103) - We study S-shaped utility maximisation with VaR constraint and unobservable drift coefficient.
 - [Pathwise Portfolio Theory and Market Viability](https://arxiv.org/abs/2607.18705) - The theory of portfolios, and its allied notions and fundamental results concerning growth optimality, the numéraire property, and ``market viability'' -- which rules out the possibility of financing nontrivial.
@@ -1174,6 +1181,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Fair Estimation of Capital Risk Allocation](https://arxiv.org/abs/1902.10044) - In this paper we develop a novel methodology for estimation of risk capital allocation.
 - [Equilibrium Asset Pricing with Transaction Costs](https://arxiv.org/abs/1901.10989) - We study risk-sharing economies where heterogenous agents trade subject to quadratic transaction costs.
 - [Pointwise Arbitrage Pricing Theory in Discrete Time](https://arxiv.org/abs/1612.07618) - We develop a robust framework for pricing and hedging of derivative securities in discrete-time financial markets.
+- [Optimal Portfolio Liquidation and Dynamic Mean-variance Criterion](https://arxiv.org/abs/1510.09110) - In this paper, we consider the optimal portfolio liquidation problem under the dynamic mean-variance criterion and derive time-consistent solutions in three important models.
 - [Reinforcement Learning for Financial Index Tracking](https://arxiv.org/abs/2308.02820) - We propose the first discrete-time infinite-horizon dynamic formulation of the financial index tracking problem under both return-based tracking error and value-based tracking error.
 - [Rethinking Synthetic Scenario Realism: Compatibility, Not Fidelity, Drives Hedging Performance](https://arxiv.org/abs/2608.20842) - Deep hedging is a data-driven approach to learn hedging strategies.
 - [Cost-Sensitive Online Window Size Selection for Portfolio Management](https://arxiv.org/abs/2609.29887) - This paper investigates cost-sensitive online window size selection for portfolio management under changing market conditions.
@@ -1258,7 +1266,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (419)
+### B4. Financial Econometrics (421)
 
 **S-tier**
 
@@ -1430,6 +1438,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Prediction of linear fractional stable motions using codifference, with application to non-Gaussian rough volatility](https://arxiv.org/abs/2507.15437) - The linear fractional stable motion (LFSM) extends the fractional Brownian motion (fBm) by considering $α$-stable increments.
 - [Econometric modelling and forecasting of intraday electricity prices](https://arxiv.org/abs/1812.09081) - In the following paper, we analyse the ID$_3$-Price in the German Intraday Continuous electricity market using an econometric time series model.
 - [Pricing Bounds for VIX Derivatives via Least Squares Monte Carlo](https://arxiv.org/abs/1611.00464) - Derivatives on the Chicago Board Options Exchange volatility index (VIX) have gained significant popularity over the last decade.
+- [Quantile Coherency: A General Measure for Dependence between Cyclical Economic Variables](https://arxiv.org/abs/1510.06946) - In this paper, we introduce quantile coherency to measure general dependence structures emerging in the joint distribution in the frequency domain and argue that this type of dependence is natural for economic time.
 - [Estimating the roughness exponent of stochastic volatility from discrete observations of the integrated variance](https://arxiv.org/abs/2307.02582) - We consider the problem of estimating the roughness of the volatility process in a stochastic volatility model that arises as a nonlinear function of fractional Brownian motion with drift.
 - [An adaptive volatility method for probabilistic forecasting and its application to the M6 financial forecasting competition](https://arxiv.org/abs/2303.01855) - In this paper, we address the problem of probabilistic forecasting using an adaptive volatility method rooted in classical time-varying volatility models and leveraging online stochastic optimization algorithms.
 - [Mod-Poisson approximation schemes: Applications to credit risk](https://arxiv.org/abs/2211.04436) - We introduce a new numerical approximation method for functionals of factor credit portfolio models based on the theory of mod-$φ$ convergence and mod-$φ$ approximation schemes.
@@ -1572,6 +1581,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Volatility Spillovers and Heavy Tails: A Large t-Vector AutoRegressive Approach](https://arxiv.org/abs/1708.02073) - Volatility is a key measure of risk in financial analysis.
 - [Fast Quantization of Stochastic Volatility Models](https://arxiv.org/abs/1704.06388) - Recursive Marginal Quantization (RMQ) allows fast approximation of solutions to stochastic differential equations in one-dimension.
 - [The Jacobi Stochastic Volatility Model](https://arxiv.org/abs/1605.07099) - We introduce a novel stochastic volatility model where the squared volatility of the asset return follows a Jacobi process.
+- [Networks, Dynamic Factors, and the Volatility Analysis of High-Dimensional Financial Series](https://arxiv.org/abs/1510.05118) - We consider weighted directed networks for analysing, over the period 2000-2013, the interdependencies between volatilities of a large panel of stocks belonging to the S\&P100 index.
 - [FSL-BDP: Federated Survival Learning with Bayesian Differential Privacy for Credit Risk Modeling](https://arxiv.org/abs/2601.11134) - Credit risk models are a critical decision-support tool for financial institutions, yet tightening data-protection rules (e.g., GDPR, CCPA) increasingly prohibit cross-border sharing of borrower data, even as these.
 - [The Three-Dimensional Decomposition of Volatility Memory](https://arxiv.org/abs/2512.02166) - This paper develops a three-dimensional decomposition of volatility memory into orthogonal components of level, shape, and tempo.
 - [Heads, Not Backbones: Output Heads Dominate Architectures on Fat-Tailed Returns](https://arxiv.org/abs/2606.30037) - In a deep forecasting pipeline for fat-tailed financial returns at short horizons, which matters more - the backbone architecture or the output head?
