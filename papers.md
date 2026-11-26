@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2002** papers (S and A tier) from the live KB. Updated 2026-11-27.
+> Human-approved curation of the top **2003** papers (S and A tier) from the live KB. Updated 2026-11-27.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -1266,7 +1266,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (421)
+### B4. Financial Econometrics (422)
 
 **S-tier**
 
@@ -1495,6 +1495,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time series models with infinite-order partial copula dependence](https://arxiv.org/abs/2107.00960) - Stationary and ergodic time series can be constructed using an s-vine decomposition based on sets of bivariate copula functions.
 - [Bayesian Inference on Volatility in the Presence of Infinite Jump Activity and Microstructure Noise](https://arxiv.org/abs/1909.04853) - Volatility estimation based on high-frequency data is key to accurately measure and control the risk of financial assets.
 - [Capturing Model Risk and Rating Momentum in the Estimation of Probabilities of Default and Credit Rating Migrations](https://arxiv.org/abs/1809.09889) - We present two methodologies on the estimation of rating transition probabilities within Markov and non-Markov frameworks.
+- [Large deviations for integrated exponentials of Gaussian Volterra processes - application to variance options](https://arxiv.org/abs/2611.34567) - We prove small-time large deviations for the normalised time integral of the exponential of a Gaussian Volterra process, and complement it with a central limit theorem and moderate deviations.
 - [Transfer Learning (Il)liquidity](https://arxiv.org/abs/2512.11731) - The estimation of the Risk Neutral Density (RND) implicit in option prices is challenging, especially in illiquid markets.
 - [Selective Forgetting in Option Calibration: An Operator-Theoretic Gauss-Newton Framework](https://arxiv.org/abs/2511.14980) - Calibration of option pricing models is routinely repeated as markets evolve, yet modern systems lack an operator for removing data from a calibrated model without full retraining.
 - [Wasserstein-Barycentric Interaction Fields for Spatial Factor Models: Evidence from Language-Model Representations](https://arxiv.org/abs/2608.29669) - Spatial return models take the interaction matrix as given and leave feedback uninterpreted.
