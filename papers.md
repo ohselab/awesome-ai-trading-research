@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2012** papers (S and A tier) from the live KB. Updated 2026-11-28.
+> Human-approved curation of the top **2018** papers (S and A tier) from the live KB. Updated 2026-11-28.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -660,13 +660,14 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (603)
+### B3. Portfolio Optimization (608)
 
 **S-tier**
 
 - [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) - In a recent paper, Schmelzer and Hastie argue that Markowitz's Critical Line Algorithm and the LASSO path trace the same curve.
 - [KellyBoost: Growth-Optimal Portfolio Construction with Gradient-Boosted Trees](https://arxiv.org/abs/2608.23393) - KellyBoost is a single multi-output XGBoost model whose softmax output is the portfolio: with y the vector of per-asset holding-period returns, the training loss is - log(1 + w y), the negative log growth rate, so.
 - [Portfolio Construction as Linearly Constrained Separable Optimization](https://arxiv.org/abs/2103.05455) - Mean-variance portfolio optimization problems often involve separable nonconvex terms, including penalties on capital gains, integer share constraints, and minimum position and trade sizes.
+- [Heterotic Risk Models](https://arxiv.org/abs/1508.04883) - We give a complete algorithm and source code for constructing what we refer to as heterotic risk models (for equities), which combine: i) granularity of an industry classification; ii) diagonality of the principal.
 - [Deep Empirical Risk Minimization in finance: looking into the future](https://arxiv.org/abs/2011.09349) - Many modern computational approaches to classical problems in quantitative finance are formulated as empirical loss minimization (ERM), allowing direct applications of classical results from statistical machine learning.
 
 **A-tier**
@@ -850,6 +851,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Simple Explicit Formula for Near-Optimal Stochastic Lifestyling](https://arxiv.org/abs/1801.00980) - In life-cycle economics the Samuelson paradigm (Samuelson, 1969) states that the optimal investment is in constant proportions out of lifetime wealth composed of current savings and the present value of future income.
 - [Feasible sub-replicating portfolios for basket options via the block rearrangement algorithm](https://arxiv.org/abs/2611.26119) - We construct sub-replicating portfolios of vanilla options for a basket call when the marginal distributions of the underlying assets are known and their dependence is not.
 - [Distributional Deep Hedging](https://arxiv.org/abs/2611.26652) - Deep hedging learns a hedging strategy by optimising a risk preference over a neural-network policy.
+- [Robust replication of barrier-style claims on price and volatility](https://arxiv.org/abs/1508.00632) - We show how to price and replicate a variety of barrier-style claims written on the $\log$ price $X$ and quadratic variation $\langle X \rangle$ of a risky asset.
 - [What Does Deep Hedging Actually Learn? Delta Corrections, Regime Fragility, and Symbolic Distillation](https://arxiv.org/abs/2605.21696) - This paper studies empirical deep hedging for S&P 500 index options under a local downside-shortfall reward.
 - [Constructing elicitable risk measures](https://arxiv.org/abs/2503.03471) - We provide a constructive way of defining new elicitable risk measures that are characterised by a multiplicative scoring function.
 - [Pricing American options under rough volatility using deep-signatures and signature-kernels](https://arxiv.org/abs/2501.06758) - We extend the signature-based primal and dual solutions to the optimal stopping problem recently introduced in [Bayer et al.: Primal and dual optimal stopping with signatures, to appear in Finance & Stochastics.
@@ -1103,6 +1105,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Utility Maximization in a Multivariate Financial Market with Stochastic Drift](https://arxiv.org/abs/2009.14559) - We study a utility maximization problem in a financial market with a stochastic drift process, combining a worst-case approach with filtering techniques.
 - [Ex Ante and Scenario-Conditional Value of Information in Dynamic Portfolio Choice](https://arxiv.org/abs/2610.14821) - Portfolio decisions are often made under uncertainty about expected returns, and investors revise their beliefs as new information arrives.
 - [Non-asymptotic analysis of SGLD with discontinuous stochastic gradients: a new route to portfolio CVaR minimization](https://arxiv.org/abs/2611.00578) - Conditional-Value-at-Risk (CVaR) optimization is a fundamental tool in portfolio selection, yet its nonsmooth loss structure poses a challenge for the existing theory of stochastic gradient methods including.
+- [Long run risk sensitive portfolio with general factors](https://arxiv.org/abs/1508.05460) - In the paper portfolio optimization over long run risk sensitive criterion is considered.
 - [The Gibbs Posterior and Parametric Portfolio Choice](https://arxiv.org/abs/2603.02455) - Parametric portfolio policies may experience estimation risk.
 - [Optimization of utility-based shortfall risk: A non-asymptotic viewpoint](https://arxiv.org/abs/2310.18743) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR), which is a popular risk measure in finance.
 - [Risk Minimization, Regret Minimization and Progressive Hedging Algorithms](https://arxiv.org/abs/1705.00340) - This paper begins with a study on the dual representations of risk and regret measures and their impact on modeling multistage decision making under uncertainty.
@@ -1270,8 +1273,10 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Analytic approach to variance optimization under an $\ell_1$ constraint](https://arxiv.org/abs/1709.08755) - The optimization of the variance supplemented by a budget constraint and an asymmetric $\ell_1$ regularizer is carried out analytically by the replica method borrowed from the theory of disordered systems.
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
+- [Volatility Harvesting: Extracting Return from Randomness](https://arxiv.org/abs/1508.05241) - Studying Binomial and Gaussian return dynamics in discrete time, we show how excess volatility can be traded to create growth.
+- [Minimizing the Expected Lifetime Spent in Drawdown under Proportional Consumption](https://arxiv.org/abs/1508.01914) - We determine the optimal amount to invest in a Black-Scholes financial market for an individual who consumes at a rate equal to a constant proportion of her wealth and who wishes to minimize the expected time that.
 
-### B4. Financial Econometrics (425)
+### B4. Financial Econometrics (426)
 
 **S-tier**
 
@@ -1691,6 +1696,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [More Mentions, Less Information? Diagnosing Identity and Alignment in Reddit Embeddings for Volatility Forecasting](https://arxiv.org/abs/2610.25468) - Since the 2021 GameStop short squeeze, r/WallStreetBets (WSB) has been associated with episodes of extreme volatility, and its text is increasingly used to forecast volatility.
 - [Compiling and forecasting implied volatility surfaces via survey sampling, tempered inverse-probability sequence learning, and causal activity clocks](https://arxiv.org/abs/2610.33438) - Compiling implied volatility (IV) surfaces and forecasting derivative risk from high-frequency equity and options feeds requires addressing contract heterogeneity, schema shifts, volatility clustering, and.
 - [Multivariate Garch with dynamic beta](https://arxiv.org/abs/1609.07051) - We investigate a solution for the problems related to the application of multivariate GARCH models to markets with a large number of stocks by restricting the form of the conditional covariance matrix.
+- [GMM Estimation of Affine Term Structure Models](https://arxiv.org/abs/1508.01661) - This article investigates parameter estimation of affine term structure models by means of the generalized method of moments.
 - [Crossing penalised CAViaR](https://arxiv.org/abs/2501.10564) - Dynamic quantiles, or Conditional Autoregressive Value at Risk (CAViaR) models, have been extensively studied at the individual level.
 - [Dynamically Consistent Analysis of Realized Covariations in Term Structure Models](https://arxiv.org/abs/2406.19412) - In this article we show how to analyze the covariation of bond prices nonparametrically and robustly, staying consistent with a general no-arbitrage setting.
 - [Supervised Dynamic PCA: Linear Dynamic Forecasting with Many Predictors](https://arxiv.org/abs/2307.07689) - This paper proposes a novel dynamic forecasting method using a new supervised Principal Component Analysis (PCA) when a large number of predictors are available.
