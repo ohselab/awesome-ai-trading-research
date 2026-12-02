@@ -1,17 +1,18 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2039** papers (S and A tier) from the live KB. Updated 2026-12-03.
+> Human-approved curation of the top **2042** papers (S and A tier) from the live KB. Updated 2026-12-03.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
 
 ## A. System Trading (Rule-Based)
 
-### A1. Technical Analysis (2)
+### A1. Technical Analysis (3)
 
 
 - [101 Formulaic Alphas](https://arxiv.org/abs/1601.00991) - We present explicit formulas - that are also computer code - for 101 real-life quantitative trading alphas.
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
+- [Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration](https://arxiv.org/abs/2612.02302) - The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-weighted support.
 
 ### A2. Algorithmic Trading (193)
 
@@ -537,7 +538,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (77)
+### B1. Factor Investing (78)
 
 **S-tier**
 
@@ -564,6 +565,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Eigenvalue tests for the number of latent factors in short panels](https://arxiv.org/abs/2210.16042) - This paper studies new tests for the number of latent factors in a large cross-sectional factor model with small time dimension.
 - [From Hypotheses to Factors: Constrained LLM Agents in Cryptocurrency Markets](https://arxiv.org/abs/2604.26747) - LLM agents are promising tools for empirical discovery, but their flexibility can also turn discovery into uncontrolled search.
 - [Equity Factors: To Short Or Not To Short, That Is The Question](https://arxiv.org/abs/2003.10419) - What is the best market-neutral implementation of classical Equity Factors?
+- [The construction premium](https://arxiv.org/abs/2612.01559) - Factors that sort on the same characteristic earn different alphas, depending on how they are constructed.
 - [Spanning analysis of stock market anomalies under Prospect Stochastic Dominance](https://arxiv.org/abs/2004.02670) - We develop and implement methods for determining whether introducing new securities or relaxing investment constraints improves the investment opportunity set for prospect investors.
 - [Stochastic Discount Factors with Cross-Asset Spillovers](https://arxiv.org/abs/2602.20856) - This paper develops a unified framework that links firm-level predictive signals, cross-asset spillovers, and the stochastic discount factor (SDF).
 - [Constructing long-short stock portfolio with a new listwise learn-to-rank algorithm](https://arxiv.org/abs/2104.12484) - Factor strategies have gained growing popularity in industry with the fast development of machine learning.
@@ -662,7 +664,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (613)
+### B3. Portfolio Optimization (614)
 
 **S-tier**
 
@@ -1136,6 +1138,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regression Monte Carlo for Impulse Control](https://arxiv.org/abs/2203.06539) - I develop a numerical algorithm for stochastic impulse control in the spirit of Regression Monte Carlo for optimal stopping.
 - [Dynamic Portfolio Optimization with Inverse Covariance Clustering](https://arxiv.org/abs/2112.15499) - Market conditions change continuously.
 - [On minimising a portfolio's shortfall probability](https://arxiv.org/abs/1602.02192) - We obtain a lower asymptotic bound on the decay rate of the probability of a portfolio's underperformance against a benchmark over a large time horizon.
+- [Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry](https://arxiv.org/abs/2612.01061) - We study uniform estimation of the portfolio fourth moment $m_4(w) = \mathbb{E}\langle w,x\rangle^4$ over weights $w\in\mathbb{R}^n$ of $n$ assets from $T$ i.i.d.
 - [Efficient Multivariate Kelly Optimization Reveals Sigmoidal Scaling Laws](https://arxiv.org/abs/2604.24723) - For a sequence of binary bets, the Kelly criterion provides a closed-form solution that maximizes the expected growth rate of wealth.
 - [Capital allocation and tail central moments for the multivariate normal mean-variance mixture distribution](https://arxiv.org/abs/2601.00568) - Capital allocation is a procedure used to assess the risk contributions of individual risk components to the total risk of a portfolio.
 - [Dynamically optimal portfolios for monotone mean--variance preferences](https://arxiv.org/abs/2503.08272) - Monotone mean-variance (MMV) utility is the minimal modification of the classical Markowitz utility that respects rational ordering of investment opportunities.
