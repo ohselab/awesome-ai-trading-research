@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2042** papers (S and A tier) from the live KB. Updated 2026-12-03.
+> Human-approved curation of the top **2046** papers (S and A tier) from the live KB. Updated 2026-12-03.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -538,7 +538,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (78)
+### B1. Factor Investing (79)
 
 **S-tier**
 
@@ -586,6 +586,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Machine Learning Enhanced Multi-Factor Quantitative Trading: A Cross-Sectional Portfolio Optimization Approach with Bias Correction](https://arxiv.org/abs/2507.07107) - Rolling-window factor pipelines for Chinese A-share markets contain a subtle but costly flaw: daily price-move limits (+/-10% main-board, +/-20% STAR/ChiNext) render a fraction of closing prices non-executable, yet.
 - [Statistical Industry Classification](https://arxiv.org/abs/1607.04883) - We give complete algorithms and source code for constructing (multilevel) statistical industry classifications, including methods for fixing the number of clusters at each level (and the number of levels).
 - [$\text{Alpha}^2$: Discovering Logical Formulaic Alphas using Deep Reinforcement Learning](https://arxiv.org/abs/2406.16505) - Alphas are pivotal in providing signals for quantitative trading.
+- [Sharper asset ranking from total drawdown durations](https://arxiv.org/abs/1505.01333) - The total duration of drawdowns is shown to provide a moment-free, unbiased, efficient and robust estimator of Sharpe ratios both for Gaussian and heavy-tailed price returns.
 - [AlphaPADI: Formulaic Alpha Discovery via Pool-Aware Hierarchical Discrete Diffusion](https://arxiv.org/abs/2610.04959) - Formulaic alpha discovery seeks symbolic expressions that predict cross-sectional asset returns.
 - [A diagnostic criterion for approximate factor structure](https://arxiv.org/abs/1612.04990) - We build a simple diagnostic criterion for approximate factor structure in large cross-sectional equity datasets.
 - [Dynamic Latent-Factor Model with High-Dimensional Asset Characteristics](https://arxiv.org/abs/2405.15721) - We develop novel estimation procedures with supporting econometric theory for a dynamic latent-factor model with high-dimensional asset characteristics, that is, the number of characteristics is on the order of the.
@@ -664,7 +665,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (614)
+### B3. Portfolio Optimization (616)
 
 **S-tier**
 
@@ -1060,6 +1061,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Betas, Benchmarks and Beating the Market](https://arxiv.org/abs/1807.09919) - We give an explicit formulaic algorithm and source code for building long-only benchmark portfolios and then using these benchmarks in long-only market outperformance strategies.
 - [Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration](https://arxiv.org/abs/2611.17902) - We study the well-posedness and stability of a semimartingale optimal transport problem with partial marginal constraints at several maturities, motivated by the calibration of financial models to finitely many.
 - [Exponentially concave functions and high dimensional stochastic portfolio theory](https://arxiv.org/abs/1603.01865) - We consider the following problem in stochastic portfolio theory.
+- [Approximate hedging problem with transaction costs in stochastic volatility markets](https://arxiv.org/abs/1505.02546) - This paper studies the problem of option replication in general stochastic volatility markets with transaction costs, using a new specification for the volatility adjustment in Leland's algorithm \cite{Leland}.
 - [Optimal investment under capital gains taxes](https://arxiv.org/abs/2602.15177) - We generalize classical results on the existence of optimal portfolios in discrete time frictionless market models to models with capital gains taxes.
 - [A mathematical study of the excess growth rate](https://arxiv.org/abs/2510.25740) - The excess growth rate, defined as the gap in Jensen's inequality for the logarithm, is a fundamental functional in portfolio theory.
 - [Predictive Decision Synthesis for Portfolios: Betting on Better Models](https://arxiv.org/abs/2405.01598) - We discuss and develop Bayesian dynamic modelling and predictive decision synthesis for portfolio analysis.
@@ -1101,6 +1103,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Conditional Correlations and Principal Regression Analysis for Futures](https://arxiv.org/abs/1912.12354) - We explore the effect of past market movements on the instantaneous correlations between assets within the futures market.
 - [Optimal Investment and Pricing in the Presence of Defaults](https://arxiv.org/abs/1703.00062) - We consider the optimal investment problem when the traded asset may default, causing a jump in its price.
 - [Multi-Period Portfolio Optimization: Translation of Autocorrelation Risk to Excess Variance](https://arxiv.org/abs/1606.06578) - Growth-optimal portfolios are guaranteed to accumulate higher wealth than any other investment strategy in the long run.
+- [Optimal Investment to Minimize the Probability of Drawdown](https://arxiv.org/abs/1506.00166) - We determine the optimal investment strategy in a Black-Scholes financial market to minimize the so-called {\it probability of drawdown}, namely, the probability that the value of an investment portfolio reaches some.
 - [Rethinking Portfolio Risk: Forecasting Volatility Through Cointegrated Asset Dynamics](https://arxiv.org/abs/2509.23533) - We introduce the Historical and Dynamic Volatility Ratios (HVR/DVR) and show that equity and index volatilities are cointegrated at intraday and daily horizons.
 - [The Interplay between Utility and Risk in Portfolio Selection](https://arxiv.org/abs/2509.10351) - We revisit the problem of portfolio selection, where an investor maximizes utility subject to a risk constraint.
 - [Neural Network Convergence for Variational Inequalities](https://arxiv.org/abs/2509.26535) - We propose an approach to applying neural networks on linear parabolic variational inequalities.
@@ -1286,7 +1289,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (437)
+### B4. Financial Econometrics (438)
 
 **S-tier**
 
@@ -1537,6 +1540,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Tail risk forecasting using Bayesian realized EGARCH models](https://arxiv.org/abs/2008.05147) - This paper develops a Bayesian framework for the realized exponential generalized autoregressive conditional heteroskedasticity (realized EGARCH) model, which can incorporate multiple realized volatility measures for.
 - [Vol-of-vol expansion for (rough) stochastic volatility models](https://arxiv.org/abs/1910.03245) - We introduce an asymptotic small noise expansion, a so called vol-of-vol expansion, for potentially infinite dimensional and rough stochastic volatility models.
 - [SINH-acceleration: efficient evaluation of probability distributions, option pricing, and Monte-Carlo simulations](https://arxiv.org/abs/1808.05295) - Characteristic functions of several popular classes of distributions and processes admit analytic continuation into unions of strips and open coni around $\mathbb{R}\subset \mathbb{C}$.
+- [Structural default model with mutual obligations](https://arxiv.org/abs/1505.02039) - This paper considers mutual obligations in the interconnected bank system and analyzes their influence on joint and marginal survival probabilities as well as CDS and FTD prices for the individual banks.
 - [A Censored Transformed Model for Proportional Outcomes with Boundary Mass and an Application to Loss Given Default Modeling](https://arxiv.org/abs/2606.21515) - We introduce the zero-one censored transformed normal (ZOC-TN) model for proportional responses with potential probability mass at the boundaries 0 and 1.
 - [Asymptotic and finite-sample distributions of one- and two-sample empirical relative entropy, with application to change-point detection](https://arxiv.org/abs/2512.16411) - Relative entropy, as a divergence metric between two distributions, can be used for offline change-point detection and extends classical methods that mainly rely on moment-based discrepancies.
 - [Marketron Through the Looking Glass: From Equity Dynamics to Option Pricing in Incomplete Markets](https://arxiv.org/abs/2508.09863) - The Marketron model, introduced by [Halperin, Itkin, 2025], describes price formation in inelastic markets as the nonlinear diffusion of a quasiparticle (the marketron) in a multidimensional space comprising the.
