@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2056** papers (S and A tier) from the live KB. Updated 2026-12-04.
+> Human-approved curation of the top **2058** papers (S and A tier) from the live KB. Updated 2026-12-04.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -1294,7 +1294,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (443)
+### B4. Financial Econometrics (444)
 
 **S-tier**
 
@@ -1330,6 +1330,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Lifting the Heston model](https://arxiv.org/abs/1810.04868) - How to reconcile the classical Heston model with its rough counterpart?
 - [Affine forward variance models](https://arxiv.org/abs/1801.06416) - We introduce the class of affine forward variance (AFV) models of which both the conventional Heston model and the rough Heston model are special cases.
 - [Measuring the frequency dynamics of financial connectedness and systemic risk](https://arxiv.org/abs/1507.01729) - We propose a new framework for measuring connectedness among financial variables that arises due to heterogeneous frequency responses to shocks.
+- [Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts](https://arxiv.org/abs/2612.04031) - A forecast of a published commodity futures quote may be scored against a different delivery contract from the one priced at the forecast origin.
 - [Network log-ARCH models for forecasting stock market volatility](https://arxiv.org/abs/2303.11064) - This paper presents a novel dynamic network autoregressive conditional heteroscedasticity (ARCH) model based on spatiotemporal ARCH models to forecast volatility in the US stock market.
 - [Simulation of Multivariate Extremes: a Wasserstein-Aitchison GAN approach](https://arxiv.org/abs/2504.21438) - Economically responsible mitigation of multivariate extreme risks-such as extreme rainfall over large areas, large simultaneous variations in many stock prices, or widespread breakdowns in transportation.
 - [Trends and Reversion in Financial Markets on Time Scales from Minutes to Decades](https://arxiv.org/abs/2501.16772) - We empirically analyze the reversion of financial market trends with time horizons ranging from minutes to decades.
@@ -1998,7 +1999,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) - General-purpose sentence embedding models often struggle to capture specialized financial semantics, especially in low-resource languages like Korean, due to domain-specific jargon, temporal meaning shifts, and.
 - [Earnings-21: A Practical Benchmark for ASR in the Wild](https://arxiv.org/abs/2104.11348) - Commonly used speech corpora inadequately challenge academic and commercial ASR systems.
 
-### C4. LLM-based Trading Agents (106)
+### C4. LLM-based Trading Agents (107)
 
 
 - [Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems](https://arxiv.org/abs/2608.24069) - LLM-based multi-agent trading systems, in which specialized agents collaborate through structured communication to produce trading decisions, are moving rapidly from research prototypes to live deployments that.
@@ -2036,6 +2037,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Can Large Language Models Trade? Testing Financial Theories with LLM Agents in Market Simulations](https://arxiv.org/abs/2504.10789) - This paper presents a realistic simulated stock market where large language models (LLMs) act as heterogeneous competing trading agents.
 - [Your AI, On a Dial: Controlling Investment Bias in LLMs with a Single Neuron](https://arxiv.org/abs/2608.22852) - Large language models (LLMs) are increasingly used in investment decision-making, yet prior work shows that they exhibit systematic, model-specific investment preferences.
 - [EverMine: Dissecting the Self-Evolution of Research Capabilities in Long-Horizon Alpha Research](https://arxiv.org/abs/2609.33524) - Self-evolving agents aim to turn research feedback into reusable skills, tools, and research rules.
+- [Scaling Past Memorization](https://arxiv.org/abs/2612.03106) - A burgeoning literature highlights that AI models exhibit look-ahead bias when evaluated on tasks involving information prior to their knowledge cutoffs.
 - [Hubble: An LLM-Driven Agentic Framework for Safe, Diverse, and Reproducible Alpha Factor Discovery](https://arxiv.org/abs/2604.09601) - Automated alpha discovery is difficult because the search space of formulaic factors is combinatorial, the signal-to-noise ratio in daily equity data is low, and unconstrained program generation is operationally unsafe.
 - [Tracing Positional Bias in Financial Decision-Making: Mechanistic Insights from Qwen2.5](https://arxiv.org/abs/2508.18427) - The growing adoption of large language models (LLMs) in finance exposes high-stakes decision-making to subtle, underexamined positional biases.
 - [When Agents Trade: Live Multi-Market Trading Benchmark for LLM Agents](https://arxiv.org/abs/2510.11695) - Although Large Language Model (LLM)-based agents are increasingly used in financial trading, it remains unclear whether they can reason and adapt in live markets, as most studies test models instead of agents, cover.
