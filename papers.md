@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2058** papers (S and A tier) from the live KB. Updated 2026-12-04.
+> Human-approved curation of the top **2064** papers (S and A tier) from the live KB. Updated 2026-12-04.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -665,7 +665,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (621)
+### B3. Portfolio Optimization (625)
 
 **S-tier**
 
@@ -1052,9 +1052,11 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Law-invariant functionals that collapse to the mean: Beyond convexity](https://arxiv.org/abs/2106.01281) - We establish general "collapse to the mean" principles that provide conditions under which a law-invariant functional reduces to an expectation.
 - [Portfolio Diversification and Concentration under Dependence Uncertainty: A Majorization Approach](https://arxiv.org/abs/2609.04496) - Modern portfolio theory identifies diversification as the primary tool for risk reduction.
 - [Pathwise no-arbitrage in a class of Delta hedging strategies](https://arxiv.org/abs/1511.00026) - We consider a strictly pathwise setting for Delta hedging exotic options, based on Föllmer's pathwise Itō calculus.
+- [Pathwise super-replication via Vovk's outer measure](https://arxiv.org/abs/1504.03644) - Since Hobson's seminal paper [D.
 - [Tractable bank capital structure: optimal control under Basel III constraints](https://arxiv.org/abs/2603.14557) - Banks must optimize risky investments, dividend payouts, and capital structure under tight Basel III solvency and liquidity constraints, while costly equity issuance serves as a distress-recovery tool.
 - [Hedging with Temporary Price Impact](https://arxiv.org/abs/1510.03223) - We consider the problem of hedging a European contingent claim in a Bachelier model with transient price impact as proposed by Almgren and Chriss.
 - [Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models](https://arxiv.org/abs/2611.35557) - American futures-option pricing under stochastic volatility and jumps requires repeated propagation of option values over a large joint price--variance grid.
+- [Explicit solution to dynamic portfolio choice problem : The continuous-time detour](https://arxiv.org/abs/1504.03079) - This paper solves the dynamic portfolio choice problem.
 - [On Reference-Regulated Multiperiod Mean-Variance Portfolio Optimization in High Dimensions](https://arxiv.org/abs/2606.13697) - The multiperiod mean-variance (MV) portfolio optimization serves as a vital expansion of Markowitz's static MV portfolio selection framework.
 - [Understanding the Long-Only Minimum Variance Portfolio](https://arxiv.org/abs/2603.07692) - For a covariance matrix coming from a factor model of returns, we investigate the relationship between the long-only global minimum variance portfolio and the asset exposures to the factors.
 - [End-to-End Large Portfolio Optimization for Variance Minimization with Neural Networks through Covariance Cleaning](https://arxiv.org/abs/2507.01918) - We develop a rotation-invariant neural network that provides the global minimum-variance portfolio by jointly learning how to lag-transform historical returns and marginal volatilities and how to regularise the.
@@ -1163,6 +1165,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Deep learning-based numerical methods for high-dimensional parabolic partial differential equations and backward stochastic differential equations](https://arxiv.org/abs/1706.04702) - We propose a new algorithm for solving parabolic partial differential equations (PDEs) and backward stochastic differential equations (BSDEs) in high dimension, by making an analogy between the BSDE and reinforcement.
 - [Growth-Optimal Portfolio Selection under CVaR Constraints](https://arxiv.org/abs/1705.09800) - Online portfolio selection research has so far focused mainly on minimizing regret defined in terms of wealth growth.
 - [Linear quadratic optimal control of conditional McKean-Vlasov equation with random coefficients and applications *](https://arxiv.org/abs/1604.06609) - We consider the optimal control problem for a linear conditional McKean-Vlasov equation with quadratic cost functional.
+- [Pricing and hedging game options in currency models with proportional transaction costs](https://arxiv.org/abs/1504.07920) - The pricing, hedging, optimal exercise and optimal cancellation of game or Israeli options are considered in a multi-currency model with proportional transaction costs.
 - [Modelling Cascading Physical Climate Risk in Supply Chains with Adaptive Firms: A Spatial Agent-Based Framework](https://arxiv.org/abs/2509.18633) - We present an open-source Python framework for modelling cascading physical climate risk in a spatial supply-chain economy.
 - [Multi-Industry Simplex 2.0 : Temporally-Evolving Probabilistic Industry Classification](https://arxiv.org/abs/2407.16437) - Accurate industry classification is critical for many areas of portfolio management, yet the traditional single-industry framework of the Global Industry Classification Standard (GICS) struggles to comprehensively.
 - [Robust Utility Optimization via a GAN Approach](https://arxiv.org/abs/2403.15243) - Robust utility optimization enables an investor to deal with market uncertainty in a structured way, with the goal of maximizing the worst-case outcome.
@@ -1171,6 +1174,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Framework of State-dependent Utility Optimization with General Benchmarks](https://arxiv.org/abs/2101.06675) - Benchmarks in the utility function have various interpretations, including performance guarantees and risk constraints in fund contracts and reference levels in cumulative prospect theory.
 - [A fully data-driven approach to minimizing CVaR for portfolio of assets via SGLD with discontinuous updating](https://arxiv.org/abs/2007.01672) - A new approach in stochastic optimization via the use of stochastic gradient Langevin dynamics (SGLD) algorithms, which is a variant of stochastic gradient decent (SGD) methods, allows us to efficiently approximate.
 - [Personalized Robo-Advising: Enhancing Investment through Client Interaction](https://arxiv.org/abs/1911.01391) - Automated investment managers, or robo-advisors, have emerged as an alternative to traditional financial advisors.
+- [Minimal supersolutions for BSDEs with singular terminal condition and application to optimal position targeting](https://arxiv.org/abs/1504.01150) - We study the existence of a minimal supersolution for backward stochastic differential equations when the terminal data can take the value +$\infty$ with positive probability.
 - [A Practical Guide to Simulating Correlated Binary Outcomes](https://arxiv.org/abs/2607.16801) - Simulating dependent Bernoulli outcomes with prescribed means and pairwise Pearson correlations is a common task in risk modeling.
 - [Big portfolio selection by graph-based conditional moments method](https://arxiv.org/abs/2301.11697) - How to do big portfolio selection is very important but challenging for both researchers and practitioners.
 - [Kriging Metamodels and Experimental Design for Bermudan Option Pricing](https://arxiv.org/abs/1509.02179) - We investigate two new strategies for the numerical solution of optimal stopping problems within the Regression Monte Carlo (RMC) framework of Longstaff and Schwartz.
@@ -1294,7 +1298,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (444)
+### B4. Financial Econometrics (446)
 
 **S-tier**
 
@@ -1537,6 +1541,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Time series models with infinite-order partial copula dependence](https://arxiv.org/abs/2107.00960) - Stationary and ergodic time series can be constructed using an s-vine decomposition based on sets of bivariate copula functions.
 - [Bayesian Inference on Volatility in the Presence of Infinite Jump Activity and Microstructure Noise](https://arxiv.org/abs/1909.04853) - Volatility estimation based on high-frequency data is key to accurately measure and control the risk of financial assets.
 - [Capturing Model Risk and Rating Momentum in the Estimation of Probabilities of Default and Credit Rating Migrations](https://arxiv.org/abs/1809.09889) - We present two methodologies on the estimation of rating transition probabilities within Markov and non-Markov frameworks.
+- [Time-consistency of risk measures with GARCH volatilities and their estimation](https://arxiv.org/abs/1504.04774) - In this paper we study time-consistent risk measures for returns that are given by a GARCH(1,1) model.
 - [Transfer Learning (Il)liquidity](https://arxiv.org/abs/2512.11731) - The estimation of the Risk Neutral Density (RND) implicit in option prices is challenging, especially in illiquid markets.
 - [Selective Forgetting in Option Calibration: An Operator-Theoretic Gauss-Newton Framework](https://arxiv.org/abs/2511.14980) - Calibration of option pricing models is routinely repeated as markets evolve, yet modern systems lack an operator for removing data from a calibrated model without full retraining.
 - [Wasserstein-Barycentric Interaction Fields for Spatial Factor Models: Evidence from Language-Model Representations](https://arxiv.org/abs/2608.29669) - Spatial return models take the interaction matrix as given and leave feedback uninterpreted.
@@ -1566,6 +1571,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Rough SABR Forward Market Model](https://arxiv.org/abs/2509.25975) - This paper advances interest rate modeling in the post-LIBOR era by introducing rough stochastic volatility into the Forward Market Model (FMM).
 - [Additive normal tempered stable processes for equity derivatives and power law scaling](https://arxiv.org/abs/1909.07139) - We introduce a simple model for equity index derivatives.
 - [From quadratic Hawkes processes to super-Heston rough volatility models with Zumbach effect](https://arxiv.org/abs/1907.06151) - Using microscopic price models based on Hawkes processes, it has been shown that under some no-arbitrage condition, the high degree of endogeneity of markets together with the phenomenon of metaorders splitting.
+- [Polynomial term structure models](https://arxiv.org/abs/1504.03238) - In this article, we explore a class of tractable interest rate models that have the property that the price of a zero-coupon bond can be expressed as a polynomial of a state diffusion process.
 - [Curved Greeks: A Geometric Layer for Option P&L Adjustments](https://arxiv.org/abs/2603.14438) - Short-horizon option book management relies on P&L expansions in a small set of risk factors.
 - [Estimating the Stochastic Discount Factor from Option Prices and Predicting the Equity Premium](https://arxiv.org/abs/2607.08500) - This paper proposes a stochastic discount factor (SDF) scaled by time-varying volatility.
 - [Predictive Multiplicity in Probabilistic Classification](https://arxiv.org/abs/2206.01131) - Machine learning models are often used to inform real world risk assessment tasks: predicting consumer default risk, predicting whether a person suffers from a serious illness, or predicting a person's risk to appear.
