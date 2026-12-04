@@ -1,6 +1,6 @@
 # Research Map
 
-> Current-state landscape from the live KB (13566 relevant papers). Updated 2026-12-05.
+> Current-state landscape from the live KB (13571 relevant papers). Updated 2026-12-05.
 
 ## Domain Landscape
 
@@ -13,28 +13,28 @@
 | B1 Factor Investing | 370 | 56.0 | [Do t-Statistic Hurdles Need to be Raised?](https://arxiv.org/abs/2204.10275) (83.3/S) |
 | B2 Statistical Arbitrage | 161 | 57.4 | [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) (78.3/A) |
 | B3 Portfolio Optimization | 3189 | 56.8 | [The Efficient Frontier from a LASSO Solver](https://arxiv.org/abs/2609.37108) (81.2/S) |
-| B4 Financial Econometrics | 3518 | 53.6 | [A Joint Quantile and Expected Shortfall Regres](https://arxiv.org/abs/1704.02213) (81.1/S) |
+| B4 Financial Econometrics | 3520 | 53.6 | [A Joint Quantile and Expected Shortfall Regres](https://arxiv.org/abs/1704.02213) (81.1/S) |
 | C1 Deep Learning Price Prediction | 1041 | 47.2 | [Kronos: A Foundation Model for the Language of](https://arxiv.org/abs/2508.02739) (79.2/A) |
 | C2 Reinforcement Learning Portfolio Management | 735 | 55.1 | [Distributional Model Equivalence for Risk-Sens](https://arxiv.org/abs/2307.01708) (79.0/A) |
 | C3 NLP / Sentiment Analysis | 786 | 52.4 | [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) (76.2/A) |
-| C4 LLM-based Trading Agents | 546 | 55.7 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
-| C5 Generative Models / Synthetic Data | 173 | 55.1 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
+| C4 LLM-based Trading Agents | 548 | 55.7 | [Poisoning Agentic Alpha: Adversarial Vulnerabi](https://arxiv.org/abs/2608.24069) (79.2/A) |
+| C5 Generative Models / Synthetic Data | 174 | 55.2 | [Time-Causal VAE: Robust Financial Time Series ](https://arxiv.org/abs/2411.02947) (79.3/A) |
 
 ## Key Methods
 
-large language model (570), reinforcement learning (507), deep learning (320), machine learning (274), neural network (252), stochastic control (242), portfolio optimization (152), deep reinforcement learning (143), mean-variance optimization (138), transformer (126), stochastic volatility model (119), heston model (116), black-scholes model (109), hawkes process (106), dynamic programming (101)
+large language model (572), reinforcement learning (507), deep learning (320), machine learning (274), neural network (252), stochastic control (242), portfolio optimization (152), deep reinforcement learning (143), mean-variance optimization (138), transformer (126), stochastic volatility model (119), heston model (116), black-scholes model (109), hawkes process (106), dynamic programming (101)
 
 ## Key Concepts
 
-option pricing (356), portfolio optimization (333), limit order book (212), stochastic volatility (205), transaction costs (184), market impact (139), hedging (136), risk management (129), market making (120), systemic risk (113), rough volatility (111), price impact (109), liquidity provision (108), risk aversion (107), model uncertainty (106)
+option pricing (356), portfolio optimization (333), limit order book (212), stochastic volatility (205), transaction costs (184), market impact (139), hedging (136), risk management (129), market making (120), systemic risk (113), rough volatility (111), price impact (109), liquidity provision (108), risk aversion (107), mean reversion (106)
 
 ## Asset Classes
 
-none (3954), equity (2023), multi (1421), options (991), crypto (677), bond (292), commodity (291), fx (113), futures (105), etf (39)
+none (3956), equity (2024), multi (1421), options (991), crypto (678), bond (292), commodity (291), fx (113), futures (105), etf (39)
 
 ## Task Types
 
-analysis (4131), portfolio (1737), prediction (1385), risk (1177), other (493), execution (297), generation (209), market_making (196), arbitrage (171), sentiment (110)
+analysis (4132), portfolio (1737), prediction (1387), risk (1177), other (493), execution (297), generation (210), market_making (196), arbitrage (171), sentiment (110)
 
 ## Research Themes (graph communities)
 
