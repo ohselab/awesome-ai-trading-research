@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2064** papers (S and A tier) from the live KB. Updated 2026-12-05.
+> Human-approved curation of the top **2071** papers (S and A tier) from the live KB. Updated 2026-12-05.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -539,7 +539,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (78)
+### B1. Factor Investing (79)
 
 **S-tier**
 
@@ -618,6 +618,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Large-Scale Dynamic Predictive Regressions](https://arxiv.org/abs/1803.06738) - We develop a novel "decouple-recouple" dynamic predictive strategy and contribute to the literature on forecasting and economic decision making in a data-rich environment.
 - [Deep Learning for Predicting Asset Returns](https://arxiv.org/abs/1804.09314) - Deep learning searches for nonlinear factors for predicting asset returns.
 - [What Language Models Add to Healthcare-Equity Rankings, and What They Could Have Known](https://arxiv.org/abs/2610.38056) - In healthcare equities, much of what moves a single name arrives as text: filings, trial and regulatory records, news and analyst commentary.
+- [Canonical Sectors and Evolution of Firms in the US Stock Markets](https://arxiv.org/abs/1503.06205) - A classification of companies into sectors of the economy is important for macroeconomic analysis and for investments into the sector-specific financial indices and exchange traded funds (ETFs).
 - [Beyond Prompting: An Autonomous Framework for Systematic Factor Investing via Agentic AI](https://arxiv.org/abs/2603.14288) - This paper develops an autonomous framework for systematic factor investing via agentic AI.
 - [Deconstructing the Low-Vol Anomaly](https://arxiv.org/abs/1510.01679) - We study several aspects of the so-called low-vol and low-beta anomalies, some already documented (such as the universality of the effect over different geographical zones), others hitherto not clearly discussed in.
 - [LambdaRankIC: Directly Optimizing Rank IC for Financial Prediction](https://arxiv.org/abs/2605.00501) - In financial predictions, the performance of machine learning models is often assessed by Rank IC, which is the Spearman rank correlation between the model predictions and the realized asset returns.
@@ -665,7 +666,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (625)
+### B3. Portfolio Optimization (629)
 
 **S-tier**
 
@@ -830,6 +831,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Deep Risk Model: A Deep Learning Solution for Mining Latent Risk Factors to Improve Covariance Matrix Estimation](https://arxiv.org/abs/2107.05201) - Modeling and managing portfolio risk is perhaps the most important step to achieve growing and preserving investment performance.
 - [Robust Asymptotic Growth in Stochastic Portfolio Theory under Long-Only Constraints](https://arxiv.org/abs/2009.08533) - We consider the problem of maximizing the asymptotic growth rate of an investor under drift uncertainty in the setting of stochastic portfolio theory (SPT).
 - [Semi-Static and Sparse Variance-Optimal Hedging](https://arxiv.org/abs/1709.05519) - We consider hedging of a contingent claim by a 'semi-static' strategy composed of a dynamic position in one asset and static (buy-and-hold) positions in other assets.
+- [Principal Components Analysis for Semimartingales and Stochastic PDE](https://arxiv.org/abs/1503.05909) - In this work, we develop a novel principal component analysis (PCA) for semimartingales by introducing a suitable spectral analysis for the quadratic variation operator.
 - [Optimal Portfolio Choice with Cross-Impact Propagators](https://arxiv.org/abs/2403.10273) - We consider a class of optimal portfolio choice problems in continuous time where the agent's transactions create both transient cross-impact driven by a matrix-valued Volterra propagator, as well as temporary price.
 - [A Framework for Measures of Risk under Uncertainty](https://arxiv.org/abs/2110.10792) - A risk analyst assesses potential financial losses based on multiple sources of information.
 - [Hedging with Bitcoin Futures: The Effect of Liquidation Loss Aversion and Aggressive Trading](https://arxiv.org/abs/2101.01261) - We consider the hedging problem where a futures position can be automatically liquidated by the exchange without notice.
@@ -1166,6 +1168,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Growth-Optimal Portfolio Selection under CVaR Constraints](https://arxiv.org/abs/1705.09800) - Online portfolio selection research has so far focused mainly on minimizing regret defined in terms of wealth growth.
 - [Linear quadratic optimal control of conditional McKean-Vlasov equation with random coefficients and applications *](https://arxiv.org/abs/1604.06609) - We consider the optimal control problem for a linear conditional McKean-Vlasov equation with quadratic cost functional.
 - [Pricing and hedging game options in currency models with proportional transaction costs](https://arxiv.org/abs/1504.07920) - The pricing, hedging, optimal exercise and optimal cancellation of game or Israeli options are considered in a multi-currency model with proportional transaction costs.
+- [A Unified Approach to Systemic Risk Measures via Acceptance Sets](https://arxiv.org/abs/1503.06354) - The financial crisis has dramatically demonstrated that the traditional approach to apply univariate monetary risk measures to single institutions does not capture sufficiently the perilous systemic risk that is.
 - [Modelling Cascading Physical Climate Risk in Supply Chains with Adaptive Firms: A Spatial Agent-Based Framework](https://arxiv.org/abs/2509.18633) - We present an open-source Python framework for modelling cascading physical climate risk in a spatial supply-chain economy.
 - [Multi-Industry Simplex 2.0 : Temporally-Evolving Probabilistic Industry Classification](https://arxiv.org/abs/2407.16437) - Accurate industry classification is critical for many areas of portfolio management, yet the traditional single-industry framework of the Global Industry Classification Standard (GICS) struggles to comprehensively.
 - [Robust Utility Optimization via a GAN Approach](https://arxiv.org/abs/2403.15243) - Robust utility optimization enables an investor to deal with market uncertainty in a structured way, with the goal of maximizing the worst-case outcome.
@@ -1190,6 +1193,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Ordering and Inequalities for Mixtures on Risk Aggregation](https://arxiv.org/abs/2007.12338) - Aggregation sets, which represent model uncertainty due to unknown dependence, are an important object in the study of robust risk aggregation.
 - [Smoothing the payoff for efficient computation of Basket option prices](https://arxiv.org/abs/1607.05572) - We consider the problem of pricing basket options in a multivariate Black Scholes or Variance Gamma model.
 - [Super-replication in Fully Incomplete Markets](https://arxiv.org/abs/1508.05233) - In this work we introduce the notion of fully incomplete markets.
+- [A Robust Statistics Approach to Minimum Variance Portfolio Optimization](https://arxiv.org/abs/1503.08013) - We study the design of portfolios under a minimum risk criterion.
 - [Optimal trend following portfolios](https://arxiv.org/abs/2201.06635) - This paper derives an optimal portfolio that is based on trend-following signal.
 - [G3M Impermanent Loss Dynamics](https://arxiv.org/abs/2108.06593) - Geometric Mean Market Makers (G3M) such as Uniswap, Sushiswap or Balancer are key building blocks of the nascent Decentralised Finance system.
 - [Optimizing Expected Shortfall under an $\ell_1$ constraint -- an analytic approach](https://arxiv.org/abs/2103.04375) - Expected Shortfall (ES), the average loss above a high quantile, is the current financial regulatory market risk measure.
@@ -1230,6 +1234,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Convergence rates for truncated and discretised signature expansions](https://arxiv.org/abs/2611.16087) - Linear expansions in Brownian Stratonovich signatures, which originate in stochastic Taylor expansions, are increasingly used to represent and model processes with memory.
 - [Dynamic portfolio optimization with liquidity cost and market impact: a simulation-and-regression approach](https://arxiv.org/abs/1610.07694) - We present a simulation-and-regression method for solving dynamic portfolio allocation problems in the presence of general transaction costs, liquidity costs and market impacts.
 - [Optimal Portfolios of Illiquid Assets](https://arxiv.org/abs/1610.00395) - This paper investigates the investment behaviour of a large unregulated financial institution (FI) with CARA risk preferences.
+- [On robust pricing-hedging duality in continuous time](https://arxiv.org/abs/1503.02822) - We pursue robust approach to pricing and hedging in mathematical finance.
 - [Decision-informed Neural Networks with Large Language Model Integration for Portfolio Optimization](https://arxiv.org/abs/2502.00828) - This paper addresses the critical disconnect between prediction and decision quality in portfolio optimization by integrating Large Language Models (LLMs) with decision-focused learning.
 - [Liquidity Adjustment in Multivariate Volatility Modeling: Evidence from Portfolios of Cryptocurrencies and US Stocks](https://arxiv.org/abs/2407.00813) - We develop a liquidity-sensitive multivariate volatility framework to improve the estimation of time-varying covariance structures under market frictions.
 - [Mandate without Managers: Automated Market Makers as Verifiable Portfolio Products](https://arxiv.org/abs/2608.02917) - Automated market makers (AMMs) are typically interpreted and evaluated as decentralized exchanges.
@@ -1298,7 +1303,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (446)
+### B4. Financial Econometrics (448)
 
 **S-tier**
 
@@ -1604,6 +1609,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Asymptotically-informed neural networks for Black-Scholes implied volatility computation](https://arxiv.org/abs/2609.05491) - The computation of Black-Scholes implied volatility is a fundamental task in quantitative finance, underpinning option valuation, model calibration and risk management.
 - [A Bayesian Long Short-Term Memory Model for Value at Risk and Expected Shortfall Joint Forecasting](https://arxiv.org/abs/2001.08374) - Value-at-Risk (VaR) and Expected Shortfall (ES) are widely used in the financial sector to measure the market risk and manage the extreme market movement.
 - [A Risk-Neutral Equilibrium Leading to Uncertain Volatility Pricing](https://arxiv.org/abs/1612.09152) - We study the formation of derivative prices in equilibrium between risk-neutral agents with heterogeneous beliefs about the dynamics of the underlying.
+- [Higher order elicitability and Osband's principle](https://arxiv.org/abs/1503.08123) - A statistical functional, such as the mean or the median, is called elicitable if there is a scoring function or loss function such that the correct forecast of the functional is the unique minimizer of the expected.
 - [Efficient option pricing in the rough Heston model using weak simulation schemes](https://arxiv.org/abs/2310.04146) - We provide an efficient and accurate simulation scheme for the rough Heston model in the standard ($H>0$) as well as the hyper-rough regime ($H > -1/2$).
 - [iCOS: Option-Implied COS Method](https://arxiv.org/abs/2309.00943) - This paper proposes the option-implied Fourier-cosine method, iCOS, for non-parametric estimation of risk-neutral densities, option prices, and option sensitivities.
 - [Asymmetric excitation of left- and right-tail extreme events probed using a Hawkes model: application to financial returns](https://arxiv.org/abs/2011.12291) - We construct a two-tailed peak-over-threshold Hawkes model that captures asymmetric self- and cross-excitation in and between left- and right-tail extreme values within a time series.
@@ -1670,6 +1676,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [On the American swaption in the linear-rational framework](https://arxiv.org/abs/1607.02067) - We study American swaptions in the linear-rational (LR) term structure model introduced in [5].
 - [Large deviations for integrated exponentials of Gaussian Volterra processes - application to variance options](https://arxiv.org/abs/2611.34567) - We prove small-time large deviations for the normalised time integral of the exponential of a Gaussian Volterra process, and complement it with a central limit theorem and moderate deviations.
 - [Correction to Black-Scholes formula due to fractional stochastic volatility](https://arxiv.org/abs/1509.01175) - Empirical studies show that the volatility may exhibit correlations that decay as a fractional power of the time offset.
+- [Constructing Analytically Tractable Ensembles of Non-Stationary Covariances with an Application to Financial Data](https://arxiv.org/abs/1503.01584) - In complex systems, crucial parameters are often subject to unpredictable changes in time.
 - [Efficient Multi-Change Point Analysis to decode Economic Crisis Information from the S&P500 Mean Market Correlation](https://arxiv.org/abs/2308.00087) - Identifying macroeconomic events that are responsible for dramatic changes of economy is of particular relevance to understand the overall economic dynamics.
 - [Score Permutation Based Finite Sample Inference for Generalized AutoRegressive Conditional Heteroskedasticity (GARCH) Models](https://arxiv.org/abs/1807.08390) - A standard model of (conditional) heteroscedasticity, i.e., the phenomenon that the variance of a process changes over time, is the Generalized AutoRegressive Conditional Heteroskedasticity (GARCH) model, which is.
 - [Investor Experiences and Financial Market Dynamics](https://arxiv.org/abs/1612.09553) - How do macro-financial shocks affect investor behavior and market dynamics?
