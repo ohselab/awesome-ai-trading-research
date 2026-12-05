@@ -40,15 +40,15 @@ analysis (4172), portfolio (1746), prediction (1390), risk (1188), other (495), 
 
 Co-occurrence graph of methods/concepts, partitioned by modularity:
 
-1. **reinforcement learning · portfolio optimization · stochastic control**
+1. **portfolio optimization · stochastic control · transaction cost**
 2. **option pricing · deep learning · neural network**
 3. **large language model · machine learning · transformer**
 4. **limit order book · market impact · market making**
-5. **systemic risk · graph neural network · network analysis**
-6. **credit risk · default risk · optimal transport**
-7. **mean reversion · optimal stopping · ornstein uhlenbeck process**
+5. **reinforcement learning · deep reinforcement learning · portfolio management**
+6. **systemic risk · graph neural network · network analysis**
+7. **credit risk · default risk · optimal transport**
 8. **market efficiency · long memory · stochastic portfolio theory**
-9. **online learning · electricity price forecasting · probabilistic forecasting**
-10. **random matrix theory · nonstationarity · correlation structure**
-11. **linear programming · stochastic dominance · stochastic dominance**
-12. **semimartingale · quadratic variation · rough path theory**
+9. **random matrix theory · nonstationarity · correlation structure**
+10. **semimartingale · quadratic variation · signature method**
+11. **linear programming · end to end learning · prediction error**
+12. **universal approximation · signature · covariance**
