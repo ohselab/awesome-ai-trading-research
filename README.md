@@ -76,7 +76,7 @@ The highest-scoring papers across all domains:
 
 ## Research Themes
 
-Clusters auto-detected from the paper co-occurrence graph: portfolio optimization · stochastic control · transaction cost; option pricing · deep learning · neural network; large language model · machine learning · transformer; limit order book · market impact · market making; reinforcement learning · deep reinforcement learning · portfolio management; systemic risk · graph neural network · network analysis; credit risk · default risk · optimal transport; market efficiency · stochastic portfolio theory · multifractality.
+Clusters auto-detected from the paper co-occurrence graph: portfolio optimization · stochastic control · transaction cost; option pricing · deep learning · neural network; large language model · machine learning · transformer; limit order book · market impact · market making; reinforcement learning · deep reinforcement learning · portfolio management; systemic risk · graph neural network · network analysis; market efficiency · stochastic portfolio theory · multifractality; optimal transport · distributionally robust optimization · wasserstein distance.
 
 ## Contributing
 

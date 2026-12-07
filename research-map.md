@@ -46,8 +46,8 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 4. **limit order book · market impact · market making**
 5. **reinforcement learning · deep reinforcement learning · portfolio management**
 6. **systemic risk · graph neural network · network analysis**
-7. **credit risk · default risk · optimal transport**
-8. **market efficiency · stochastic portfolio theory · multifractality**
+7. **market efficiency · stochastic portfolio theory · multifractality**
+8. **optimal transport · distributionally robust optimization · wasserstein distance**
 9. **random matrix theory · nonstationarity · correlation structure**
 10. **semimartingale · quadratic variation · signature method**
 11. **linear programming · end to end learning · prediction error**
