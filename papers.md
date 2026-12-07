@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2086** papers (S and A tier) from the live KB. Updated 2026-12-08.
+> Human-approved curation of the top **2094** papers (S and A tier) from the live KB. Updated 2026-12-08.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -261,7 +261,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (271)
+### A4. Market Microstructure (274)
 
 **S-tier**
 
@@ -322,6 +322,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [On The Quality Of Cryptocurrency Markets: Centralized Versus Decentralized Exchanges](https://arxiv.org/abs/2112.07386) - We analyze the market quality of centralized crypto exchanges (CEXs) and decentralized blockchain-based venues (DEXs) using a unique and comprehensive dataset.
 - [From Glosten-Milgrom to the whole limit order book and applications to financial regulation](https://arxiv.org/abs/1902.10743) - We build an agent-based model for the order book with three types of market participants: informed trader, noise trader and competitive market makers.
 - [M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics](https://arxiv.org/abs/2608.19227) - Market microstructure simulation aims to model how liquidity, prices, and order flow evolve in electronic financial markets.
+- [Beyond the square root: Evidence for logarithmic dependence of market impact on size and participation rate](https://arxiv.org/abs/1412.2152) - We make an extensive empirical study of the market impact of large orders (metaorders) executed in the U.S.
 - [The Value of Information: A Puzzle](https://arxiv.org/abs/2605.11180) - We show that under mild assumptions, the total value of information to informed traders in the market can be measured by the covariance between price changes and order flow.
 - [Explicit Signal-Adaptive Sequential Optimal Execution Quotes](https://arxiv.org/abs/2605.24242) - This paper develops a unified explicit solution theory for optimal execution through sequential limit-order placement in a limit order book.
 - [A unified theory of order flow, market impact, and volatility](https://arxiv.org/abs/2601.23172) - We propose a microstructural model for the order flow in financial markets that distinguishes between {\it core orders} and {\it reaction flow}, both modeled as Hawkes processes.
@@ -520,9 +521,11 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Detection of intensity bursts using Hawkes processes: an application to high frequency financial data](https://arxiv.org/abs/1610.05383) - Given a stationary point process, an intensity burst is defined as a short time period during which the number of counts is larger than the typical count rate.
 - [Linear models for the impact of order flow on prices I. Propagators: Transient vs. History Dependent Impact](https://arxiv.org/abs/1602.02735) - Market impact is a key concept in the study of financial markets and several models have been proposed in the literature so far.
 - [Rough fractional diffusions as scaling limits of nearly unstable heavy tailed Hawkes processes](https://arxiv.org/abs/1504.03100) - We investigate the asymptotic behavior as time goes to infinity of Hawkes processes whose regression kernel has $L^1$ norm close to one and power law tail of the form $x^{-(1+α)}$, with $α\in(0,1)$.
+- [A Million Metaorder Analysis of Market Impact on the Bitcoin](https://arxiv.org/abs/1412.4503) - We present a thorough empirical analysis of market impact on the Bitcoin/USD exchange market using a complete dataset that allows us to reconstruct more than one million metaorders.
 - [Repurposing Deep Limit Order Book Forecasting for Scenario-Conditioned Market Impact Modeling](https://arxiv.org/abs/2609.16930) - Deep Limit Order Book forecasting models capture nonlinear market dynamics, but their ability to quantify the effects of counterfactual order book messages has not been systematically validated.
 - [A Score-Driven Conditional Correlation Model for Noisy and Asynchronous Data: an Application to High-Frequency Covariance Dynamics](https://arxiv.org/abs/1803.04894) - The analysis of the intraday dynamics of correlations among high-frequency returns is challenging due to the presence of asynchronous trading and market microstructure noise.
 - [Incorporating Signals into Optimal Trading](https://arxiv.org/abs/1704.00847) - Optimal trading is a recent field of research which was initiated by Almgren, Chriss, Bertsimas and Lo in the late 90's.
+- [Optimal execution with nonlinear transient market impact](https://arxiv.org/abs/1412.4839) - We study the problem of the optimal execution of a large trade in the presence of nonlinear transient impact.
 - [Fill-Side Non-Retail Trading on Polymarket: An Empirical Study of Behavioral Tiers and Microstructure Signatures Under Quote-Attribution Constraints](https://arxiv.org/abs/2605.11640) - Prediction markets cannot exist without market makers, arbitrageurs, and other non-retail liquidity providers, yet the supply-side microstructure of Polymarket-class venues has not been characterized at on-chain.
 - [am-AMM: An Auction-Managed Automated Market Maker](https://arxiv.org/abs/2403.03367) - Automated market makers (AMMs) have emerged as the dominant market mechanism for trading on decentralized exchanges implemented on blockchains.
 - [Learning to simulate realistic limit order book markets from data as a World Agent](https://arxiv.org/abs/2210.09897) - Multi-agent market simulators usually require careful calibration to emulate real markets, which includes the number and the type of agents.
@@ -630,7 +633,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (36)
+### B2. Statistical Arbitrage (37)
 
 
 - [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) - We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts.
@@ -664,13 +667,14 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Dynamic Basis Trading](https://arxiv.org/abs/1809.05961) - We study the problem of dynamically trading a futures contract and its underlying asset under a stochastic basis model.
 - [Finding Moving-Band Statistical Arbitrages via Convex-Concave Optimization](https://arxiv.org/abs/2402.08108) - We propose a new method for finding statistical arbitrages that can contain more assets than just the traditional pair.
 - [Advanced Statistical Arbitrage with Reinforcement Learning](https://arxiv.org/abs/2403.12180) - Statistical arbitrage is a prevalent trading strategy which takes advantage of mean reverse property of spread of paired stocks.
+- [Optimal switching for pairs trading rule: a viscosity solutions approach](https://arxiv.org/abs/1412.7649) - This paper studies the problem of determining the optimal cut-off for pairs trading rules.
 - [Temporal Representation Learning for Stock Similarities and Its Applications in Investment Management](https://arxiv.org/abs/2407.13751) - In the era of rapid globalization and digitalization, accurate identification of similar stocks has become increasingly challenging due to the non-stationary nature of financial markets and the ambiguity in.
 - [Graph-Informed Deep Factor Model for Statistical Arbitrage](https://arxiv.org/abs/2611.34209) - Statistical arbitrage exploits temporary mispricings between similar assets in the cross-section of daily equity returns.
 - [A General Framework for Pairs Trading with a Control-Theoretic Point of View](https://arxiv.org/abs/1608.03636) - Pairs trading is a market-neutral strategy that exploits historical correlation between stocks to achieve statistical arbitrage.
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (634)
+### B3. Portfolio Optimization (636)
 
 **S-tier**
 
@@ -744,6 +748,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Efficient Black-Box Importance Sampling for VaR and CVaR Estimation](https://arxiv.org/abs/2106.10236) - This paper considers Importance Sampling (IS) for the estimation of tail risks of a loss defined in terms of a sophisticated object such as a machine learning feature map or a mixed integer linear optimisation.
 - [Optimizing tail risks using an importance sampling based extrapolation for heavy-tailed objectives](https://arxiv.org/abs/2008.09818) - Motivated by the prominence of Conditional Value-at-Risk (CVaR) as a measure for tail risk in settings affected by uncertainty, we develop a new formula for approximating CVaR based optimization objectives and their.
 - [Scalable Pontryagin-Guided Adjoint-to-Control Recovery for Constrained Dynamic Portfolio Choice](https://arxiv.org/abs/2608.15667) - We develop a scalable adjoint-to-control framework for continuous-time portfolio choice under smooth pointwise constraints.
+- [Russian-Doll Risk Models](https://arxiv.org/abs/1412.4342) - We give a simple explicit algorithm for building multi-factor risk models.
 - [Global Multi-Maturity SPX-VIX Calibration Beyond Markovian Stitching](https://arxiv.org/abs/2609.04087) - We develop a global framework for joint S&P 500 (SPX)-VIX smile calibration across multiple maturities without the conditional-independence restriction induced by Markovian stitching.
 - [Variance-Optimal Hedging in the Rough Hawkes--Heston Model](https://arxiv.org/abs/2609.08541) - We study variance-optimal stock hedging and the convergence of approximate strategies in the rough Hawkes--Heston model.
 - [Path Dependent Optimal Transport and Model Calibration on Exotic Derivatives](https://arxiv.org/abs/1812.03526) - In this paper, we introduce and develop the theory of semimartingale optimal transport in a path dependent setting.
@@ -1230,6 +1235,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Active and Passive Portfolio Management with Latent Factors](https://arxiv.org/abs/1903.06928) - We address a portfolio selection problem that combines active (outperformance) and passive (tracking) objectives using techniques from convex analysis.
 - [Extending the Oracle Approximating Shrinkage to General Distributions](https://arxiv.org/abs/2610.22144) - The Oracle Approximating Shrinkage (OAS) estimator provides a closed-form, data-driven shrinkage intensity for regularizing sample covariance matrices toward a scaled identity target, but its derivation assumes.
 - [Mixing LSMC and PDE Methods to Price Bermudan Options](https://arxiv.org/abs/1803.07216) - We develop a mixed least squares Monte Carlo-partial differential equation (LSMC-PDE) method for pricing Bermudan style options on assets whose volatility is stochastic.
+- [Risk measuring under liquidity risk](https://arxiv.org/abs/1412.6745) - We present a general framework for measuring the liquidity risk.
 - [Optimal Covariance Cleaning for Heavy-Tailed Distributions: Insights from Information Theory](https://arxiv.org/abs/2304.14098) - In optimal covariance cleaning theory, minimizing the Frobenius norm between the true population covariance matrix and a rotational invariant estimator is a key step.
 - [Constrained monotone mean-variance problem with random coefficients](https://arxiv.org/abs/2212.14188) - This paper studies the monotone mean-variance (MMV) problem and the classical mean-variance (MV) problem with convex cone trading constraints in a market with random coefficients.
 - [Well Posedness of Utility Maximization Problems Under Partial Information in a Market with Gaussian Drift](https://arxiv.org/abs/2205.08614) - This paper investigates well posedness of utility maximization problems for financial markets where stock returns depend on a hidden Gaussian mean-reverting drift process.
@@ -1312,7 +1318,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (451)
+### B4. Financial Econometrics (453)
 
 **S-tier**
 
@@ -1610,6 +1616,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [No-Arbitrage Deep Calibration for Volatility Smile and Skewness](https://arxiv.org/abs/2310.16703) - Volatility smile and skewness are two key properties of option prices that are represented by the implied volatility (IV) surface.
 - [Option Pricing Under a Discrete-Time Markov Switching Stochastic Volatility with Co-Jump Model](https://arxiv.org/abs/2006.15054) - We consider option pricing using a discrete-time Markov switching stochastic volatility with co-jump model, which can model volatility clustering and varying mean-reversion speeds of volatility.
 - [Analytic techniques for option pricing under a hyperexponential Lévy model](https://arxiv.org/abs/1705.05934) - We develop series expansions in powers of $q^{-1}$ and $q^{-1/2}$ of solutions of the equation $ψ(z) = q$, where $ψ(z)$ is the Laplace exponent of a hyperexponential Lévy process.
+- [Nonparametric Stochastic Discount Factor Decomposition](https://arxiv.org/abs/1412.4428) - Stochastic discount factor (SDF) processes in dynamic economies admit a permanent-transitory decomposition in which the permanent component characterizes pricing over long investment horizons.
 - [Faster Monotone Implied Volatility Solver](https://arxiv.org/abs/2605.22427) - We present ThiopheneIV, a Black-Scholes implied-volatility solver with a monotone core and explicit production guards.
 - [Rough volatility dynamics in commodity markets](https://arxiv.org/abs/2603.26514) - In this paper, we develop a general rough volatility model for commodities that provides an automatic calibration of the initial term structure of the futures prices and an appropriate treatment of the Samuelson effect.
 - [Iterative detection of global factors near the BBP phase transition](https://arxiv.org/abs/2607.06908) - Detecting the number of global factors in high-dimensional correlation matrices is a central problem in multivariate statistics and random matrix theory, with important implications for asset pricing and econophysics.
@@ -1732,6 +1739,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Neural Stochastic Volatility Model](https://arxiv.org/abs/1712.00504) - In this paper, we show that the recent integration of statistical models with deep recurrent neural networks provides a new way of formulating volatility (the degree of variation of time series) models that have been.
 - [Pathwise Nonuniqueness in the Rough Heston Model](https://arxiv.org/abs/2612.02277) - We consider the square-root Volterra equation for the variance in the rough Heston model.
 - [Forecasting security's volatility using low-frequency historical data, high-frequency historical data and option-implied volatility](https://arxiv.org/abs/1907.02666) - Low-frequency historical data, high-frequency historical data and option data are three major sources, which can be used to forecast the underlying security's volatility.
+- [Community detection in temporal multilayer networks, with an application to correlation networks](https://arxiv.org/abs/1501.00040) - Networks are a convenient way to represent complex systems of interacting entities.
 - [SPX-VIX Risk Computations Via Perturbed Optimal Transport](https://arxiv.org/abs/2603.10857) - We propose a model independent framework for generating SPX and VIX risk scenarios based on a joint optimal transport calibration of their market smiles.
 - [Beyond the Skew-Stickiness Ratio: Transport Geometry of Spot-Driven Variance Surface Dynamics](https://arxiv.org/abs/2608.12493) - We develop a geometric theory of arbitrage-free implied variance surface dynamics.
 - [Heterogeneous rarity patterns drive price dynamics in NFT collections](https://arxiv.org/abs/2204.10243) - We quantify Non Fungible Token (NFT) rarity and investigate how it impacts market behaviour by analysing a dataset of 3.7M transactions collected between January 2018 and June 2022, involving 1.4M NFTs distributed.
