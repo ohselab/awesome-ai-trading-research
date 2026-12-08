@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2096** papers (S and A tier) from the live KB. Updated 2026-12-09.
+> Human-approved curation of the top **2103** papers (S and A tier) from the live KB. Updated 2026-12-09.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -13,7 +13,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [101 Formulaic Alphas](https://arxiv.org/abs/1601.00991) - We present explicit formulas - that are also computer code - for 101 real-life quantitative trading alphas.
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (196)
+### A2. Algorithmic Trading (198)
 
 **S-tier**
 
@@ -120,6 +120,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [If It Walks Like an Arbitrage: Protocol-Agnostic Detection with Decidable Structural Equivalence](https://arxiv.org/abs/2608.20377) - Ethereum transactions admit a canonical structural form.
 - [Trading with the Crowd](https://arxiv.org/abs/2106.09267) - We formulate and solve a multi-player stochastic differential game between financial agents who seek to cost-efficiently liquidate their position in a risky asset in the presence of jointly aggregated transient price.
 - [Improved Robust Price Bounds for Multi-Asset Derivatives under Market-Implied Dependence Information](https://arxiv.org/abs/2204.01071) - We show how inter-asset dependence information derived from market prices of options can lead to improved model-free price bounds for multi-asset derivatives.
+- [One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly](https://arxiv.org/abs/2612.09851) - Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents.
 - [Continuous-time Optimal Stopping through Deep Reinforcement Learning](https://arxiv.org/abs/2606.17545) - Simulation based solvers for optimal stopping problems must discretize the stopping decision.
 - [Coordinated Sniper Cohorts on Pump.fun: Detection of 1,012 Persistent Wallet Rings and the Limits of Naive Causal Inference for First-Hour Buyer Flow](https://arxiv.org/abs/2607.02795) - We study coordinated buyer behavior on the Solana pump.fun bonding-curve marketplace using 1,578,333 buyer observations from 166,098 token launches between June 12 and June 26, 2026.
 - [Taming the Greeks: Option Portfolios with Inductive Biases](https://arxiv.org/abs/2609.33767) - We present an end-to-end deep learning framework for systematic options trading that directly embeds hedging behavior through explicit control of portfolio-level risk exposures.
@@ -174,6 +175,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Trading Electrons: Predicting DART Spread Spikes in ISO Electricity Markets](https://arxiv.org/abs/2601.05085) - We study the problem of forecasting and optimally trading day-ahead versus real-time (DART) price spreads in U.S.
 - [Neural variance reduction for stochastic differential equations](https://arxiv.org/abs/2209.12885) - Variance reduction techniques are of crucial importance for the efficiency of Monte Carlo simulations in finance applications.
 - [AlphaEvolve: A Learning Framework to Discover Novel Alphas in Quantitative Investment](https://arxiv.org/abs/2103.16196) - Alphas are stock prediction models capturing trading signals in a stock market.
+- [Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis](https://arxiv.org/abs/2612.08019) - Claims that machine-learning models beat betting markets usually rest on the model's edge, its disagreement with the price, mixing information the price lacks with the model's own miscalibration.
 - [Perpetual Demand Lending Pools](https://arxiv.org/abs/2502.06028) - Decentralized perpetuals protocols have collectively reached billions of dollars of daily trading volume, yet are still not serious competitors on the basis of trading volume with centralized venues such as Binance.
 - [Crypto Inverse-Power Options and Fractional Stochastic Volatility](https://arxiv.org/abs/2403.16006) - Recent empirical evidence has highlighted the crucial role of jumps in both price and volatility within the cryptocurrency market.
 - [Tradable Itô Signatures: A Model-Free, Interpretable Framework for Dynamic Hedging](https://arxiv.org/abs/2608.18120) - We propose an interpretable machine-learning framework for dynamic hedging using the Itô signature transform, which turns asset-price paths into a set of linear features that universally represent nonlinear functions.
@@ -262,7 +264,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (274)
+### A4. Market Microstructure (276)
 
 **S-tier**
 
@@ -495,6 +497,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Design and Regulation of Exchanges: A Formal Approach](https://arxiv.org/abs/2210.05447) - We use formal methods to specify, design, and monitor continuous double auctions, which are widely used to match buyers and sellers at exchanges of foreign currencies, stocks, and commodities.
 - [Latency and Liquidity Risk](https://arxiv.org/abs/1908.03281) - Latency (i.e., time delay) in electronic markets affects the efficacy of liquidity taking strategies.
 - [A Million Metaorder Analysis of Market Impact on the Bitcoin](https://arxiv.org/abs/1412.4503) - We present a thorough empirical analysis of market impact on the Bitcoin/USD exchange market using a complete dataset that allows us to reconstruct more than one million metaorders.
+- [Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes](https://arxiv.org/abs/2612.10349) - A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held.
 - [Optimal Execution with Identity Optionality](https://arxiv.org/abs/2210.04167) - This paper investigates the impact of anonymous trading on the agents' strategy in an optimal execution framework.
 - [Pump and Dumps in the Bitcoin Era: Real Time Detection of Cryptocurrency Market Manipulations](https://arxiv.org/abs/2005.06610) - In the last years, cryptocurrencies are increasingly popular.
 - [Basis-Only Funding Is Not Dividend Fair: Settlement Design in Crypto Equity Perpetuals](https://arxiv.org/abs/2610.22839) - Crypto venues increasingly list perpetual futures on equities and other real-world assets (RWAs), which trade continuously yet reference dividend-paying stocks: a long equity perpetual marked to the ex-dividend cash.
@@ -535,6 +538,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Herding and Liquidity in Order-Book Markets. II. Fundamental Anchoring and the Resilience of Liquidity](https://arxiv.org/abs/2607.16970) - An order-book market whose liquidity provision is anchored to a fundamental value carries a restoring force: the price mean-reverts to value and the book refills after a shock.
 - [Effects of MiFID II on stock price formation](https://arxiv.org/abs/2003.10353) - This paper examines effects of MiFID II on European stock markets.
 - [Dynamics of Order Positions and Related Queues in a Limit Order Book](https://arxiv.org/abs/1505.04810) - Order positions are key variables in algorithmic trading.
+- [Common shock multivariate Hawkes processes and multiscale statistical calibration](https://arxiv.org/abs/2612.11615) - We introduce a multivariate point process model with random jump sizes that combines two sources of dependence: an exogenous one, generated by Poisson-like common shocks whose effects reach the different components.
 - [Warp speed price moves: Jumps after earnings announcements](https://arxiv.org/abs/2601.08962) - Corporate earnings announcements unpack large bundles of public information that should, in efficient markets, trigger jumps in stock prices.
 - [Arbitrage on Decentralized Exchanges](https://arxiv.org/abs/2507.08302) - Decentralized exchanges using automated market makers create arbitrage opportunities with centralized exchanges, where gas fees and transaction ordering are critical.
 - [Particle Systems with Local Interactions via Hitting Times and Cascades on Graphs](https://arxiv.org/abs/2505.18448) - We introduce a family of particle systems on sparse graphs where local interactions occur via hitting times, providing a dynamic and tractable model for default cascades in large sparsely-connected financial networks.
@@ -675,7 +679,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (635)
+### B3. Portfolio Optimization (636)
 
 **S-tier**
 
@@ -1307,6 +1311,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal investment for participating insurance contracts under VaR-Regulation](https://arxiv.org/abs/1805.09068) - This paper studies a Value-at-Risk (VaR)-regulated optimal portfolio problem of the equity holders of a participating life insurance contract.
 - [Duality formulas for robust pricing and hedging in discrete time](https://arxiv.org/abs/1602.06177) - In this paper we derive robust super- and subhedging dualities for contingent claims that can depend on several underlying assets.
 - [Portfolio optimisation beyond semimartingales: shadow prices and fractional Brownian motion](https://arxiv.org/abs/1505.02416) - While absence of arbitrage in frictionless financial markets requires price processes to be semimartingales, non-semimartingales can be used to model prices in an arbitrage-free way, if proportional transaction costs.
+- [Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves](https://arxiv.org/abs/2612.08253) - We develop a framework for implementing a desired portfolio path across temporal scales and strategic and tactical sleeves.
 - [Generative Neural Operators of Log-Complexity Can Simultaneously Solve Infinitely Many Convex Programs](https://arxiv.org/abs/2508.14995) - Neural operators (NOs) are a class of deep learning models designed to simultaneously solve infinitely many related problems by casting them into an infinite-dimensional space, whereon these NOs operate.
 - [Robust Hedging GANs](https://arxiv.org/abs/2307.02310) - The availability of deep hedging has opened new horizons for solving hedging problems under a large variety of realistic market conditions.
 - [Distributionally robust goal-reaching optimization in the presence of background risk](https://arxiv.org/abs/2108.04464) - In this paper, we examine the effect of background risk on portfolio selection and optimal reinsurance design under the criterion of maximizing the probability of reaching a goal.
@@ -1943,7 +1948,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (90)
+### C3. NLP / Sentiment Analysis (91)
 
 
 - [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) - Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models.
@@ -1980,6 +1985,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [EFSA: Towards Event-Level Financial Sentiment Analysis](https://arxiv.org/abs/2404.08681) - In this paper, we extend financial sentiment analysis~(FSA) to event-level since events usually serve as the subject of the sentiment in financial text.
 - [Does Overnight News Explain Overnight Returns?](https://arxiv.org/abs/2507.04481) - Over the past 30 years, nearly all the gains in the U.S.
 - [VideoConviction: A Multimodal Benchmark for Human Conviction and Stock Market Recommendations](https://arxiv.org/abs/2507.08104) - Social media has amplified the reach of financial influencers known as "finfluencers," who share stock recommendations on platforms like YouTube.
+- [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376) - Using more than 500 million posts from Guba and Xueqiu, two major Chinese investor platforms, we decompose attention and sentiment into characteristic-explained and residual components.
 - [Buy the Rumor, Sell the News: When Is News Priced In?](https://arxiv.org/abs/2608.14014) - Two old market sayings hold that news is already priced in by the time it is published, and that the rumor is bought while the news is sold.
 - [From Transcripts to Insights: Uncovering Corporate Risks Using Generative AI](https://arxiv.org/abs/2310.17721) - We explore the value of generative AI tools, such as ChatGPT, in helping investors uncover dimensions of corporate risk.
 - [FinLoRA: Benchmarking LoRA Methods for Fine-Tuning LLMs on Financial Datasets](https://arxiv.org/abs/2505.19819) - Low-rank adaptation (LoRA) methods show great potential for scaling pre-trained general-purpose Large Language Models (LLMs) to hundreds or thousands of use scenarios.
@@ -2037,7 +2043,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) - General-purpose sentence embedding models often struggle to capture specialized financial semantics, especially in low-resource languages like Korean, due to domain-specific jargon, temporal meaning shifts, and.
 - [Earnings-21: A Practical Benchmark for ASR in the Wild](https://arxiv.org/abs/2104.11348) - Commonly used speech corpora inadequately challenge academic and commercial ASR systems.
 
-### C4. LLM-based Trading Agents (107)
+### C4. LLM-based Trading Agents (108)
 
 
 - [Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems](https://arxiv.org/abs/2608.24069) - LLM-based multi-agent trading systems, in which specialized agents collaborate through structured communication to produce trading decisions, are moving rapidly from research prototypes to live deployments that.
@@ -2067,6 +2073,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Same Person, Different Advice: Auditing LLM Financial Advice with Repeated Risk-Tolerance Responses](https://arxiv.org/abs/2610.23060) - AI financial advisers set a client's stock allocation largely from one stated-risk question, yet people do not answer it the same way twice: in a national US panel, 41% of households chose a different answer two.
 - [QuantCode-Bench: A Benchmark for Evaluating the Ability of Large Language Models to Generate Executable Algorithmic Trading Strategies](https://arxiv.org/abs/2604.15151) - Large language models have demonstrated strong performance on general-purpose programming tasks, yet their ability to generate executable algorithmic trading strategies remains underexplored.
 - [StockBench: Can LLM Agents Trade Stocks Profitably In Real-world Markets?](https://arxiv.org/abs/2510.02209) - Large language models (LLMs) demonstrate strong potential as autonomous agents, with promising capabilities in reasoning, tool use, and sequential decision-making.
+- [Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX](https://arxiv.org/abs/2612.10760) - Benchmarks of LLM alpha mining score one dimension: the quality of the signal an agent ends with.
 - [The Alpha Illusion: Reported Alpha from LLM Trading Agents Should Not Be Treated as Deployment Evidence](https://arxiv.org/abs/2605.16895) - End-to-end LLM trading agents have moved quickly from research curiosity to a small ecosystem of named systems, including FinCon, FinMem, TradingAgents, FinAgent, QuantAgent, and FLAG-Trader.
 - [ContestTrade: A Multi-Agent Trading System Based on Internal Contest Mechanism](https://arxiv.org/abs/2508.00554) - In financial trading, large language model (LLM)-based agents demonstrate significant potential.
 - [FinPersona-Bench: A Benchmark for Longitudinal Psychometric Stability of Autonomous Financial Agents](https://arxiv.org/abs/2606.31522) - Large Language Models (LLMs) are increasingly deployed as autonomous financial agents initialized with explicit behavioral mandates such as "preserve capital" or "avoid speculative bets" that are meant to govern.
