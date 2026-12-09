@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2114** papers (S and A tier) from the live KB. Updated 2026-12-10.
+> Human-approved curation of the top **2118** papers (S and A tier) from the live KB. Updated 2026-12-10.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -684,7 +684,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (640)
+### B3. Portfolio Optimization (642)
 
 **S-tier**
 
@@ -980,6 +980,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Portfolio risk allocation through Shapley value](https://arxiv.org/abs/2103.05453) - We argue that using the Shapley value of cooperative game theory as the scheme for risk allocation among non-orthogonal risk factors is a natural way of interpreting the contribution made by each of such factors to.
 - [Bayesian Optimization of CVaR with Unknown Hyperparameters](https://arxiv.org/abs/2610.18306) - We study Bayesian optimization of the Conditional Value-at-Risk (CVaR) of an expensive black-box function that depends on a decision and an environmental variable.
 - [Penalize the Common Trade: A Collision-Aware Layer for Learned Portfolios](https://arxiv.org/abs/2611.03453) - Different learning systems can make nearly the same trade when they share data, objectives, or representations.
+- [Log-Optimal Portfolio Selection Using the Blackwell Approachability Theorem](https://arxiv.org/abs/1410.5996) - We present a method for constructing the log-optimal portfolio using the well-calibrated forecasts of market values.
 - [A Distributed Method for Cooperative Transaction Cost Mitigation](https://arxiv.org/abs/2603.07881) - Funds at large portfolio management firms may consist of many portfolio managers (PMs), each managing a portion of the fund and optimizing a distinct objective.
 - [Robust utility maximization with intractable claims](https://arxiv.org/abs/2304.06938) - We study a continuous-time expected utility maximization problem in which the investor at maturity receives the value of a contingent claim in addition to the investment payoff from the financial market.
 - [Wasserstein-Kelly Portfolios: A Robust Data-Driven Solution to Optimize Portfolio Growth](https://arxiv.org/abs/2302.13979) - We introduce a robust variant of the Kelly portfolio optimization model, called the Wasserstein-Kelly portfolio optimization.
@@ -1261,6 +1262,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Convergence rates for truncated and discretised signature expansions](https://arxiv.org/abs/2611.16087) - Linear expansions in Brownian Stratonovich signatures, which originate in stochastic Taylor expansions, are increasingly used to represent and model processes with memory.
 - [Dynamic portfolio optimization with liquidity cost and market impact: a simulation-and-regression approach](https://arxiv.org/abs/1610.07694) - We present a simulation-and-regression method for solving dynamic portfolio allocation problems in the presence of general transaction costs, liquidity costs and market impacts.
 - [Optimal Portfolios of Illiquid Assets](https://arxiv.org/abs/1610.00395) - This paper investigates the investment behaviour of a large unregulated financial institution (FI) with CARA risk preferences.
+- [Robust Fundamental Theorem for Continuous Processes](https://arxiv.org/abs/1410.4962) - We study a continuous-time financial market with continuous price processes under model uncertainty, modeled via a family $\mathcal{P}$ of possible physical measures.
 - [Decision-informed Neural Networks with Large Language Model Integration for Portfolio Optimization](https://arxiv.org/abs/2502.00828) - This paper addresses the critical disconnect between prediction and decision quality in portfolio optimization by integrating Large Language Models (LLMs) with decision-focused learning.
 - [Liquidity Adjustment in Multivariate Volatility Modeling: Evidence from Portfolios of Cryptocurrencies and US Stocks](https://arxiv.org/abs/2407.00813) - We develop a liquidity-sensitive multivariate volatility framework to improve the estimation of time-varying covariance structures under market frictions.
 - [Mandate without Managers: Automated Market Makers as Verifiable Portfolio Products](https://arxiv.org/abs/2608.02917) - Automated market makers (AMMs) are typically interpreted and evaluated as decentralized exchanges.
@@ -1332,7 +1334,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 
-### B4. Financial Econometrics (457)
+### B4. Financial Econometrics (459)
 
 **S-tier**
 
@@ -1351,6 +1353,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Comparing tail forecasts: the number of exceedances is the sample size](https://arxiv.org/abs/2610.40366) - When two forecasts of a tail, such as prediction intervals at high coverage, extreme quantiles or expected shortfall (ES), are compared by a consistent score, the score difference is known in advance except on the.
 - [Can We Stop the Backtest Yet? Anytime-Valid Promotion Tests for Adaptive Financial Research Agents](https://arxiv.org/abs/2611.03384) - Financial research agents can generate and monitor trading rules faster than a human can document the resulting selection process.
 - [Volatility of Volatility and Leverage Effect from Options](https://arxiv.org/abs/2305.04137) - We propose model-free (nonparametric) estimators of the volatility of volatility and leverage effect using high-frequency observations of short-dated options.
+- [Volatility is rough](https://arxiv.org/abs/1410.3394) - Estimating volatility from recent high frequency data, we revisit the question of the smoothness of the volatility process.
 - [Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization](https://arxiv.org/abs/2612.02996) - Language models turn corporate filings, earnings-call transcripts and news into covariates for firm-level regressions, but predictive accuracy does not justify inference.
 - [Magic strikes for variance and gamma contracts, and other attainable claims](https://arxiv.org/abs/2609.33913) - Building on the forest expansion of Alòs, Gatheral and Radoičić and on the explicit Bergomi-Guyon smile expansion derived by Bourgey and Gatheral (2026), we derive fixed-point approximations, in terms of the implied.
 - [Fast reliable pricing and calibration of the rough Heston model](https://arxiv.org/abs/2508.15080) - The paper is an extended and modified version of the preprint S.Boyarchenko and S.Levendorskiĭ ``Correct implied volatility shapes and reliable pricing in the rough Heston model".
@@ -1767,6 +1770,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Anomalous Scaling of Stochastic Processes and the Moses Effect](https://arxiv.org/abs/1704.05818) - The state of a stochastic process evolving over a time $t$ is typically assumed to lie on a normal distribution whose width scales like $t^{1/2}$.
 - [Small-time asymptotics for Gaussian self-similar stochastic volatility models](https://arxiv.org/abs/1505.05256) - We consider the class of self-similar Gaussian stochastic volatility models, and compute the small-time (near-maturity) asymptotics for the corresponding asset price density, the call and put pricing functions, and.
 - [You are in a drawdown. When should you start worrying?](https://arxiv.org/abs/1707.01457) - Trading strategies that were profitable in the past often degrade with time.
+- [When does the stock market listen to economic news? New evidence from copulas and news wires](https://arxiv.org/abs/1410.8427) - We study association between macroeconomic news and stock market returns using the statistical theory of copulas, and a new comprehensive measure of news based on the indexing of news wires.
 - [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274) - We propose Mixed-Panels-Transformer Encoder (MPTE), a novel framework for estimating factor models in panel datasets with mixed frequencies and nonlinear signals.
 - [Multivariate Stochastic Volatility Models and Large Deviation Principles](https://arxiv.org/abs/2203.09015) - We establish a comprehensive sample path large deviation principle (LDP) for log-processes associated with multivariate time-inhomogeneous stochastic volatility models.
 - [Physics and Derivatives: Effective-Potential Path-Integral Approximations of Arrow-Debreu Densities](https://arxiv.org/abs/1902.03610) - We show how effective-potential path-integrals methods, stemming on a simple and nice idea originally due to Feynman and successfully employed in Physics for a variety of quantum thermodynamics applications, can be.
