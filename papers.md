@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2125** papers (S and A tier) from the live KB. Updated 2026-12-12.
+> Human-approved curation of the top **2127** papers (S and A tier) from the live KB. Updated 2026-12-12.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -644,7 +644,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Regime-Dependent Predictive Structure Between Equity Factors: Evidence from Granger Causality](https://arxiv.org/abs/2601.10732) - We document regime-dependent predictive structure between equity factors using 35 years of Fama-French data (1990-2024).
 - [Generative AI for Stock Selection](https://arxiv.org/abs/2602.00196) - We study whether generative AI can automate feature discovery in U.S.
 
-### B2. Statistical Arbitrage (38)
+### B2. Statistical Arbitrage (39)
 
 
 - [Combinatorial Arbitrage in Prediction Markets](https://arxiv.org/abs/2610.23517) - We develop a framework to identify and quantify arbitrage across logically related prediction-market contracts.
@@ -666,6 +666,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Pricing and hedging of decentralised lending contracts](https://arxiv.org/abs/2409.04233) - We study the loan contracts offered by decentralised loan protocols (DLPs) through the lens of financial derivatives.
 - [Efficient Exponential Tilting for Portfolio Credit Risk](https://arxiv.org/abs/1711.03744) - This paper considers the problem of measuring the credit risk in portfolios of loans, bonds, and other instruments subject to possible default under multi-factor models.
 - [Optimal Mean-Reverting Spread Trading: Nonlinear Integral Equation Approach](https://arxiv.org/abs/1701.00875) - We study several optimal stopping problems that arise from trading a mean-reverting price spread over a finite horizon.
+- [How Efficient Are Prediction Markets? Evidence from 766 Million Polymarket Trades](https://arxiv.org/abs/2612.15568) - Prediction-market prices are widely interpreted as implied probabilities of real-world events.
 - [Attention Factors for Statistical Arbitrage](https://arxiv.org/abs/2510.11616) - Statistical arbitrage exploits temporal price differences between similar assets.
 - [Optimal Mean Reversion Trading with Transaction Costs and Stop-Loss Exit](https://arxiv.org/abs/1411.5062) - Motivated by the industry practice of pairs trading, we study the optimal timing strategies for trading a mean-reverting price spread.
 - [Markets for Compute and Inference: Structure, Financing, and Risk Transfer](https://arxiv.org/abs/2611.20242) - Capacity to run large language models is rented by the accelerator-hour, and their output is sold by the million tokens.
@@ -1337,7 +1338,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 - [Optimal Allocation of Trend Following Strategies](https://arxiv.org/abs/1410.8409) - We consider a portfolio allocation problem for trend following (TF) strategies on multiple correlated assets.
 
-### B4. Financial Econometrics (460)
+### B4. Financial Econometrics (461)
 
 **S-tier**
 
@@ -1491,6 +1492,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Multi-Period Martingale Optimal Transport: Classical Theory, Neural Acceleration, and Financial Applications](https://arxiv.org/abs/2601.05290) - This paper develops a computational framework for Multi-Period Martingale Optimal Transport (MMOT), addressing convergence rates, algorithmic efficiency, and financial calibration.
 - [Backtesting Expected Shortfall: a simple recipe?](https://arxiv.org/abs/1709.01337) - We propose a new backtesting framework for Expected Shortfall that could be used by the regulator.
 - [Time Series Copulas for Heteroskedastic Data](https://arxiv.org/abs/1701.07152) - We propose parametric copulas that capture serial dependence in stationary heteroskedastic time series.
+- [Exact Simulation of the SABR Model: The General Case](https://arxiv.org/abs/2612.15979) - The stochastic alpha-beta-rho (SABR) model is widely used in interest rate and foreign exchange markets, where practitioners rely on Monte Carlo simulation for risk management and model calibration.
 - [Geometric Observables for Financial Regime Detection](https://arxiv.org/abs/2605.17117) - We extract four geometric observables -- Berry Phase Rate, Spectral Entropy, Reduced State Purity, and Hamiltonian Sensitivity -- from a learned spectral embedding of equity-index returns and evaluate them as.
 - [Marginals Versus Copulas: Which Account For More Model Risk In Multivariate Risk Forecasting?](https://arxiv.org/abs/2109.10946) - Copulas.
 - [Analysis of bank leverage via dynamical systems and deep neural networks](https://arxiv.org/abs/2104.04960) - We consider a model of a simple financial system consisting of a leveraged investor that invests in a risky asset and manages risk by using Value-at-Risk (VaR).
