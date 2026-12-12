@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2133** papers (S and A tier) from the live KB. Updated 2026-12-13.
+> Human-approved curation of the top **2138** papers (S and A tier) from the live KB. Updated 2026-12-13.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -267,7 +267,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (279)
+### A4. Market Microstructure (280)
 
 **S-tier**
 
@@ -541,6 +541,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning to simulate realistic limit order book markets from data as a World Agent](https://arxiv.org/abs/2210.09897) - Multi-agent market simulators usually require careful calibration to emulate real markets, which includes the number and the type of agents.
 - [A Spread-Gated Hawkes-Flocking Model for Best Bid and Ask Dynamics, with an Application to Limit Order Placement](https://arxiv.org/abs/2609.36631) - We study the joint dynamics of the best bid and ask prices with a spread-gated Hawkes-flocking model.
 - [NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack](https://arxiv.org/abs/2610.21491) - Tokenized equities trade while listed markets are closed, so their marks could improve off-hours measurement along layered exposures that link Bitcoin, crypto-treasury stocks, and leveraged ETFs.
+- [Slow decay of impact in equity markets](https://arxiv.org/abs/1407.3390) - Using a proprietary dataset of meta-orders and prediction signals, and assuming a quasi-linear impact model, we deconvolve market impact from past correlated trades and a predictable return component to elicit the.
 - [Herding and Liquidity in Order-Book Markets. II. Fundamental Anchoring and the Resilience of Liquidity](https://arxiv.org/abs/2607.16970) - An order-book market whose liquidity provision is anchored to a fundamental value carries a restoring force: the price mean-reverts to value and the book refills after a shock.
 - [Effects of MiFID II on stock price formation](https://arxiv.org/abs/2003.10353) - This paper examines effects of MiFID II on European stock markets.
 - [Dynamics of Order Positions and Related Queues in a Limit Order Book](https://arxiv.org/abs/1505.04810) - Order positions are key variables in algorithmic trading.
@@ -687,7 +688,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (646)
+### B3. Portfolio Optimization (649)
 
 **S-tier**
 
@@ -788,6 +789,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Portfolio Performance Attribution via Shapley Value](https://arxiv.org/abs/2102.05799) - We consider an investment process that includes a number of features, each of which can be active or inactive.
 - [Distributions or Quantiles? A Convex Variational Theory of Worst-Case Risk](https://arxiv.org/abs/2610.29652) - Worst-case risk evaluation is central to finance and operations research, yet existing analytical results remain fragmented and largely confined to ambiguity sets with specific structures.
 - [When the Benchmark Is the Decision: A Construction Audit for Matched-Benchmark Evaluation of Regularised Allocation Rules](https://arxiv.org/abs/2611.40781) - A common way to argue that an allocation rule performs well is to compare it with a benchmark that has been matched to it on some measure of concentration or dispersion.
+- [A convex duality method for optimal liquidation with participation constraints](https://arxiv.org/abs/1407.4614) - In spite of the growing consideration for optimal execution in the financial mathematics literature, numerical approximations of optimal trading curves are almost never discussed.
 - [Mitigating optimistic bias in entropic risk estimation and optimization](https://arxiv.org/abs/2409.19926) - The entropic risk measure is widely used in high-stakes decision-making across economics, management science, finance, and safety-critical control systems because it captures tail risks associated with uncertain losses.
 - [Sensitivity of robust optimization problems under drift and volatility uncertainty](https://arxiv.org/abs/2311.11248) - We examine optimization problems in which an investor has the opportunity to trade in $d$ stocks with the goal of maximizing her worst-case cost of cumulative gains and losses.
 - [Pushing the Efficiency-Regret Pareto Frontier for Online Learning of Portfolios and Quantum States](https://arxiv.org/abs/2202.02765) - We revisit the classical online portfolio selection problem.
@@ -1087,6 +1089,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Tractable bank capital structure: optimal control under Basel III constraints](https://arxiv.org/abs/2603.14557) - Banks must optimize risky investments, dividend payouts, and capital structure under tight Basel III solvency and liquidity constraints, while costly equity issuance serves as a distress-recovery tool.
 - [Hedging with Temporary Price Impact](https://arxiv.org/abs/1510.03223) - We consider the problem of hedging a European contingent claim in a Bachelier model with transient price impact as proposed by Almgren and Chriss.
 - [Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models](https://arxiv.org/abs/2611.35557) - American futures-option pricing under stochastic volatility and jumps requires repeated propagation of option values over a large joint price--variance grid.
+- [Optimization of relative arbitrage](https://arxiv.org/abs/1407.8300) - In stochastic portfolio theory, a relative arbitrage is an equity portfolio which is guaranteed to outperform a benchmark portfolio over a finite horizon.
 - [On Reference-Regulated Multiperiod Mean-Variance Portfolio Optimization in High Dimensions](https://arxiv.org/abs/2606.13697) - The multiperiod mean-variance (MV) portfolio optimization serves as a vital expansion of Markowitz's static MV portfolio selection framework.
 - [Understanding the Long-Only Minimum Variance Portfolio](https://arxiv.org/abs/2603.07692) - For a covariance matrix coming from a factor model of returns, we investigate the relationship between the long-only global minimum variance portfolio and the asset exposures to the factors.
 - [End-to-End Large Portfolio Optimization for Variance Minimization with Neural Networks through Covariance Cleaning](https://arxiv.org/abs/2507.01918) - We develop a rotation-invariant neural network that provides the global minimum-variance portfolio by jointly learning how to lag-transform historical returns and marginal volatilities and how to regularise the.
@@ -1340,8 +1343,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 - [Optimal Allocation of Trend Following Strategies](https://arxiv.org/abs/1410.8409) - We consider a portfolio allocation problem for trend following (TF) strategies on multiple correlated assets.
+- [A Constrained Control Problem with Degenerate Coefficients and Degenerate Backward SPDEs with Singular Terminal Condition](https://arxiv.org/abs/1407.0108) - We study a constrained optimal control problem with possibly degenerate coefficients arising in models of optimal portfolio liquidation under market impact.
 
-### B4. Financial Econometrics (463)
+### B4. Financial Econometrics (464)
 
 **S-tier**
 
@@ -1423,6 +1427,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Estimating and backtesting risk under heavy tails](https://arxiv.org/abs/2010.09937) - While the {estimation} of risk is an important question in the daily business of banking and insurance, many existing plug-in estimation procedures suffer from an unnecessary bias.
 - [Marked INAR model and the rough Hawkes--Heston limit](https://arxiv.org/abs/2611.29565) - We develop a discrete-time Monte Carlo algorithm for the rough Hawkes-Heston model based on a nearly unstable marked integer-valued autoregressive (INAR) process.
 - [Asymptotic behaviour of the fractional Heston model](https://arxiv.org/abs/1411.7653) - We consider the fractional Heston model originally proposed by Comte, Coutin and Renault.
+- [Arbitrage-free prediction of the implied volatility smile](https://arxiv.org/abs/1407.5528) - This paper gives an arbitrage-free prediction for future prices of an arbitrary co-terminal set of options with a given maturity, based on the observed time series of these option prices.
 - [Fast and explicit European option pricing under tempered stable processes](https://arxiv.org/abs/2510.01211) - We provide series expansions for the tempered stable densities and for the price of European-style contracts in the exponential Lévy model driven by the tempered stable process.
 - [Compounding Effects in Leveraged ETFs: Beyond the Volatility Drag Paradigm](https://arxiv.org/abs/2504.20116) - A common belief is that leveraged ETFs (LETFs) suffer long-term performance decay due to \emph{volatility drag}.
 - [High-Frequency Volatility Estimation with Fast Multiple Change Points Detection](https://arxiv.org/abs/2303.10550) - We propose a method for constructing sparse high-frequency volatility estimators that are robust against change points in the spot volatility process.
