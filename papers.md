@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2138** papers (S and A tier) from the live KB. Updated 2026-12-14.
+> Human-approved curation of the top **2146** papers (S and A tier) from the live KB. Updated 2026-12-14.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -267,7 +267,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (280)
+### A4. Market Microstructure (281)
 
 **S-tier**
 
@@ -522,6 +522,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Accounting for Earnings Announcements in the Pricing of Equity Options](https://arxiv.org/abs/1412.8414) - We study an option pricing framework that accounts for the price impact of an earnings announcement (EA), and analyze the behavior of the implied volatility surface prior to the event.
 - [Slow decay of impact in equity markets: insights from the ANcerno database](https://arxiv.org/abs/1901.05332) - We present an empirical study of price reversion after the executed metaorders.
 - [Limit Order Strategic Placement with Adverse Selection Risk and the Role of Latency](https://arxiv.org/abs/1610.00261) - This paper is split in three parts: first we use labelled trade data to exhibit how market participants accept or not transactions via limit orders as a function of liquidity imbalance; then we develop a theoretical.
+- [Liquidity commonality does not imply liquidity resilience commonality: A functional characterisation for ultra-high frequency cross-sectional LOB data](https://arxiv.org/abs/1406.5486) - We present a large-scale study of commonality in liquidity and resilience across assets in an ultra high-frequency (millisecond-timestamped) Limit Order Book (LOB) dataset from a pan-European electronic equity.
 - [The Extremity Premium: Sentiment Regimes and Adverse Selection in Cryptocurrency Markets](https://arxiv.org/abs/2602.07018) - Using the Crypto Fear & Greed Index and Bitcoin daily data, we document that sentiment extremity predicts excess uncertainty beyond realized volatility.
 - [Cross-impact and no-dynamic-arbitrage](https://arxiv.org/abs/1612.07742) - We extend the "No-dynamic-arbitrage and market impact"-framework of Jim Gatheral [Quantitative Finance, 10(7): 749-759 (2010)] to the multi-dimensional case where trading in one asset has a cross-impact on the price.
 - [The Innovation Tax: Generative AI Adoption, Productivity Paradox, and Systemic Risk in the U.S. Banking Sector](https://arxiv.org/abs/2602.02607) - This paper evaluates the causal impact of Generative Artificial Intelligence (GenAI) adoption on productivity and systemic risk in the U.S.
@@ -558,7 +559,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (80)
+### B1. Factor Investing (81)
 
 **S-tier**
 
@@ -637,6 +638,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning to Learn Financial Networks for Optimising Momentum Strategies](https://arxiv.org/abs/2308.12212) - Network momentum provides a novel type of risk premium, which exploits the interconnections among assets in a financial network to predict future returns.
 - [Market-to-book Ratio in Stochastic Portfolio Theory](https://arxiv.org/abs/2206.03742) - We study market-to-book ratios of stocks in the context of Stochastic Portfolio Theory.
 - [Large-Scale Dynamic Predictive Regressions](https://arxiv.org/abs/1803.06738) - We develop a novel "decouple-recouple" dynamic predictive strategy and contribute to the literature on forecasting and economic decision making in a data-rich environment.
+- [Upside and Downside Risk Exposures of Currency Carry Trades via Tail Dependence](https://arxiv.org/abs/1406.4322) - Currency carry trade is the investment strategy that involves selling low interest rate currencies in order to purchase higher interest rate currencies, thus profiting from the interest rate differentials.
 - [Deep Learning for Predicting Asset Returns](https://arxiv.org/abs/1804.09314) - Deep learning searches for nonlinear factors for predicting asset returns.
 - [What Language Models Add to Healthcare-Equity Rankings, and What They Could Have Known](https://arxiv.org/abs/2610.38056) - In healthcare equities, much of what moves a single name arrives as text: filings, trial and regulatory records, news and analyst commentary.
 - [Beyond Prompting: An Autonomous Framework for Systematic Factor Investing via Agentic AI](https://arxiv.org/abs/2603.14288) - This paper develops an autonomous framework for systematic factor investing via agentic AI.
@@ -688,7 +690,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (649)
+### B3. Portfolio Optimization (652)
 
 **S-tier**
 
@@ -860,6 +862,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Framework for Measures of Risk under Uncertainty](https://arxiv.org/abs/2110.10792) - A risk analyst assesses potential financial losses based on multiple sources of information.
 - [Hedging with Bitcoin Futures: The Effect of Liquidation Loss Aversion and Aggressive Trading](https://arxiv.org/abs/2101.01261) - We consider the hedging problem where a futures position can be automatically liquidated by the exchange without notice.
 - [Model Uncertainty, Recalibration, and the Emergence of Delta-Vega Hedging](https://arxiv.org/abs/1704.04524) - We study option pricing and hedging with uncertainty about a Black-Scholes reference model which is dynamically recalibrated to the market price of a liquidly traded vanilla option.
+- [Estimation of the Global Minimum Variance Portfolio in High Dimensions](https://arxiv.org/abs/1406.0437) - We estimate the global minimum variance (GMV) portfolio in the high-dimensional case using results from random matrix theory.
 - [A $C^{0,1}$-functional Itô's formula and its applications in mathematical finance](https://arxiv.org/abs/2101.03759) - Using Dupire's notion of vertical derivative, we provide a functional (path-dependent) extension of the Itô's formula of Gozzi and Russo (2006) that applies to C^{0,1}-functions of continuous weak Dirichlet processes.
 - [Price-impact Martingale optimal transport](https://arxiv.org/abs/2611.17247) - Martingale optimal transport (MOT) provides model-independent bounds for option prices calibrated to vanilla options, assuming frictionless trading in the underlying.
 - [Adaptive Robust Online Portfolio Selection](https://arxiv.org/abs/2206.01064) - The online portfolio selection (OLPS) problem differs from classical portfolio model problems, as it involves making sequential investment decisions.
@@ -1035,6 +1038,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Long-time trajectorial large deviations for affine stochastic volatility models and application to variance reduction for option pricing](https://arxiv.org/abs/1809.06153) - This work extends the variance reduction method for the pricing of possibly path-dependent derivatives, which was developed in (Genin and Tankov, 2016) for exponential Lévy models, to affine stochastic volatility.
 - [Finite-horizon Optimal Consumption and Investment with Costly Income Adjustment](https://arxiv.org/abs/2611.03076) - We study optimal consumption and investment for an investor who receives labor income until a fixed retirement date, can raise the income rate irreversibly at a constant price per unit of income flow, and cannot.
 - [Bounds on Portfolio Quality](https://arxiv.org/abs/1409.5936) - The signal-noise ratio of a portfolio of p assets, its expected return divided by its risk, is couched as an estimation problem on the sphere.
+- [Factor Models for Alpha Streams](https://arxiv.org/abs/1406.3396) - We propose a framework for constructing factor models for alpha streams.
 - [Black-Litterman, Bayesian Shrinkage, and Factor Models in Portfolio Selection: You Can Have It All](https://arxiv.org/abs/2308.09264) - Mean-variance analysis is widely used in portfolio management to identify the best portfolio that makes an optimal trade-off between expected return and volatility.
 - [Internal multi-portfolio rebalancing processes: Linking resource allocation models and biproportional matrix techniques to portfolio management](https://arxiv.org/abs/2201.06183) - This paper describes multi-portfolio `internal' rebalancing processes used in the finance industry.
 - [Mean Field Game of Optimal Relative Investment with Jump Risk](https://arxiv.org/abs/2108.00799) - This paper studies the n-player game and the mean field game under the CRRA relative performance on terminal wealth, in which the interaction occurs by peer competition.
@@ -1230,6 +1234,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Ordering and Inequalities for Mixtures on Risk Aggregation](https://arxiv.org/abs/2007.12338) - Aggregation sets, which represent model uncertainty due to unknown dependence, are an important object in the study of robust risk aggregation.
 - [Smoothing the payoff for efficient computation of Basket option prices](https://arxiv.org/abs/1607.05572) - We consider the problem of pricing basket options in a multivariate Black Scholes or Variance Gamma model.
 - [Super-replication in Fully Incomplete Markets](https://arxiv.org/abs/1508.05233) - In this work we introduce the notion of fully incomplete markets.
+- [From Black-Scholes to Online Learning: Dynamic Hedging under Adversarial Environments](https://arxiv.org/abs/1406.6084) - We consider a non-stochastic online learning approach to price financial options by modeling the market dynamic as a repeated game between the nature (adversary) and the investor.
 - [Optimal trend following portfolios](https://arxiv.org/abs/2201.06635) - This paper derives an optimal portfolio that is based on trend-following signal.
 - [G3M Impermanent Loss Dynamics](https://arxiv.org/abs/2108.06593) - Geometric Mean Market Makers (G3M) such as Uniswap, Sushiswap or Balancer are key building blocks of the nascent Decentralised Finance system.
 - [Optimizing Expected Shortfall under an $\ell_1$ constraint -- an analytic approach](https://arxiv.org/abs/2103.04375) - Expected Shortfall (ES), the average loss above a high quantile, is the current financial regulatory market risk measure.
@@ -1345,7 +1350,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Allocation of Trend Following Strategies](https://arxiv.org/abs/1410.8409) - We consider a portfolio allocation problem for trend following (TF) strategies on multiple correlated assets.
 - [A Constrained Control Problem with Degenerate Coefficients and Degenerate Backward SPDEs with Singular Terminal Condition](https://arxiv.org/abs/1407.0108) - We study a constrained optimal control problem with possibly degenerate coefficients arising in models of optimal portfolio liquidation under market impact.
 
-### B4. Financial Econometrics (464)
+### B4. Financial Econometrics (467)
 
 **S-tier**
 
@@ -1627,6 +1632,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Forecasting dynamic return distributions based on ordered binary choice](https://arxiv.org/abs/1711.05681) - We present a simple approach to forecasting conditional probability distributions of asset returns.
 - [Conditional Extreme Market Risk Forecasting from Intraday Return Curves](https://arxiv.org/abs/2611.38974) - We develop a semiparametric framework for forecasting extreme conditional Value-at-Risk (VaR) and Expected Shortfall (ES) using intraday return curves rather than daily summary statistics.
 - [Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost](https://arxiv.org/abs/2612.16166) - When a quantitative-finance library changes a pricing engine, what guarantees the change meets its claimed value?
+- [A general HJM framework for multiple yield curve modeling](https://arxiv.org/abs/1406.4301) - We propose a general framework for modeling multiple yield curves which have emerged after the last financial crisis.
 - [Innovative Extensions to Option Pricing: Asymmetric Brownian Motion and Random Walk Approaches](https://arxiv.org/abs/2606.22293) - Classical option pricing models, such as Bachelier and Black--Scholes--Merton, postulate symmetric Brownian diffusion, which limits their capacity to reflect empirical phenomena including return skewness, heavy.
 - [Rough SABR Forward Market Model](https://arxiv.org/abs/2509.25975) - This paper advances interest rate modeling in the post-LIBOR era by introducing rough stochastic volatility into the Forward Market Model (FMM).
 - [Additive normal tempered stable processes for equity derivatives and power law scaling](https://arxiv.org/abs/1909.07139) - We introduce a simple model for equity index derivatives.
@@ -1688,6 +1694,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Short-maturity skew stickiness ratio under local volatility](https://arxiv.org/abs/2609.11586) - We prove that the skew stickiness ratio converges to two at short maturity under local volatility models.
 - [Tail Instability and Scale Control in Conditional Normalizing Flows for Treasury Yield-Curve Scenarios](https://arxiv.org/abs/2610.14584) - A conditional normalizing flow can produce extreme scenarios even when its point forecasts appear reasonable.
 - [Short-time at-the-money skew and rough fractional volatility](https://arxiv.org/abs/1501.06980) - The Black-Scholes implied volatility skew at the money of SPX options is known to obey a power law with respect to the time-to-maturity.
+- [A Bond Consistent Derivative Fair Value](https://arxiv.org/abs/1406.5755) - In this paper we present a rigorously motivated pricing equation for derivatives, including general cash collateralization schemes, which is consistent with quoted market bond prices.
 - [Markov-Modulated Affine Processes](https://arxiv.org/abs/2106.16240) - We study Markov-modulated affine processes (abbreviated MMAPs), a class of Markov processes that are created from affine processes by allowing some of their coefficients to be a function of an exogenous Markov process.
 - [Long-time large deviations for the multi-asset Wishart stochastic volatility model and option pricing](https://arxiv.org/abs/1806.06883) - We prove a large deviations principle for the class of multidimensional affine stochastic volatility models considered in (Gourieroux, C.
 - [Volatility Spillovers and Heavy Tails: A Large t-Vector AutoRegressive Approach](https://arxiv.org/abs/1708.02073) - Volatility is a key measure of risk in financial analysis.
@@ -1715,6 +1722,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Loss Given Default Prediction Under Measurement-Induced Mixture Distributions: An Information-Theoretic Approach](https://arxiv.org/abs/2511.11596) - Loss Given Default (LGD) modeling faces a fundamental data quality constraint: 90% of available training data consists of proxy estimates based on pre-distress balance sheets rather than actual recovery outcomes from.
 - [Rough Volatility Across Assets](https://arxiv.org/abs/2608.16749) - We measure volatility roughness across asset classes using a common data infrastructure and pipeline.
 - [Affine Volterra covariance processes and application to commodity markets](https://arxiv.org/abs/2609.24548) - We study affine stochastic Volterra equations on the cone of symmetric positive semidefinite matrices.
+- [Zooming into market states](https://arxiv.org/abs/1406.5386) - We analyze the daily stock data of the Nasdaq Composite index in the 22-year period 1992-2013 and identify market states as clusters of correlation matrices with similar correlation structures.
 - [Same Error, Different Function: The Optimizer as an Implicit Prior in Financial Time Series](https://arxiv.org/abs/2603.02620) - Neural networks applied to financial time series operate in a regime of underspecification, where model predictors achieve indistinguishable out-of-sample error.
 - [Financial Bond Similarity Search Using Representation Learning](https://arxiv.org/abs/2602.07020) - Finding similar bonds remains challenging in fixed-income analytics, as numerical financial attributes often overshadow categorical non-financial ones such as issuer sector and domicile.
 - [Asymptotic universal moment matching properties of normal distributions](https://arxiv.org/abs/2508.03790) - Moment matching is an easy-to-implement and usually effective method to reduce variance of Monte Carlo simulation estimates.
