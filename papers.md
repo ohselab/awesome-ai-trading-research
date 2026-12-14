@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2149** papers (S and A tier) from the live KB. Updated 2026-12-15.
+> Human-approved curation of the top **2154** papers (S and A tier) from the live KB. Updated 2026-12-15.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -690,7 +690,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (651)
+### B3. Portfolio Optimization (654)
 
 **S-tier**
 
@@ -800,6 +800,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Robust Asset-Liability Management](https://arxiv.org/abs/2310.00553) - How should financial institutions hedge their balance sheets against interest rate risk when managing long-term assets and liabilities?
 - [Distributionally Robust Martingale Optimal Transport](https://arxiv.org/abs/2106.07191) - We study the problem of bounding path-dependent expectations (within any finite time horizon $d$) over the class of discrete-time martingales whose marginal distributions lie within a prescribed tolerance of a given.
 - [DGM: A deep learning algorithm for solving partial differential equations](https://arxiv.org/abs/1708.07469) - High-dimensional PDEs have been a longstanding computational challenge.
+- [Paths and indices of maximal tail dependence](https://arxiv.org/abs/1405.1326) - We demonstrate both analytically and numerically that the existing methods for measuring tail dependence in copulas may sometimes underestimate the extent of extreme co-movements of dependent risks and, therefore.
 - [A Universal End-to-End Approach to Portfolio Optimization via Deep Learning](https://arxiv.org/abs/2111.09170) - We propose a universal end-to-end framework for portfolio optimization where asset distributions are directly obtained.
 - [Excess Out-of-Sample Risk and Fleeting Modes](https://arxiv.org/abs/2205.01012) - Using Random Matrix Theory, we propose a universal and versatile tool to reveal the existence of "fleeting modes", i.e.
 - [Correlation scenarios and correlation stress testing](https://arxiv.org/abs/2107.06839) - We develop a general approach for stress testing correlations of financial asset portfolios.
@@ -1276,6 +1277,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic portfolio optimization with liquidity cost and market impact: a simulation-and-regression approach](https://arxiv.org/abs/1610.07694) - We present a simulation-and-regression method for solving dynamic portfolio allocation problems in the presence of general transaction costs, liquidity costs and market impacts.
 - [Optimal Portfolios of Illiquid Assets](https://arxiv.org/abs/1610.00395) - This paper investigates the investment behaviour of a large unregulated financial institution (FI) with CARA risk preferences.
 - [Custom v. Standardized Risk Models](https://arxiv.org/abs/1409.2575) - We discuss when and why custom multi-factor risk models are warranted and give source code for computing some risk factors.
+- [Combining Alpha Streams with Costs](https://arxiv.org/abs/1405.4716) - We discuss investment allocation to multiple alpha streams traded on the same execution platform with internal crossing of trades and point out differences with allocating investment when alpha streams are traded on.
 - [Decision-informed Neural Networks with Large Language Model Integration for Portfolio Optimization](https://arxiv.org/abs/2502.00828) - This paper addresses the critical disconnect between prediction and decision quality in portfolio optimization by integrating Large Language Models (LLMs) with decision-focused learning.
 - [Liquidity Adjustment in Multivariate Volatility Modeling: Evidence from Portfolios of Cryptocurrencies and US Stocks](https://arxiv.org/abs/2407.00813) - We develop a liquidity-sensitive multivariate volatility framework to improve the estimation of time-varying covariance structures under market frictions.
 - [Mandate without Managers: Automated Market Makers as Verifiable Portfolio Products](https://arxiv.org/abs/2608.02917) - Automated market makers (AMMs) are typically interpreted and evaluated as decentralized exchanges.
@@ -1348,8 +1350,9 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Dynamic Index Tracking and Risk Exposure Control Using Derivatives](https://arxiv.org/abs/1705.10454) - We develop a methodology for index tracking and risk exposure control using financial derivatives.
 - [Multi-Period Trading via Convex Optimization](https://arxiv.org/abs/1705.00109) - We consider a basic model of multi-period trading, which can be used to evaluate the performance of a trading strategy.
 - [Optimal Allocation of Trend Following Strategies](https://arxiv.org/abs/1410.8409) - We consider a portfolio allocation problem for trend following (TF) strategies on multiple correlated assets.
+- [Can Turnover Go to Zero?](https://arxiv.org/abs/1406.0044) - Internal crossing of trades between multiple alpha streams results in portfolio turnover reduction.
 
-### B4. Financial Econometrics (467)
+### B4. Financial Econometrics (469)
 
 **S-tier**
 
@@ -1596,6 +1599,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Diagonal Frog meets ADI: trading matrix exponentials for rational maps in the Fokker--Planck equation](https://arxiv.org/abs/2608.22703) - A companion paper \cite{ItkinDF2026} introduced the Diagonal Frog (DF) positivity-preserving schemes for anisotropic Fokker--Planck equations, advancing each directional substep by a Krylov-computed matrix.
 - [A Scaling Limit for Utility Indifference Prices in the Discretized Bachelier Model](https://arxiv.org/abs/2102.11968) - We consider the discretized Bachelier model where hedging is done on an equidistant set of times.
 - [Optimal Trading with a Trailing Stop](https://arxiv.org/abs/1701.03960) - Trailing stop is a popular stop-loss trading strategy by which the investor will sell the asset once its price experiences a pre-specified percentage drawdown.
+- [VAR and ES/CVAR Dependence on data cleaning and Data Models: Analysis and Resolution](https://arxiv.org/abs/1405.7611) - Historical (Stressed-) Value-at-Risk ((S)VAR), and Expected Shortfall (ES), are widely used risk measures in regulatory capital and Initial Margin, i.e.
 - [Calibration to American Options: Numerical Investigation of the de-Americanization](https://arxiv.org/abs/1611.06181) - American options are the reference instruments for the model calibration of a large and important class of single stocks.
 - [An adjoint method for the exact calibration of Stochastic Local Volatility models](https://arxiv.org/abs/1609.00232) - This paper deals with the exact calibration of semidiscretized stochastic local volatility (SLV) models to their underlying semidiscretized local volatility (LV) models.
 - [V4FinBench: Benchmarking Tabular Foundation Models, LLMs, and Standard Methods on Corporate Bankruptcy Prediction](https://arxiv.org/abs/2605.10896) - Corporate bankruptcy prediction is a high-stakes financial task characterized by severe class imbalance and multi-horizon forecasting demands.
@@ -1657,6 +1661,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [No-Arbitrage Deep Calibration for Volatility Smile and Skewness](https://arxiv.org/abs/2310.16703) - Volatility smile and skewness are two key properties of option prices that are represented by the implied volatility (IV) surface.
 - [Option Pricing Under a Discrete-Time Markov Switching Stochastic Volatility with Co-Jump Model](https://arxiv.org/abs/2006.15054) - We consider option pricing using a discrete-time Markov switching stochastic volatility with co-jump model, which can model volatility clustering and varying mean-reversion speeds of volatility.
 - [Analytic techniques for option pricing under a hyperexponential Lévy model](https://arxiv.org/abs/1705.05934) - We develop series expansions in powers of $q^{-1}$ and $q^{-1/2}$ of solutions of the equation $ψ(z) = q$, where $ψ(z)$ is the Laplace exponent of a hyperexponential Lévy process.
+- [Affine LIBOR models with multiple curves: theory, examples and calibration](https://arxiv.org/abs/1405.2450) - We introduce a multiple curve framework that combines tractable dynamics and semi-analytic pricing formulas with positive interest rates and basis spreads.
 - [Faster Monotone Implied Volatility Solver](https://arxiv.org/abs/2605.22427) - We present ThiopheneIV, a Black-Scholes implied-volatility solver with a monotone core and explicit production guards.
 - [Rough volatility dynamics in commodity markets](https://arxiv.org/abs/2603.26514) - In this paper, we develop a general rough volatility model for commodities that provides an automatic calibration of the initial term structure of the futures prices and an appropriate treatment of the Samuelson effect.
 - [Iterative detection of global factors near the BBP phase transition](https://arxiv.org/abs/2607.06908) - Detecting the number of global factors in high-dimensional correlation matrices is a central problem in multivariate statistics and random matrix theory, with important implications for asset pricing and econophysics.
