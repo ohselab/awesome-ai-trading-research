@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2144** papers (S and A tier) from the live KB. Updated 2026-12-15.
+> Human-approved curation of the top **2149** papers (S and A tier) from the live KB. Updated 2026-12-15.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -268,7 +268,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (280)
+### A4. Market Microstructure (281)
 
 **S-tier**
 
@@ -308,6 +308,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Estimation of bid-ask spreads in the presence of serial dependence](https://arxiv.org/abs/2407.17401) - Starting from a basic model in which the dynamic of the transaction prices is a geometric Brownian motion disrupted by a microstructure white noise, corresponding to the random alternation of bids and asks, we.
 - [When Hedging Changes the Payoff: Option Replication with Price Impact and Execution Costs](https://arxiv.org/abs/2609.36257) - Hedging a derivative by trading the underlying asset changes the payoff that the hedging intended to replicate.
 - [OrderFusion: Encoding Orderbook for End-to-End Probabilistic Intraday Electricity Price Forecasting](https://arxiv.org/abs/2502.06830) - Probabilistic intraday electricity price forecasting is becoming increasingly important for short-term power-system operation.
+- [Measuring Trading Loss with Policy-Selected Transaction Data](https://arxiv.org/abs/2612.17396) - Transaction-based performance measures inherit the selection rule that generates observed fills.
 - [Liquidity-Based Audit of Algorithmic Trading Strategies](https://arxiv.org/abs/2606.29018) - We show that net demand for liquidity by algo strategies is identifiable from its trade and price history alone, with no knowledge of its signal or optimization problem.
 - [Nonparametric Estimation of Self- and Cross-Impact](https://arxiv.org/abs/2510.06879) - We introduce an offline nonparametric estimator for concave multi-asset propagator models based on a dataset of correlated price trajectories and metaorders.
 - [A characterisation of cross-impact kernels](https://arxiv.org/abs/2107.08684) - Trading a financial asset pushes its price as well as the prices of other assets, a phenomenon known as cross-impact.
@@ -1826,7 +1827,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## C. AI/ML Trading
 
-### C1. Deep Learning Price Prediction (40)
+### C1. Deep Learning Price Prediction (42)
 
 
 - [Kronos: A Foundation Model for the Language of Financial Markets](https://arxiv.org/abs/2508.02739) - The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs).
@@ -1834,6 +1835,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [DoubleAdapt: A Meta-learning Approach to Incremental Learning for Stock Trend Forecasting](https://arxiv.org/abs/2306.09862) - Stock trend forecasting is a fundamental task of quantitative investment where precise predictions of price trends are indispensable.
 - [Trained, Frozen, or Absent: Identifying What a Quantum Layer Contributes to Cross-Sectional Equity Ranking](https://arxiv.org/abs/2611.10801) - Hybrid quantumclassical models are increasingly proposed for nancial prediction, but reported gains are rarely separated from the classical components around them.
 - [Predictive Extrema, Unprofitable Policies: An AI-Assisted Audit of Candle-Based Binance Spot Timing Models](https://arxiv.org/abs/2607.19453) - We audit whether candle-based machine-learning models can turn predictions of cryptocurrency extrema or short-horizon outcomes into positive Binance Spot paper policies after assumed costs.
+- [RRST: Recurrent Relational Stock Transformer for Cross-Sectional Stock Ranking](https://arxiv.org/abs/2612.17441) - Cross-sectional stock ranking orders hundreds of stocks by their next-day return, and the public benchmarks judge the order two ways: by the correlation of scores with returns over the whole universe, and by the.
 - [Multi-factor approximation of rough volatility models](https://arxiv.org/abs/1801.10359) - Rough volatility models are very appealing because of their remarkable fit of both historical and implied volatilities.
 - [HIST: A Graph-based Framework for Stock Trend Forecasting via Mining Concept-Oriented Shared Information](https://arxiv.org/abs/2110.13716) - Stock trend forecasting, which forecasts stock prices' future trends, plays an essential role in investment.
 - [QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities](https://arxiv.org/abs/2612.16795) - Near a trailing price high, a stock may be absorbing supply ahead of a sustained breakout or forming a thin-liquidity bull trap, and scalar indicators often score the two alike.
@@ -1869,6 +1871,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [ACT: Anti-Crosstalk Learning for Cross-Sectional Stock Ranking via Temporal Disentanglement and Structural Purification](https://arxiv.org/abs/2604.20204) - Cross-sectional stock ranking is a fundamental task in quantitative investment, relying on both temporal modeling of individual stocks and the capture of inter-stock dependencies.
 - [A Controlled Comparison of Deep Learning Architectures for Multi-Horizon Financial Forecasting: Evidence from 918 Experiments](https://arxiv.org/abs/2603.16886) - Multi-horizon price forecasting is central to portfolio allocation, risk management, and algorithmic trading, yet deep learning architectures have proliferated faster than rigorous financial benchmarks can evaluate them.
 - [Re(Visiting) Time Series Foundation Models in Finance](https://arxiv.org/abs/2511.18578) - Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data.
+- [What Can Machine Learning Learn About Bitcoin&#39;s Next-Day Direction?](https://arxiv.org/abs/2612.18797) - We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data.
 
 ### C2. Reinforcement Learning Portfolio Management (112)
 
@@ -1986,7 +1989,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (92)
+### C3. NLP / Sentiment Analysis (93)
 
 
 - [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) - Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models.
@@ -2021,6 +2024,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [GRAB: A Risk Taxonomy--Grounded Benchmark for Unsupervised Topic Discovery in Financial Disclosures](https://arxiv.org/abs/2509.21698) - Risk categorization in 10-K risk disclosures matters for oversight and investment, yet no public benchmark evaluates unsupervised topic models for this task.
 - [SAHM: A Benchmark for Arabic Financial and Shari'ah-Compliant Reasoning](https://arxiv.org/abs/2604.19098) - English financial NLP has advanced rapidly through benchmarks targeting earnings analysis, market sentiment, tabular reasoning, and financial question answering, yet Arabic financial NLP remains virtually.
 - [EFSA: Towards Event-Level Financial Sentiment Analysis](https://arxiv.org/abs/2404.08681) - In this paper, we extend financial sentiment analysis~(FSA) to event-level since events usually serve as the subject of the sentiment in financial text.
+- [Expected Returns and Large Language Models](https://arxiv.org/abs/2612.17923) - We develop economic embeddings of financial news in two parallel forms.
 - [Does Overnight News Explain Overnight Returns?](https://arxiv.org/abs/2507.04481) - Over the past 30 years, nearly all the gains in the U.S.
 - [VideoConviction: A Multimodal Benchmark for Human Conviction and Stock Market Recommendations](https://arxiv.org/abs/2507.08104) - Social media has amplified the reach of financial influencers known as "finfluencers," who share stock recommendations on platforms like YouTube.
 - [Buy the Rumor, Sell the News: When Is News Priced In?](https://arxiv.org/abs/2608.14014) - Two old market sayings hold that news is already priced in by the time it is published, and that the rumor is bought while the news is sold.
@@ -2082,7 +2086,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) - General-purpose sentence embedding models often struggle to capture specialized financial semantics, especially in low-resource languages like Korean, due to domain-specific jargon, temporal meaning shifts, and.
 - [Earnings-21: A Practical Benchmark for ASR in the Wild](https://arxiv.org/abs/2104.11348) - Commonly used speech corpora inadequately challenge academic and commercial ASR systems.
 
-### C4. LLM-based Trading Agents (109)
+### C4. LLM-based Trading Agents (110)
 
 
 - [Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems](https://arxiv.org/abs/2608.24069) - LLM-based multi-agent trading systems, in which specialized agents collaborate through structured communication to produce trading decisions, are moving rapidly from research prototypes to live deployments that.
@@ -2113,6 +2117,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [QuantCode-Bench: A Benchmark for Evaluating the Ability of Large Language Models to Generate Executable Algorithmic Trading Strategies](https://arxiv.org/abs/2604.15151) - Large language models have demonstrated strong performance on general-purpose programming tasks, yet their ability to generate executable algorithmic trading strategies remains underexplored.
 - [StockBench: Can LLM Agents Trade Stocks Profitably In Real-world Markets?](https://arxiv.org/abs/2510.02209) - Large language models (LLMs) demonstrate strong potential as autonomous agents, with promising capabilities in reasoning, tool use, and sequential decision-making.
 - [The Alpha Illusion: Reported Alpha from LLM Trading Agents Should Not Be Treated as Deployment Evidence](https://arxiv.org/abs/2605.16895) - End-to-end LLM trading agents have moved quickly from research curiosity to a small ecosystem of named systems, including FinCon, FinMem, TradingAgents, FinAgent, QuantAgent, and FLAG-Trader.
+- [Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline](https://arxiv.org/abs/2612.17389) - Language-model trading pipelines report information coefficients and Sharpe ratios that rest on three rarely varied evaluation choices: the label the signal is scored against, the protocol that aggregates the scores.
 - [ContestTrade: A Multi-Agent Trading System Based on Internal Contest Mechanism](https://arxiv.org/abs/2508.00554) - In financial trading, large language model (LLM)-based agents demonstrate significant potential.
 - [FinPersona-Bench: A Benchmark for Longitudinal Psychometric Stability of Autonomous Financial Agents](https://arxiv.org/abs/2606.31522) - Large Language Models (LLMs) are increasingly deployed as autonomous financial agents initialized with explicit behavioral mandates such as "preserve capital" or "avoid speculative bets" that are meant to govern.
 - [LLMs Don't Know What They Know: Benchmarking Temporal Self-Knowledge for Financial Backtesting](https://arxiv.org/abs/2611.06808) - Financial backtests of large language models (LLMs) are meaningful only if the model did not already know the outcomes it is asked to predict.
