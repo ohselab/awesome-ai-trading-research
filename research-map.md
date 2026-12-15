@@ -47,8 +47,8 @@ Co-occurrence graph of methods/concepts, partitioned by modularity:
 5. **systemic risk · credit risk · graph neural network**
 6. **mean reversion · optimal stopping · ornstein uhlenbeck process**
 7. **market efficiency · volatility clustering · long memory**
-8. **electricity price forecasting · online learning · probabilistic forecasting**
-9. **optimal transport · distributionally robust optimization · wasserstein distance**
+8. **optimal transport · distributionally robust optimization · wasserstein distance**
+9. **electricity price forecasting · online learning · probabilistic forecasting**
 10. **linear programming · stochastic dominance · stochastic dominance**
 11. **semimartingale · quadratic variation · rough path theory**
 12. **convexity · monotonicity · risk measure**
