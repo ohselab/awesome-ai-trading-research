@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2154** papers (S and A tier) from the live KB. Updated 2026-12-16.
+> Human-approved curation of the top **2155** papers (S and A tier) from the live KB. Updated 2026-12-16.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -2091,7 +2091,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [NMIXX: Domain-Adapted Neural Embeddings for Cross-Lingual eXploration of Finance](https://arxiv.org/abs/2507.09601) - General-purpose sentence embedding models often struggle to capture specialized financial semantics, especially in low-resource languages like Korean, due to domain-specific jargon, temporal meaning shifts, and.
 - [Earnings-21: A Practical Benchmark for ASR in the Wild](https://arxiv.org/abs/2104.11348) - Commonly used speech corpora inadequately challenge academic and commercial ASR systems.
 
-### C4. LLM-based Trading Agents (110)
+### C4. LLM-based Trading Agents (111)
 
 
 - [Poisoning Agentic Alpha: Adversarial Vulnerabilities Across Roles and Architectures in Multi-Agent Trading Systems](https://arxiv.org/abs/2608.24069) - LLM-based multi-agent trading systems, in which specialized agents collaborate through structured communication to produce trading decisions, are moving rapidly from research prototypes to live deployments that.
@@ -2179,6 +2179,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [FinRobot: AI Agent for Equity Research and Valuation with Large Language Models](https://arxiv.org/abs/2411.08804) - As financial markets grow increasingly complex, there is a rising need for automated tools that can effectively assist human analysts in equity research, particularly within sell-side research.
 - [ReguSim: Evaluating LLM Agent Rule Grounding in Financial Compliance](https://arxiv.org/abs/2608.19974) - LLM agents in financial markets may cite rules yet still submit orders that violate executable constraints or misread surveillance evidence.
 - [LiveOption: Evaluating LLM Agents in Structured Option Trading with Nonlinear Payoffs](https://arxiv.org/abs/2609.33470) - Large language models (LLMs) and multi-agent systems (MAS) have shown promise in financial decision-making, yet existing evaluations focus on equity trading and primarily assess directional prediction, overlooking.
+- [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946) - As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems.
 - [TradeTrap: Are LLM-based Trading Agents Truly Reliable and Faithful?](https://arxiv.org/abs/2512.02261) - LLM-based trading agents are increasingly deployed in real-world financial markets to perform autonomous analysis and execution.
 - [RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents](https://arxiv.org/abs/2608.28399) - In financial markets, a sequential policy that reacts systematically to price movements may become predictable to other market participants.
 - [Leakage-Aware Benchmarking of LLM Forecasting: Real-Time Nowcasts as the Decision-Time Input for Macro Factor Ranking](https://arxiv.org/abs/2606.22719) - Forecasting benchmarks for retrieval-augmented LLMs routinely confound model capability with information leakage: features labeled with a target's timestamp are often not observable at the system's decision time.
