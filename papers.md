@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2178** papers (S and A tier) from the live KB. Updated 2026-12-16.
+> Human-approved curation of the top **2183** papers (S and A tier) from the live KB. Updated 2026-12-17.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -14,7 +14,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Two centuries of trend following](https://arxiv.org/abs/1404.3274) - We establish the existence of anomalous excess returns based on trend following strategies across four asset classes (commodities, currencies, stock indices, bonds) and over very long time scales.
 - [Enhancing Time Series Momentum Strategies Using Deep Neural Networks](https://arxiv.org/abs/1904.04912) - While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.
 
-### A2. Algorithmic Trading (202)
+### A2. Algorithmic Trading (203)
 
 **S-tier**
 
@@ -144,6 +144,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Marginal Price Optimization](https://arxiv.org/abs/2502.08258) - We introduce a new framework for optimal routing and arbitrage in AMM driven markets.
 - [Robust Trading of Implied Skew](https://arxiv.org/abs/1611.05518) - In this paper, we present a method for constructing a (static) portfolio of co-maturing European options whose price sign is determined by the skewness level of the associated implied volatility.
 - [Consistent pricing of bivariate interest rate exotics via constrained Schrödinger optimal transport](https://arxiv.org/abs/2607.15952) - We develop a modeling framework for pricing bivariate interest rate exotic derivatives that maintains consistency across three interconnected markets: CMS spread options and the two underlying CMS option markets that.
+- [Completed Price Tapes Reduce Decision Complexity in AMM Execution](https://arxiv.org/abs/2612.23034) - Execution through an automated market maker displaces the pool price, and its recovery affects the cost of later trades.
 - [Gatheral's Conjecture Revisited](https://arxiv.org/abs/2609.05047) - We compare the Heston model with $ρ=-1$ to the one-dimensional local-volatility model calibrated to the same European option prices.
 - [Trends, Reversion, and Critical Phenomena in Financial Markets](https://arxiv.org/abs/2006.07847) - Financial markets across all asset classes are known to exhibit trends.
 - [Solving Optimal Execution Problems via In-Context Operator Networks](https://arxiv.org/abs/2501.15106) - We propose a novel transformer-based neural network architecture (ICON-OCnet) for solving optimal order execution problems in the presence of unknown price impact.
@@ -269,7 +270,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (286)
+### A4. Market Microstructure (287)
 
 **S-tier**
 
@@ -550,6 +551,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Learning to simulate realistic limit order book markets from data as a World Agent](https://arxiv.org/abs/2210.09897) - Multi-agent market simulators usually require careful calibration to emulate real markets, which includes the number and the type of agents.
 - [A Spread-Gated Hawkes-Flocking Model for Best Bid and Ask Dynamics, with an Application to Limit Order Placement](https://arxiv.org/abs/2609.36631) - We study the joint dynamics of the best bid and ask prices with a spread-gated Hawkes-flocking model.
 - [NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack](https://arxiv.org/abs/2610.21491) - Tokenized equities trade while listed markets are closed, so their marks could improve off-hours measurement along layered exposures that link Bitcoin, crypto-treasury stocks, and leveraged ETFs.
+- [Branching ratio approximation for the self-exciting Hawkes process](https://arxiv.org/abs/1403.5227) - We introduce a model-independent approximation for the branching ratio of Hawkes self-exciting point processes.
 - [Herding and Liquidity in Order-Book Markets. II. Fundamental Anchoring and the Resilience of Liquidity](https://arxiv.org/abs/2607.16970) - An order-book market whose liquidity provision is anchored to a fundamental value carries a restoring force: the price mean-reverts to value and the book refills after a shock.
 - [Effects of MiFID II on stock price formation](https://arxiv.org/abs/2003.10353) - This paper examines effects of MiFID II on European stock markets.
 - [Dynamics of Order Positions and Related Queues in a Limit Order Book](https://arxiv.org/abs/1505.04810) - Order positions are key variables in algorithmic trading.
@@ -566,7 +568,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## B. Quantitative Trading (Statistics-Based)
 
-### B1. Factor Investing (81)
+### B1. Factor Investing (82)
 
 **S-tier**
 
@@ -608,6 +610,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics](https://arxiv.org/abs/2612.11667) - Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy.
 - [Not All Factors Crowd Equally: Modeling, Measuring, and Trading on Alpha Decay](https://arxiv.org/abs/2512.11913) - We derive a specific functional form for factor alpha decay -- hyperbolic decay alpha(t) = K/(1+lambda*t) -- from a game-theoretic equilibrium model, and test it against linear and exponential alternatives.
 - [AlphaDiverse: Post-Training Local Quantitative Research Agents for Diverse Exploration in Alpha Factor Mining](https://arxiv.org/abs/2609.29014) - Large language model (LLM)-based multi-agent systems can automate alpha factor mining, but their reliance on external APIs limits control over cost, availability, and confidentiality.
+- [LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction](https://arxiv.org/abs/2612.23417) - Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates.
 - [Alpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning](https://arxiv.org/abs/2512.23515) - Signal decay and regime shifts pose recurring challenges for data-driven investment strategies in non-stationary markets.
 - [Rethinking Beta: A Causal Take on CAPM](https://arxiv.org/abs/2509.05760) - The CAPM regression is typically interpreted as if the market return contemporaneously \emph{causes} individual returns, motivating beta-neutral portfolios and factor attribution.
 - [The Evolving Causal Structure of Equity Risk Factors](https://arxiv.org/abs/2111.05072) - In recent years, multi-factor strategies have gained increasing popularity in the financial industry, as they allow investors to have a better understanding of the risk drivers underlying their portfolios.
@@ -699,7 +702,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (661)
+### B3. Portfolio Optimization (662)
 
 **S-tier**
 
@@ -966,6 +969,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Static Quadratic Hedging](https://arxiv.org/abs/1506.02074) - We propose a flexible framework for hedging a contingent claim by holding static positions in vanilla European calls, puts, bonds, and forwards.
 - [Portfolio Optimisation with Causal Networks](https://arxiv.org/abs/2611.39911) - Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality.
 - [Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?](https://arxiv.org/abs/2612.02021) - End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces.
+- [Multilevel Monte Carlo For Exponential Lévy Models](https://arxiv.org/abs/1403.5309) - We apply multilevel Monte Carlo for option pricing problems using exponential Lévy models with a uniform timestep discretisation to monitor the running maximum required for lookback and barrier options.
 - [Path Space Robust Bayesian Portfolio Selection](https://arxiv.org/abs/2606.24212) - A Bayesian investor learns an unknown asset drift by Kalman-Bucy filtering and trades the mean-variance optimal portfolio, but his observation model may be wrong.
 - [Fixed-Income Pricing and the Replication of Liabilities](https://arxiv.org/abs/2512.14662) - This paper develops a model-free framework for static fixed-income pricing and the replication of liability cash flows.
 - [Portfolio Optimization via Transfer Learning](https://arxiv.org/abs/2511.21221) - Recognizing that asset markets generally exhibit shared informational characteristics, we develop a portfolio strategy based on transfer learning that leverages cross-market information to enhance the investment.
@@ -1853,7 +1857,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 
 ## C. AI/ML Trading
 
-### C1. Deep Learning Price Prediction (41)
+### C1. Deep Learning Price Prediction (42)
 
 
 - [Kronos: A Foundation Model for the Language of Financial Markets](https://arxiv.org/abs/2508.02739) - The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs).
@@ -1883,6 +1887,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [A Market-Rule-Informed Neural Network for Efficient Imbalance Electricity Price Forecasting](https://arxiv.org/abs/2605.09061) - Accurate and efficient imbalance electricity price forecasting is critical for industrial energy trading systems, especially as battery assets and automated bidding pipelines increasingly participate in balancing.
 - [Volatility Based Kernels and Moving Average Means for Accurate Forecasting with Gaussian Processes](https://arxiv.org/abs/2207.06544) - A broad class of stochastic volatility models are defined by systems of stochastic differential equations.
 - [CryptoGAT: Are Time Series Models Effective for Cryptocurrency Forecasting?](https://arxiv.org/abs/2606.27670) - Cryptocurrency price prediction is a significant challenge in quantitative investment.
+- [Same Market, Different Pixels: Can Invariance Training Repair Financial Vision Models?](https://arxiv.org/abs/2612.22999) - Candlestick images are increasingly used as inputs to financial prediction models, but an image contains both market information and arbitrary renderer choices.
 - [Deep Learning for Financial Time Series: A Large-Scale Benchmark of Risk-Adjusted Performance](https://arxiv.org/abs/2603.01820) - We present a large scale benchmark of modern deep learning architectures for a financial time series prediction and position sizing task, with a primary focus on Sharpe ratio optimization.
 - [When Alpha Breaks: Two-Level Uncertainty for Safe Deployment of Cross-Sectional Stock Rankers](https://arxiv.org/abs/2603.13252) - Cross-sectional ranking models are often deployed as if point predictions were sufficient: the model outputs scores and the portfolio follows the induced ordering.
 - [A Learnable Wavelet Transformer for Long-Short Equity Trading and Risk-Adjusted Return Optimization](https://arxiv.org/abs/2601.13435) - Learning profitable intraday trading policies from financial time series is challenging due to heavy noise, non-stationarity, and strong cross-sectional dependence among related assets.
