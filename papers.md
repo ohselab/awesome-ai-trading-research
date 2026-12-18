@@ -1,6 +1,6 @@
 # S/A-Tier Paper Curation
 
-> Human-approved curation of the top **2183** papers (S and A tier) from the live KB. Updated 2026-12-17.
+> Human-approved curation of the top **2193** papers (S and A tier) from the live KB. Updated 2026-12-18.
 
 Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (strong). Tiers come from a 0–100 weighted 5-dimension score; the published selection is reviewed and approved by a human curator.
 
@@ -270,7 +270,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Market Making under a Weakly Consistent Limit Order Book Model](https://arxiv.org/abs/1903.07222) - We develop a new market-making model, from the ground up, which is tailored towards high-frequency trading under a limit order book (LOB), based on the well-known classification of order types in market microstructure.
 - [Limit Order Book Simulation and Trade Evaluation with $K$-Nearest-Neighbor Resampling](https://arxiv.org/abs/2409.06514) - In this paper, we show how $K$-nearest neighbor ($K$-NN) resampling, an off-policy evaluation method proposed in \cite{giegrich2023k}, can be applied to simulate limit order book (LOB) markets and how it can be used.
 
-### A4. Market Microstructure (287)
+### A4. Market Microstructure (289)
 
 **S-tier**
 
@@ -290,6 +290,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Get Real: Realism Metrics for Robust Limit Order Book Market Simulations](https://arxiv.org/abs/1912.04941) - Machine learning (especially reinforcement learning) methods for trading are increasingly reliant on simulation for agent training and testing.
 - [Speculative Imbalance Positions by Non-Physical Traders: Impacts on Electricity System Balancing in Great Britain](https://arxiv.org/abs/2610.28075) - The electricity system in Great Britain (GB) allows participants to deliberately produce or consume a different volume to their traded position and has incentivised this practice with a single imbalance price since 2015.
 - [Evidence of Crowding on Russell 3000 Reconstitution Events](https://arxiv.org/abs/2006.07456) - We develop a methodology which replicates in great accuracy the FTSE Russell indexes reconstitutions, including the quarterly rebalancings due to new initial public offerings (IPOs).
+- [TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans](https://arxiv.org/abs/2612.26164) - Continuous-time state-space models such as TickSSM v2 learn compact representations from raw asynchronous trade streams with O(1) per-tick inference, but still need a separate downstream probe for each horizon.
 - [tse_tick: A Python Library for Parsing and Querying Nikkei NEEDS Tick Data from the Tokyo Stock Exchange](https://arxiv.org/abs/2608.23053) - Tick-level trade-and-quote data for the Tokyo Stock Exchange is distributed through the Nikkei NEEDS service as thousands of zipped CSV archives spanning four data types with era-dependent schemas and.
 - [Non-parametric Estimation of Quadratic Hawkes Processes for Order Book Events](https://arxiv.org/abs/2005.05730) - We propose an actionable calibration procedure for general Quadratic Hawkes models of order book events (market orders, limit orders, cancellations).
 - [Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework](https://arxiv.org/abs/2612.12087) - Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves.
@@ -410,6 +411,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [The Year-End Toll: Frictions Embedded in Option-Implied Rates](https://arxiv.org/abs/2609.20224) - Option-implied rates are often treated as frictionless because completed boxes deliver riskless payoffs.
 - [Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711) - A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated.
 - [Nonparametric Bayesian volatility learning under microstructure noise](https://arxiv.org/abs/1805.05606) - In this work, we study the problem of learning the volatility under market microstructure noise.
+- [Market impact as anticipation of the order flow imbalance](https://arxiv.org/abs/1402.1288) - In this paper, we assume that the permanent market impact of metaorders is linear and that the price is a martingale.
 - [RL-Exec: Impact-Aware Reinforcement Learning for Opportunistic Optimal Liquidation, Outperforms TWAP and a Book-Liquidity VWAP on BTC-USD Replays](https://arxiv.org/abs/2511.07434) - We study opportunistic optimal liquidation over fixed deadlines on BTC-USD limit-order books (LOB).
 - [Deep Calibration of Market Simulations using Neural Density Estimators and Embedding Networks](https://arxiv.org/abs/2311.11913) - The ability to construct a realistic simulator of financial exchanges, including reproducing the dynamics of the limit order book, can give insight into many counterfactual scenarios, such as a flash crash, a margin.
 - [When is cross impact relevant?](https://arxiv.org/abs/2305.16915) - Trading pressure from one asset can move the price of another, a phenomenon referred to as cross impact.
@@ -702,7 +704,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Relative Arbitrage: Sharp Time Horizons and Motion by Curvature](https://arxiv.org/abs/2003.13601) - We characterize the minimal time horizon over which any equity market with $d \geq 2$ stocks and sufficient intrinsic volatility admits relative arbitrage with respect to the market portfolio.
 - [A class of recursive optimal stopping problems with applications to stock trading](https://arxiv.org/abs/1905.02650) - In this paper we introduce and solve a class of optimal stopping problems of recursive type.
 
-### B3. Portfolio Optimization (662)
+### B3. Portfolio Optimization (667)
 
 **S-tier**
 
@@ -799,6 +801,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Risk Parity Portfolios with Skewness Risk: An Application to Factor Investing and Alternative Risk Premia](https://arxiv.org/abs/2202.10721) - This article develops a model that takes into account skewness risk in risk parity portfolios.
 - [Data-driven integration of norm-penalized mean-variance portfolios](https://arxiv.org/abs/2112.07016) - Mean-variance optimization (MVO) is known to be sensitive to estimation error in its inputs.
 - [Nested Clustered Optimization Is One End of a Schur Bridge, and the Interior Is Sometimes Provably Better](https://arxiv.org/abs/2609.21271) - Nested clustered optimization allocates within each cluster from the cluster's own covariance block and then across the resulting cluster portfolios.
+- [Trading with Small Price Impact](https://arxiv.org/abs/1402.5304) - An investor trades a safe and several risky assets with linear price impact to maximize expected utility from terminal wealth.
 - [Gradient-based Stochastic Optimization of Utility-based Shortfall Risk](https://arxiv.org/abs/2506.01101) - We consider the problems of estimation and optimization of utility-based shortfall risk (UBSR).
 - [Smart leverage? Rethinking the role of Leveraged Exchange Traded Funds in constructing portfolios to beat a benchmark](https://arxiv.org/abs/2412.05431) - Leveraged Exchange Traded Funds (LETFs), while extremely controversial in the literature, remain stubbornly popular with both institutional and retail investors in practice.
 - [Portfolio Performance Attribution via Shapley Value](https://arxiv.org/abs/2102.05799) - We consider an investment process that includes a number of features, each of which can be active or inactive.
@@ -834,8 +837,10 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Unbiased deep solvers for linear parametric PDEs](https://arxiv.org/abs/1810.05094) - We develop several deep learning algorithms for approximating families of parametric PDE solutions.
 - [A factor-model approach for correlation scenarios and correlation stress-testing](https://arxiv.org/abs/1807.11381) - In 2012, JPMorgan accumulated a USD~6.2 billion loss on a credit derivatives portfolio, the so-called `London Whale', partly as a consequence of de-correlations of non-perfectly correlated positions that were.
 - [Distributionally Robust Inverse Covariance Estimation: The Wasserstein Shrinkage Estimator](https://arxiv.org/abs/1805.07194) - We introduce a distributionally robust maximum likelihood estimation model with a Wasserstein ambiguity set to infer the inverse covariance matrix of a $p$-dimensional Gaussian random vector from $n$ independent samples.
+- [Rebalancing with Linear and Quadratic Costs](https://arxiv.org/abs/1402.5306) - We consider a market consisting of one safe and one risky asset, which offer constant investment opportunities.
 - [Pricing and Semi-static Hedging of Green Pay-as-produced Power Purchase Agreements](https://arxiv.org/abs/2607.27814) - Pay-as-produced power purchase agreements (PPAs) expose buyers and sellers to the joint risk of power prices and renewable production.
 - [Robust distortion riskmetrics under Wasserstein ambiguity](https://arxiv.org/abs/2610.09622) - Risk evaluation under distributional ambiguity is central to decision making in finance, economics, and operations research.
+- [Sharp upper bounds for Bermudan puts from European option smiles](https://arxiv.org/abs/2612.26498) - We determine the largest price of a Bermudan put consistent with the European option smiles at its $n$ exercise dates.
 - [Graphical copula GARCH modeling with dynamic conditional dependence](https://arxiv.org/abs/2406.15582) - Modeling returns on large portfolios is a challenging problem as the number of parameters in the covariance matrix grows as the square of the size of the portfolio.
 - [Risk, utility and sensitivity to large losses](https://arxiv.org/abs/2405.12154) - Risk and utility functionals are fundamental building blocks in economics and finance.
 - [Sparse Portfolio Selection via Topological Data Analysis based Clustering](https://arxiv.org/abs/2401.16920) - This paper uses topological data analysis (TDA) tools and introduces a data-driven clustering-based stock selection strategy tailored for sparse portfolio construction.
@@ -846,6 +851,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Constrained Risk Budgeting Portfolios: Theory, Algorithms, Applications & Puzzles](https://arxiv.org/abs/1902.05710) - This article develops the theory of risk budgeting portfolios, when we would like to impose weight constraints.
 - [Gaussian Process Regression for Derivative Portfolio Modeling and Application to CVA Computations](https://arxiv.org/abs/1901.11081) - Modeling counterparty risk is computationally challenging because it requires the simultaneous evaluation of all the trades with each counterparty under both market and credit risk.
 - [Optimal Control of Conditional Value-at-Risk in Continuous Time](https://arxiv.org/abs/1512.05015) - We consider continuous-time stochastic optimal control problems featuring Conditional Value-at-Risk (CVaR) in the objective.
+- [The geometry of relative arbitrage](https://arxiv.org/abs/1402.3720) - Consider an equity market with $n$ stocks.
 - [Post-Screening Portfolio Selection](https://arxiv.org/abs/2604.17593) - We propose post-screening portfolio selection (PS$^2$), a two-step framework for high-dimensional mean--variance investing.
 - [From Value Bounds to Policy-Distance and Active-Face Certificates: Same-Grid Duality for Constrained Dynamic Portfolios](https://arxiv.org/abs/2608.05901) - Neural and numerical policy solvers can produce feasible controls even when the optimal rule and its binding constraints are unavailable.
 - [Hedging option books using neural-SDE market models](https://arxiv.org/abs/2205.15991) - We study the capability of arbitrage-free neural-SDE market models to yield effective strategies for hedging options.
@@ -1145,6 +1151,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Sensitivity of multiperiod optimization problems in adapted Wasserstein distance](https://arxiv.org/abs/2208.05656) - We analyze the effect of small changes in the underlying probabilistic model on the value of multi-period stochastic optimization problems and optimal stopping problems.
 - [Duality Theory for Portfolio Optimisation under Transaction Costs](https://arxiv.org/abs/1408.5989) - For portfolio optimisation under proportional transaction costs, we provide a duality theory for general cadlag price processes.
 - [Combining Alpha Streams with Costs](https://arxiv.org/abs/1405.4716) - We discuss investment allocation to multiple alpha streams traded on the same execution platform with internal crossing of trades and point out differences with allocating investment when alpha streams are traded on.
+- [Robust hedging of variance-budget claims with fixed-date variance options](https://arxiv.org/abs/2612.26659) - An equity claim pays when accumulated variance reaches a budget.
 - [Asset-liability management with Epstein-Zin utility under stochastic interest rate and unknown market price of risk](https://arxiv.org/abs/2511.02158) - This paper solves a consumption-investment choice problem with Epstein-Zin recursive utility under partial information--unobservable market price of risk.
 - [Optimal Trading under Instantaneous and Persistent Price Impact, Predictable Returns and Multiscale Stochastic Volatility](https://arxiv.org/abs/2507.17162) - We consider a dynamic portfolio optimization problem that incorporates predictable returns, instantaneous transaction costs, price impact, and stochastic volatility, extending the classical results of Garleanu and.
 - [A Tick-by-Tick Solution for Concentrated Liquidity Provisioning](https://arxiv.org/abs/2405.18728) - Automated market makers with concentrated liquidity capabilities are programmable at the tick level.
@@ -1372,7 +1379,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Optimal Allocation of Trend Following Strategies](https://arxiv.org/abs/1410.8409) - We consider a portfolio allocation problem for trend following (TF) strategies on multiple correlated assets.
 - [Can Turnover Go to Zero?](https://arxiv.org/abs/1406.0044) - Internal crossing of trades between multiple alpha streams results in portfolio turnover reduction.
 
-### B4. Financial Econometrics (474)
+### B4. Financial Econometrics (475)
 
 **S-tier**
 
@@ -1418,6 +1425,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Spurious Predictability in Financial Machine Learning](https://arxiv.org/abs/2604.15531) - Adaptive specification search generates statistically significant backtests even under martingale-difference nulls.
 - [Drawdown Risk Beyond Brownian Motion: A Monte-Carlo Framework, Non-Gaussian Extensions, and Long Memory](https://arxiv.org/abs/2608.00127) - How deep and how long should the drawdowns of a systematic trading strategy run, given its Sharpe ratio and the statistical structure of its returns?
 - [Rough volatility: fact or artefact?](https://arxiv.org/abs/2203.13820) - We investigate the statistical evidence for the use of `rough' fractional processes with Hurst exponent $H< 0.5$ for the modeling of volatility of financial assets, using a model-free approach.
+- [Field theory and intrinsic metric of the implied volatility surface](https://arxiv.org/abs/2612.25552) - The options written on one underlying move together.
 - [In-Sample and Out-of-Sample Sharpe Ratios for Linear Predictive Models](https://arxiv.org/abs/2501.03938) - We study how much the in-sample performance of trading strategies based on linear predictive models is reduced out-of-sample due to overfitting.
 - [Failure of Fourier pricing techniques to approximate the Greeks](https://arxiv.org/abs/2306.08421) - The Greeks Delta and Gamma of plain vanilla options play a fundamental role in finance, e.g., in hedging or risk management.
 - [The characteristic function of rough Heston models](https://arxiv.org/abs/1609.02108) - It has been recently shown that rough volatility models, where the volatility is driven by a fractional Brownian motion with small Hurst parameter, provide very relevant dynamics in order to reproduce the behavior of.
@@ -2020,7 +2028,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [Near-Minimax-Optimal Risk-Sensitive Reinforcement Learning with CVaR](https://arxiv.org/abs/2302.03201) - In this paper, we study risk-sensitive Reinforcement Learning (RL), focusing on the objective of Conditional Value at Risk (CVaR) with risk tolerance $τ$.
 - [Option Hedging with Risk Averse Reinforcement Learning](https://arxiv.org/abs/2010.12245) - In this paper we show how risk-averse reinforcement learning can be used to hedge options.
 
-### C3. NLP / Sentiment Analysis (94)
+### C3. NLP / Sentiment Analysis (95)
 
 
 - [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325) - Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models.
@@ -2091,6 +2099,7 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [All That Glisters Is Not Gold: A Benchmark for Reference-Free Counterfactual Financial Misinformation Detection](https://arxiv.org/abs/2601.04160) - We introduce RFC Bench, a benchmark for evaluating large language models on financial misinformation under realistic news.
 - [FNSPID: A Comprehensive Financial News Dataset in Time Series](https://arxiv.org/abs/2402.06698) - Financial market predictions utilize historical data to anticipate future stock prices and market trends.
 - [AnalysisBank: An Expert Analysis Pattern Library for Financial Report Generation](https://arxiv.org/abs/2609.00818) - We argue that financial report generation should operate at the analytical rather than structural level, composing content from data-derived insights rather than high-level topics or sections.
+- [News Cohesiveness: an Indicator of Systemic Risk in Financial Markets](https://arxiv.org/abs/1402.3483) - Motivated by recent financial crises significant research efforts have been put into studying contagion effects and herding behaviour in financial markets.
 - [What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA](https://arxiv.org/abs/2612.13402) - Voting, multi-agent discussion, and cheap-first cascades trade API cost for accuracy in large language model (LLM) applications.
 - [FinRank: An Evidence-Grounded Benchmark for Financial Question Answering and Retrieval over SEC Filings](https://arxiv.org/abs/2608.07400) - Financial question answering is typically evaluated by answer correctness, yet in SEC filings a plausible and even numerically correct answer can be grounded in the wrong evidence.
 - [Sentiment Analysis in Finance: From Transformers Back to eXplainable Lexicons (XLex)](https://arxiv.org/abs/2306.03997) - Lexicon-based sentiment analysis (SA) in finance leverages specialized, manually annotated lexicons created by human experts to extract sentiment from financial texts.
@@ -2234,13 +2243,14 @@ Within each sub-domain, **S-tier** (exceptional) is listed before **A-tier** (st
 - [RICE-Alpha: Reliability-Informed Correction with Event Graphs for LLM-Agent Stock Forecasting](https://arxiv.org/abs/2609.34004) - Equity-relevant news evolves through temporally dependent corporate events, making historical information useful only when event continuity, information availability, and transition reliability are modeled.
 - [V-FiLLM: Verified Financial LLM Reasoning Benchmark](https://arxiv.org/abs/2608.11047) - While existing benchmarks have made substantial progress in evaluating LLMs across STEM domains, financial reasoning over structured data remains comparatively less explored.
 
-### C5. Generative Models / Synthetic Data (34)
+### C5. Generative Models / Synthetic Data (35)
 
 
 - [Time-Causal VAE: Robust Financial Time Series Generator](https://arxiv.org/abs/2411.02947) - We build a time-causal variational autoencoder (TC-VAE) for robust generation of financial time series data.
 - [CTBench: Cryptocurrency Time Series Generation Benchmark](https://arxiv.org/abs/2508.02758) - Synthetic time series are essential tools for data augmentation, stress testing, and algorithmic prototyping in quantitative finance.
 - [Universal randomised signatures for generative time series modelling](https://arxiv.org/abs/2406.10214) - Randomised signature has been proposed as a flexible and easily implementable alternative to the well-established path signature.
 - [Arbitrage-Free Implied Volatility Surface Generation with Variational Autoencoders](https://arxiv.org/abs/2108.04941) - We propose a hybrid method for generating arbitrage-free implied volatility (IV) surfaces consistent with historical data by combining model-free Variational Autoencoders (VAEs) with continuous time stochastic.
+- [TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators](https://arxiv.org/abs/2612.25491) - Event-conditioned financial generators simulate stock prices with selected events removed.
 - [Diffusion models for dynamic volatility surface generation and data-driven hedging](https://arxiv.org/abs/2609.13402) - We develop a diffusion-model framework for dynamic implied-volatility surface generation and evaluate its economic usefulness through data-driven hedging.
 - [A Data-driven Market Simulator for Small Data Environments](https://arxiv.org/abs/2006.14498) - Neural network based data-driven market simulation unveils a new and flexible way of modelling financial time series without imposing assumptions on the underlying stochastic dynamics.
 - [Controllable Financial Market Generation with Diffusion Guided Meta Agent](https://arxiv.org/abs/2408.12991) - Generative modeling has transformed many fields, such as language and visual modeling, while its application in financial markets remains under-explored.
